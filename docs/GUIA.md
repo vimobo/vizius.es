@@ -30,7 +30,7 @@ Antes de un cambio grande, haz una copia de la carpeta (o usa git).
 | Sesiones y videoclips | `src/data/videos.json` | `npm run music` |
 | Eventos | `src/data/events.json` | `npm run events` si hay cartel |
 | Estilos y material de booking | `src/data/bookings.json` | — |
-| Correo visible | `src/data/contact.json`, `bookings.json` | — |
+| Correo visible (ahora ninguno) | `src/data/contact.json`, `bookings.json` | — |
 | Correo que recibe los formularios | `public/api/booking.config.php` (en el servidor) | — |
 | Foto y cifras de GitHub | Tu cuenta de GitHub | `npm run github` |
 | Colores y tipografías | `src/styles/main.css` (arriba del todo) | — |
@@ -49,8 +49,10 @@ Antes de un cambio grande, haz una copia de la carpeta (o usa git).
 - `profile.json` → `about`: párrafos de «Sobre mí». `showRealName` muestra u oculta tu nombre.
   `worlds`: título, lema y resumen de cada lado de la portada.
 - `artist.json`: nombre artístico y biografía de la sección Música.
-- **Correo visible** (cualquiera lo verá): `contact.json` → `email` sale en el pie y como
-  botón en Programación; `bookings.json` → `contactEmail`, en Booking. Con `null` no se muestra.
+- **Correo visible:** ahora no se publica ninguno (`null`). Tu correo personal no debe estar en
+  la web ni en git. Si quieres mostrar otro, que cualquiera podrá ver (por ejemplo uno del
+  dominio), ponlo en `contact.json` → `email` (pie y botón en Programación) y en
+  `bookings.json` → `contactEmail` (Booking).
 - **Redes:** `seo.json` → `profiles` (GitHub, Spotify, YouTube e Instagram). Salen en el pie y en
   los datos para buscadores. El `@usuario` visible está en `src/components/SiteFooter.vue`.
 - **Privacidad:** el texto del pie es `footer.privacy` y el de las casillas, `privacy` en cada
@@ -250,6 +252,8 @@ un color principal, busca también su valor `rgba(…)`.
 | Apariciones al hacer scroll | `src/scroll/reveal.js` | — |
 
 - Añade `?stats` a la dirección para ver fps y número de partículas.
+- El aviso «Interactúa con las partículas» sale una sola vez en móvil (`src/components/PlayHint.vue`;
+  textos en `playHint`). Para volver a verlo, añade `?pista` a la dirección.
 - Los shaders son texto entre comillas invertidas: **no uses comillas invertidas** en sus
   comentarios.
 - Comprueba los cambios también con el movimiento reducido activado en Windows y en pantalla de

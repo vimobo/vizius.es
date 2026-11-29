@@ -1,5 +1,6 @@
 <script setup>
-// Pie al final de Programación y de Música: correo, redes y cómo se tratan los datos.
+// Pie al final de Programación y de Música: redes y cómo se tratan los datos. El correo solo
+// sale si `contact.json` tiene uno: ahora no se publica ninguno.
 import contact from '../data/contact.json'
 import seo from '../data/seo.json'
 import { t } from '../i18n/index.js'
@@ -33,9 +34,7 @@ const PRIVACY = ['who', 'use', 'keep', 'server', 'cookies']
 
     <details class="privacy">
       <summary>{{ t('footer.privacy.title') }}</summary>
-      <p v-for="key in PRIVACY" :key="key">
-        {{ t(`footer.privacy.${key}`, { email: contact.email }) }}
-      </p>
+      <p v-for="key in PRIVACY" :key="key">{{ t(`footer.privacy.${key}`) }}</p>
     </details>
 
     <p class="rights">© {{ year }} VIZIUS_X</p>

@@ -19,8 +19,9 @@ No necesita contraseñas de tu cuenta ni instalar nada.
    openssl rand -hex 32
    ```
 
-4. En **Configuración del proyecto** (la rueda) → **Propiedades del script**, añade la propiedad
-   `SECRETO` con esa frase.
+4. En **Configuración del proyecto** (la rueda) → **Propiedades del script**, añade dos
+   propiedades: `SECRETO`, con esa frase, y `DESTINO`, con el correo donde quieres recibir los
+   mensajes. Así tu correo no aparece en el código.
 
 ### 2. Publicarlo
 
@@ -71,8 +72,8 @@ Deja vacíos `script_url` y `script_secret`.
    account gmail
    host smtp.gmail.com
    port 587
-   from vicencviu@gmail.com
-   user vicencviu@gmail.com
+   from TU_CORREO@gmail.com
+   user TU_CORREO@gmail.com
    password CONTRASEÑA_DE_APLICACION
 
    account default : gmail
@@ -83,6 +84,6 @@ Deja vacíos `script_url` y `script_secret`.
 
 ## Destino y respuestas
 
-Con la forma A el destino está en `google-script.gs` (`DESTINO`); con la B, en
+Con la forma A el destino está en la propiedad `DESTINO` del script; con la B, en
 `booking.config.php` (`to`, `contact_to`). En ambas, «Responder» contesta a quien rellenó el
-formulario.
+formulario. Ninguno de los dos se guarda en git.

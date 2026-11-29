@@ -6,6 +6,7 @@ import LangSwitch from './components/LangSwitch.vue'
 import DownloadNotice from './components/music/DownloadNotice.vue'
 import ImmersiveView from './components/music/ImmersiveView.vue'
 import MiniPlayer from './components/music/MiniPlayer.vue'
+import PlayHint from './components/PlayHint.vue'
 import SplitBar from './components/SplitBar.vue'
 import StageCanvas from './components/StageCanvas.vue'
 import StatsOverlay from './components/StatsOverlay.vue'
@@ -54,6 +55,7 @@ watch(
   <ImmersiveView v-if="immersive.active" />
   <MiniPlayer />
   <DownloadNotice />
+  <PlayHint />
   <IntroSkip v-if="step < STEP_PANELS" />
   <StatsOverlay v-if="showStats" />
 </template>

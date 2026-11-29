@@ -207,6 +207,17 @@ path {
   pointer-events: auto;
 }
 
+/* En pantallas pequeñas la barra va pegada al borde y el logotipo se arrima a él. */
+@media (max-width: 900px), (max-height: 520px) {
+  .is-compact svg {
+    transform: translate(var(--dock), max(14px, env(safe-area-inset-top))) scale(0.28);
+  }
+
+  .home-link {
+    left: calc(var(--dock) - 4px);
+  }
+}
+
 /* En móvil el logotipo grande baja para no tocar el selector de idioma. */
 @media (max-width: 640px) and (orientation: portrait) {
   .wordmark:not(.is-compact) svg {

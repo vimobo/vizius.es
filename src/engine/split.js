@@ -9,17 +9,22 @@ const INERTIA = 0.18 // segundos de velocidad que se proyectan al soltar
 
 const clamp = (v) => Math.min(1, Math.max(0, v))
 
-export const EDGE = 22 // px de barra visibles cuando queda anclada en un borde
+export const EDGE = 22 // px entre la barra anclada y el borde en pantallas grandes
+export const EDGE_COMPACT = 2 // en móvil y tablet queda pegada al borde
+
+/** El margen según la ventana. Los mismos cortes que usa el CSS para las pantallas pequeñas. */
+export const edgeFor = (width, height) => (width <= 900 || height <= 520 ? EDGE_COMPACT : EDGE)
 
 /** Dónde se dibuja la barra, en píxeles. */
-export const barX = (value, width) => Math.min(width - EDGE, Math.max(EDGE, value * width))
+export const barX = (value, width, edge = EDGE) =>
+  Math.min(width - edge, Math.max(edge, value * width))
 
 /** Recorte de un mundo: programación solo se ve a la izquierda de la barra y música a la derecha. */
-export function clipFor(world, value, width) {
+export function clipFor(world, value, width, edge = EDGE) {
   const share = world === 'code' ? value : 1 - value
   if (share >= 0.999) return 'none'
   if (share <= 0.001) return 'inset(0 0 0 100%)'
-  const x = barX(value, width)
+  const x = barX(value, width, edge)
   return world === 'code' ? `inset(0 ${width - x}px 0 0)` : `inset(0 0 0 ${x}px)`
 }
 

@@ -16,9 +16,11 @@ const cover = computed(() => {
   return (track.video ? music.thumbs[track.youtube] : music.covers[track.release])?.thumb
 })
 
-// Las vistas dejan sitio a la barra con esta variable.
+// Las vistas dejan sitio a la barra con esta variable. En móviles con barra de inicio, la del
+// reproductor sube y hay que reservar también ese margen.
+const SPACE = 'calc(var(--player-size) + max(8px, env(safe-area-inset-bottom)) - 8px)'
 const reserve = (visible) =>
-  document.documentElement.style.setProperty('--player', visible ? 'var(--player-size)' : '0px')
+  document.documentElement.style.setProperty('--player', visible ? SPACE : '0px')
 watch(() => Boolean(current.value), reserve, { immediate: true })
 onBeforeUnmount(() => reserve(false))
 
@@ -294,10 +296,17 @@ button:focus-visible,
   transform: translateY(110%);
 }
 
+/* Pantallas pequeñas: centrado y casi a todo el ancho, con el mismo margen a los dos lados. */
+@media (max-width: 900px), (max-height: 520px) {
+  .player {
+    --side: max(8px, env(safe-area-inset-left), env(safe-area-inset-right));
+    right: var(--side);
+    left: var(--side);
+  }
+}
+
 @media (max-width: 900px) {
   .player {
-    right: 8px;
-    left: 52px;
     grid-template-columns: 44px minmax(0, 1fr) 44px 44px 44px;
     grid-template-areas:
       'info info full main close'

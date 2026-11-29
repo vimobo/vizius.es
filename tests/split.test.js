@@ -1,6 +1,14 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { barX, clipFor, createSplit, resolveRelease } from '../src/engine/split.js'
+import {
+  barX,
+  clipFor,
+  createSplit,
+  EDGE,
+  EDGE_COMPACT,
+  edgeFor,
+  resolveRelease,
+} from '../src/engine/split.js'
 
 test('soltar más allá del 85 % entra en la sección', () => {
   assert.deepEqual(resolveRelease(0.9, 0), { world: 'code', rest: 1 })
@@ -62,4 +70,12 @@ test('cada mundo solo se ve en su lado de la barra', () => {
   // Cerca del borde el recorte sigue a la barra dibujada, que nunca sale de la pantalla.
   assert.equal(barX(0.99, 1000), 978)
   assert.equal(clipFor('code', 0.99, 1000), 'inset(0 22px 0 0)')
+})
+
+test('en pantallas pequeñas la barra se pega al borde', () => {
+  assert.equal(edgeFor(1440, 900), EDGE)
+  assert.equal(edgeFor(375, 812), EDGE_COMPACT)
+  assert.equal(edgeFor(932, 430), EDGE_COMPACT) // móvil en horizontal
+  assert.equal(barX(0, 375, edgeFor(375, 812)), EDGE_COMPACT)
+  assert.equal(clipFor('code', 0.999 - 0.001, 375, EDGE_COMPACT), 'inset(0 2px 0 0)')
 })

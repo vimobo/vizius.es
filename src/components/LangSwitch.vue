@@ -55,6 +55,12 @@ function choose(next) {
   opacity: 0;
 }
 
+@media (max-width: 900px), (max-height: 520px) {
+  .lang {
+    right: var(--dock);
+  }
+}
+
 /* Neutro en los dos mundos: sin sus colores, para no competir con el contenido. */
 .option {
   min-width: 44px;

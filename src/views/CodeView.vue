@@ -276,9 +276,9 @@ onBeforeUnmount(() => clearTimeout(jump))
   }
 
   .frame {
-    right: 52px;
+    right: var(--dock);
     bottom: auto;
-    left: 16px;
+    left: var(--dock);
     height: var(--frame);
   }
 
@@ -288,12 +288,28 @@ onBeforeUnmount(() => clearTimeout(jump))
 
   .content {
     width: auto;
-    margin: 0 52px 0 16px;
+    margin: 0 var(--dock);
   }
 
   .parts {
-    left: 16px;
-    max-width: calc(100vw - 36px);
+    left: var(--dock);
+    max-width: calc(100vw - var(--dock) * 2);
+  }
+}
+
+/* Pantallas pequeñas: el mismo margen a los dos lados. */
+@media (max-width: 900px), (max-height: 520px) {
+  .code {
+    --gutter: var(--dock);
+  }
+
+  .frame {
+    right: var(--dock);
+  }
+
+  /* Una barra de desplazamiento visible restaría ancho solo por la derecha. */
+  .scroller {
+    scrollbar-width: none;
   }
 }
 
@@ -330,8 +346,8 @@ onBeforeUnmount(() => clearTimeout(jump))
 
   .parts {
     top: 12px;
-    left: 230px;
-    max-width: calc(100vw - 390px);
+    left: 190px;
+    max-width: calc(100vw - var(--dock) - 290px); /* hasta el selector de idioma */
   }
 
   .parts button {
@@ -341,8 +357,8 @@ onBeforeUnmount(() => clearTimeout(jump))
 
 @media (max-height: 520px) and (max-width: 640px) {
   .parts {
-    left: 180px;
-    max-width: calc(100vw - 330px);
+    left: 150px;
+    max-width: calc(100vw - var(--dock) - 250px);
   }
 }
 </style>

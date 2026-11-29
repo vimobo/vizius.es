@@ -17,6 +17,10 @@
   "intro": {
     "skip": "Skip intro"
   },
+  "playHint": {
+    "title": "Interact with the particles",
+    "ok": "OK"
+  },
   "mark": {
     "home": "VIZIUS_X, back to home"
   },
@@ -155,6 +159,7 @@
     "download": "Download {title}",
     "immersive": "Full screen",
     "exitFullscreen": "Exit full screen",
+    "rotate": "Turn your phone to watch in landscape",
     "downloadResult": {
       "limit": "Download limit reached. Please try again later.",
       "busy": "Downloads in progress. Try again in a few seconds.",
@@ -280,11 +285,11 @@
     "email": "Email",
     "privacy": {
       "title": "Privacy",
-      "who": "Data controller: Vicenç Moratinos (VIZIUS_X), {email}.",
+      "who": "Data controller: Vicenç Moratinos (VIZIUS_X). You can get in touch through the forms on this website.",
       "use": "What you write in the forms is sent by email and used only to answer your request and communicate about it, with your consent. It is not stored in any database or shared with anyone, other than the email provider that carries it.",
-      "keep": "Your details are kept only in that inbox. You can ask to see, correct or delete them by writing to the same address, and you can complain to the Spanish Data Protection Agency (aepd.es).",
+      "keep": "Your details are kept only in that inbox. You can ask to see, correct or delete them through any of the forms, and you can complain to the Spanish Data Protection Agency (aepd.es).",
       "server": "To prevent abuse, the server keeps a fingerprint of your IP address for a few days, in addition to its technical access logs.",
-      "cookies": "There are no advertising or analytics cookies. Your browser remembers the chosen language, and YouTube only loads when you play a video. Linked websites have their own terms."
+      "cookies": "There are no advertising or analytics cookies. Your browser remembers the chosen language and the notices you have closed, and YouTube only loads when you play a video. Linked websites have their own terms."
     }
   }
 }

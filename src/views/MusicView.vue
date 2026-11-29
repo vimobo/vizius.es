@@ -252,9 +252,9 @@ onBeforeUnmount(() => clearTimeout(jump))
   }
 
   .frame {
-    right: 16px;
+    right: var(--dock);
     bottom: auto;
-    left: 52px;
+    left: var(--dock);
     height: var(--frame);
   }
 
@@ -264,16 +264,32 @@ onBeforeUnmount(() => clearTimeout(jump))
 
   .content {
     width: auto;
-    margin: 0 16px 0 52px;
+    margin: 0 var(--dock);
   }
 
   .parts {
-    left: 52px;
-    max-width: calc(100vw - 60px);
+    left: var(--dock);
+    max-width: calc(100vw - var(--dock) * 2);
   }
 
   .parts button.booking {
     order: -1;
+  }
+}
+
+/* Pantallas pequeñas: el mismo margen a los dos lados. */
+@media (max-width: 900px), (max-height: 520px) {
+  .music {
+    --gutter: var(--dock);
+  }
+
+  .frame {
+    right: var(--dock);
+  }
+
+  /* Una barra de desplazamiento visible restaría ancho solo por la derecha. */
+  .scroller {
+    scrollbar-width: none;
   }
 }
 
@@ -291,8 +307,8 @@ onBeforeUnmount(() => clearTimeout(jump))
 
   .parts {
     top: 11px;
-    left: 240px;
-    max-width: calc(100vw - 390px);
+    left: 200px;
+    max-width: calc(100vw - var(--dock) - 300px); /* hasta el selector de idioma */
   }
 }
 

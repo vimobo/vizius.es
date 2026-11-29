@@ -61,6 +61,35 @@ watch(locale, async () => {
   split.refresh()
 })
 
+// Cada panel se centra con todo su contenido, también el que aún no se ve, así que el más alto
+// dejaría su título más arriba. En pantallas pequeñas (CSS) el panel plegado baja esa
+// diferencia y los dos títulos entran alineados; al desplegarse sube a su sitio.
+const aligned = ref(false) // la primera colocación no se anima
+
+function align() {
+  const shortest = Math.min(panels.code.offsetHeight, panels.music.offsetHeight)
+  for (const panel of [panels.code, panels.music]) {
+    panel.style.setProperty('--rest', `${(panel.offsetHeight - shortest) / 2}px`)
+    // Si un título encoge para caber, lo hace sin moverse de su altura.
+    panel.style.setProperty('--title', `${panel.querySelector('h2').offsetHeight / 2}px`)
+  }
+}
+
+let sizes
+let settle = 0
+onMounted(() => {
+  align()
+  // Cambian de alto al girar el móvil, cambiar de idioma o cargar la tipografía.
+  sizes = new ResizeObserver(align)
+  sizes.observe(panels.code)
+  sizes.observe(panels.music)
+  settle = requestAnimationFrame(() => (settle = requestAnimationFrame(() => (aligned.value = true))))
+})
+onBeforeUnmount(() => {
+  sizes?.disconnect()
+  cancelAnimationFrame(settle)
+})
+
 // En escritorio la barra se inclina un poco hacia donde apunta el ratón.
 let stopHover
 onMounted(() => {
@@ -75,7 +104,7 @@ onBeforeUnmount(() => stopHover?.())
 </script>
 
 <template>
-  <main class="home" :class="{ 'is-waiting': step < STEP_PANELS }">
+  <main class="home" :class="{ 'is-waiting': step < STEP_PANELS, 'is-aligned': aligned }">
     <h1 class="sr-only">{{ t('home.heading') }}</h1>
 
     <div
@@ -355,6 +384,22 @@ h2 {
   font-family: var(--font-music);
   border-right: 2px solid var(--music-bright);
   border-radius: 99px 0 0 99px;
+}
+
+/* Móvil y tablet: los dos títulos entran a la misma altura (ver `align`). */
+@media (max-width: 900px), (max-height: 520px) {
+  .panel {
+    transform-origin: 50% var(--title, 50%);
+    translate: 0 var(--rest, 0px);
+  }
+
+  .panel.is-open {
+    translate: 0 0;
+  }
+
+  .is-aligned .panel {
+    transition: translate 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
 }
 
 /* Móvil en horizontal: poco alto. */

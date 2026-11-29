@@ -5,6 +5,7 @@ import { useWorldNav } from '../composables/useWorldNav.js'
 import { barX, STOPS } from '../engine/split.js'
 import { split } from '../engine/stage.js'
 import { t } from '../i18n/index.js'
+import { current } from '../music/player.js'
 
 // Oculta hasta que la entrada la dibuja.
 defineProps({ ready: Boolean })
@@ -24,8 +25,8 @@ const valueText = computed(() =>
   t('bar.value', { code: percent.value, music: 100 - percent.value }),
 )
 
-useSplitFrame((value, width) => {
-  bar.value.style.transform = `translate3d(${barX(value, width)}px, 0, 0)`
+useSplitFrame((value, width, edge) => {
+  bar.value.style.transform = `translate3d(${barX(value, width, edge)}px, 0, 0)`
   percent.value = Math.round(value * 100)
   armed.value = split.state.dragging && route.name === 'home' && (value >= 0.85 || value <= 0.15)
 })
@@ -88,7 +89,13 @@ function onKeydown(event) {
   <div
     ref="bar"
     class="split-bar"
-    :class="{ 'is-dragging': dragging, 'is-armed': armed, 'is-waiting': !ready }"
+    :class="{
+      'is-dragging': dragging,
+      'is-armed': armed,
+      'is-waiting': !ready,
+      'is-docked': route.name !== 'home',
+      'has-player': current,
+    }"
     role="slider"
     tabindex="0"
     :aria-label="t('bar.label')"
@@ -117,6 +124,8 @@ function onKeydown(event) {
 
 <style scoped>
 .split-bar {
+  /* El mando flota sobre la página, pero nunca encima del reproductor. */
+  --knob-y: min(76%, calc(100% - var(--player, 0px) - 40px));
   position: fixed;
   top: 0;
   bottom: 0;
@@ -146,7 +155,7 @@ function onKeydown(event) {
 
 .knob {
   position: absolute;
-  top: 76%;
+  top: var(--knob-y);
   left: 6px;
   display: flex;
   width: 44px;
@@ -223,7 +232,7 @@ function onKeydown(event) {
 
 .hint {
   position: absolute;
-  top: calc(76% + 42px);
+  top: calc(var(--knob-y) + 42px);
   left: 50%;
   padding: 5px 10px;
   font: 500 11px/1 var(--font-code);
@@ -233,5 +242,29 @@ function onKeydown(event) {
   background: rgba(3, 4, 10, 0.78);
   transform: translateX(-50%);
   pointer-events: none;
+}
+
+/* Con el reproductor, debajo del mando no cabe: la ayuda pasa encima. */
+.has-player .hint {
+  top: calc(var(--knob-y) - 56px);
+}
+
+/* Pantallas pequeñas, ya dentro de una sección: la barra queda pegada al borde, asoma medio
+   mando y solo se agarra por él, para no quitar sitio ni toques al contenido. */
+@media (max-width: 900px), (max-height: 520px) {
+  .split-bar.is-docked {
+    pointer-events: none;
+  }
+
+  .is-docked .knob {
+    pointer-events: auto;
+  }
+
+  /* Zona de toque algo mayor que lo que asoma. */
+  .is-docked .knob::after {
+    content: '';
+    position: absolute;
+    inset: -8px;
+  }
 }
 </style>

@@ -35,6 +35,14 @@
   }
 }
 
+/* Pantallas pequeñas: a cada lado del contenido, justo lo que asoma el mando de la barra
+   anclada (medio mando y su borde). Las dos secciones usan esta misma medida. */
+@media (max-width: 900px), (max-height: 520px) {
+  :root {
+    --dock: max(24px, env(safe-area-inset-left), env(safe-area-inset-right));
+  }
+}
+
 /* Pantallas grandes: lo medido en rem crece con ellas, sin anular el tamaño de letra elegido. */
 @media (min-width: 1800px) and (min-height: 860px) {
   html {
@@ -87,6 +95,13 @@ a:focus-visible {
   height: 2px;
   opacity: 0;
   pointer-events: none;
+}
+
+/* Donde no hay nada que desplazar, arrastrar el dedo juega con las partículas sin que el
+   navegador se quede con el gesto. Ampliar con dos dedos sigue funcionando. */
+.stage-canvas,
+main {
+  touch-action: pinch-zoom;
 }
 
 /* Pantalla completa de la música: solo quedan la imagen, el fondo y el reproductor. */

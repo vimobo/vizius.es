@@ -4,14 +4,14 @@
   "showRealName": true,
   "about": {
     "es": [
-      "Estudio Desarrollo de Aplicaciones Web (DAW) y soy técnico en Sistemas Microinformáticos y Redes (SMR).",
-      "Me interesan el desarrollo web, los sistemas y las redes. Programo sobre todo en PHP y JavaScript.",
-      "Al otro lado de la barra hago música y pincho como DJ."
+      "Desarrollador web fullstack con base en redes y multimedia. Estudio DAW en Granada y soy técnico en Sistemas Microinformáticos y Redes.",
+      "Java, JavaScript y PHP; Vue, React, Angular, Node.js y Spring Boot; MySQL, Oracle, MongoDB y Firebase.",
+      "El sonido y la música me aportan creatividad y atención al detalle. Español, catalán e inglés (C1)."
     ],
     "en": [
-      "I am studying Web Application Development (DAW) and hold a technician degree in Microcomputer Systems and Networks (SMR).",
-      "I am into web development, systems and networking. I mostly write PHP and JavaScript.",
-      "On the other side of the bar I make music and play as a DJ."
+      "Full-stack web developer with a background in networking and multimedia. I study Web Application Development in Granada and hold a Computer Systems and Networks technician degree.",
+      "Java, JavaScript and PHP; Vue, React, Angular, Node.js and Spring Boot; MySQL, Oracle, MongoDB and Firebase.",
+      "Sound and music give me creativity and attention to detail. Spanish, Catalan and English (C1)."
     ]
   },
   "worlds": {

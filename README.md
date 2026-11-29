@@ -96,13 +96,13 @@ Restos sin uso, que se pueden borrar: `demos-ejemplo/`, `scripts/demos.mjs`,
 
 ## Estado a 29 de noviembre de 2026
 
-Funciona en local y las 114 pruebas pasan. Falta:
+Funciona en local y las 115 pruebas pasan. Falta:
 
 - [ ] **Publicarla.** `vizius-x.es` está registrado en DonDominio, pero el 29 de noviembre aún no
       resolvía. Hace falta seguir [server/DESPLIEGUE.md](server/DESPLIEGUE.md) en el servidor
       de casa.
 - [ ] **Activar el envío de correo en el servidor** ([server/CORREO.md](server/CORREO.md)); sin eso
-      los formularios no envían. El destino ya está configurado.
+      los formularios no envían. El correo de destino se pone allí, nunca en git.
 - [ ] **Copia de `media-src/`, `descargas/` y los originales:** git no los guarda.
 - [ ] **Probarla** en móviles reales, Safari, Firefox y con lector de pantalla.
 - [ ] Añadir eventos cuando los haya (ahora la lista está vacía).

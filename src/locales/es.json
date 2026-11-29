@@ -17,6 +17,10 @@
   "intro": {
     "skip": "Saltar intro"
   },
+  "playHint": {
+    "title": "Interactúa con las partículas",
+    "ok": "Entendido"
+  },
   "mark": {
     "home": "VIZIUS_X, volver al inicio"
   },
@@ -155,6 +159,7 @@
     "download": "Descargar {title}",
     "immersive": "Pantalla completa",
     "exitFullscreen": "Salir de pantalla completa",
+    "rotate": "Gira el móvil para verlo en horizontal",
     "downloadResult": {
       "limit": "Se ha alcanzado el límite de descargas. Inténtalo más tarde.",
       "busy": "Hay descargas en curso. Prueba de nuevo en unos segundos.",
@@ -280,11 +285,11 @@
     "email": "Correo",
     "privacy": {
       "title": "Privacidad",
-      "who": "Responsable: Vicenç Moratinos (VIZIUS_X), {email}.",
+      "who": "Responsable: Vicenç Moratinos (VIZIUS_X). Puedes contactar desde los formularios de esta web.",
       "use": "Lo que escribes en los formularios se envía por correo y se usa solo para responder a tu petición y comunicarnos sobre ella, con tu consentimiento. No se guarda en ninguna base de datos ni se comparte con nadie, aparte del proveedor de correo que lo transporta.",
-      "keep": "Tus datos se conservan únicamente en ese correo. Puedes pedir verlos, corregirlos o borrarlos escribiendo a la misma dirección, y reclamar ante la Agencia Española de Protección de Datos (aepd.es).",
+      "keep": "Tus datos se conservan únicamente en ese correo. Puedes pedir verlos, corregirlos o borrarlos desde cualquiera de los formularios, y reclamar ante la Agencia Española de Protección de Datos (aepd.es).",
       "server": "Para evitar abusos, el servidor guarda durante unos días una huella de tu dirección IP, además de sus registros técnicos de acceso.",
-      "cookies": "No hay cookies de publicidad ni de analítica. Tu navegador recuerda el idioma elegido y YouTube solo se carga cuando reproduces un vídeo. Las webs enlazadas tienen sus propias condiciones."
+      "cookies": "No hay cookies de publicidad ni de analítica. Tu navegador recuerda el idioma elegido y los avisos que ya has cerrado, y YouTube solo se carga cuando reproduces un vídeo. Las webs enlazadas tienen sus propias condiciones."
     }
   }
 }

@@ -1,6 +1,6 @@
 # Prompt: portafolio personal VIZIUS_X
 
-> Borrador v26. Lo que está entre `[CORCHETES]` falta por rellenar.
+> Borrador v32. Lo que está entre `[CORCHETES]` falta por rellenar.
 
 ## 1. Rol y objetivo
 
@@ -61,10 +61,12 @@ Se reproduce cada vez que se carga la portada y se puede saltar; navegar dentro 
 
 - Vertical, centrada al inicio, arrastrable en horizontal con ratón y dedo, con inercia y rebote suave.
 - Al arrastrar hacia un lado se revela progresivamente información del otro (hacia la derecha revela programación; hacia la izquierda, música):
-  - **50 %:** título de cada mundo.
+  - **50 %:** título de cada mundo. En móvil y tablet los dos entran **alineados a la misma altura**, aunque un lado tenga más contenido; ese se recoloca cuando aparecen los elementos que lo desplazan.
   - **A partir del 65 %:** resumen y destacados.
   - **A partir del 85 %:** se completa sola y entra en la sección (`/code` o `/music`).
 - Dentro de una sección, la barra queda anclada en el borde y permite volver o cambiar de mundo.
+- En móvil y tablet queda **pegada al borde**, sin margen inútil: asoma medio mando, que es lo único que se toca, y el contenido queda centrado. En las dos secciones, el margen izquierdo y el derecho son iguales a esa mitad que asoma.
+- El mando flotante **nunca se superpone con el reproductor**.
 - Debe tener su propio diseño y reaccionar: chispas cuadradas por un lado, ondas por el otro.
 - Accesible: manejable con flechas y Enter, además de botones directos a cada sección.
 
@@ -72,7 +74,7 @@ Se reproduce cada vez que se carga la portada y se puede saltar; navegar dentro 
 
 Narrativa guiada por scroll; los elementos se construyen a medida que se baja.
 
-1. **Quién soy:** presentación en bloques que se ensamblan, estilo terminal o editor.
+1. **Quién soy:** presentación en bloques que se ensamblan, estilo terminal o editor. El texto es un **resumen corto del README de mi perfil de GitHub**.
 2. **GitHub:** avatar, repositorios destacados, lenguajes y actividad de mi usuario `vimobo`. Los datos se obtienen con un script en el momento del build (programable a diario) y se guardan como JSON. Ningún token llega al navegador.
 3. **Proyectos:** mayoritariamente PHP y JavaScript, incluidos backends y fullstack de todo tipo. Filtrables por tecnología y tipo. Cada tarjeta tiene vista previa, tecnologías, enlace al código y botón **Probar**.
 
@@ -190,7 +192,7 @@ Narrativa guiada por scroll; los elementos se construyen a medida que se baja.
 
 ### Reproducción y fondo
 
-- **Reproductor:** play, pausa, barra de progreso con forma de onda, anterior, siguiente y volumen. Sigue sonando al navegar por la web. Nunca arranca solo.
+- **Reproductor:** play, pausa, barra de progreso con forma de onda, anterior, siguiente y volumen. Sigue sonando al navegar por la web. Nunca arranca solo. En pantallas pequeñas va centrado, con el mismo margen a los dos lados.
 - **Fondo reactivo:** al elegir una canción, su portada pasa a ser el fondo con el tratamiento de la sección 8, mediante una transición líquida, y reacciona al audio:
   - Graves: pulso, zoom y deformación.
   - Medios: velocidad y turbulencia del flujo.
@@ -208,6 +210,8 @@ Narrativa guiada por scroll; los elementos se construyen a medida que se baja.
 
 - Se entra desde el reproductor o desde la presentación. Muestra solo la imagen o el vídeo, el título, el reproductor y el fondo reactivo, con casi el doble de partículas y más reacción al sonido. Ondas y partículas se adaptan a los píxeles cercanos: toman su color y su relieve y, sobre las zonas claras, se apagan para no tapar la imagen.
 - Los controles se esconden al estar quieto y vuelven al mover o tocar. Se sale con Escape o con su botón; espacio pausa y las flechas avanzan.
+- Se puede abrir **desde cualquier página**: lleva al reproductor de Música y, al salir, devuelve a donde se estaba.
+- En el móvil **intenta ponerse en horizontal**. Si el navegador no deja girar la pantalla, pide al visitante que gire el móvil.
 - Donde el navegador no permite la pantalla completa (iPhone), el modo ocupa la ventana.
 
 ### Próximos eventos
@@ -242,6 +246,7 @@ Ninguna imagen se usa como fondo tal cual. Se reconstruye a partir de la origina
 - **Aparición:** las partículas llegan desde el espacio y se ensamblan hasta formar la imagen.
 - **Cambio de imagen:** se dispersan y se recomponen formando la siguiente.
 - **Interacción:** el ratón o el dedo las apartan y vuelven a su sitio.
+- En el móvil, un **aviso emergente** («Interactúa con las partículas», botón «Entendido»; en inglés «OK») lo da a conocer para que no pase desapercibido. Sale una sola vez, tras la entrada, y se quita con su botón o al probarlo. Arrastrar el dedo donde no hay nada que desplazar no lo corta el navegador.
 - **Estilo por mundo:** en música, portadas con partículas redondas, flujo líquido y reacción al audio; en programación, capturas de proyectos con píxeles cuadrados que encajan en rejilla.
 - Las miniaturas y tarjetas muestran la imagen original sin alterar.
 - **Eficiencia:** el color se lee de la textura en el shader, sin recorrer píxeles en JavaScript. Se reutilizan las mismas partículas del fondo, sin sumar un sistema nuevo. La paleta, la versión desenfocada y las texturas reducidas se generan en el build. Solo se mantienen en memoria la imagen actual y la siguiente.
@@ -265,9 +270,10 @@ Todo elemento entra en escena con intención y según su mundo:
 
 ## 10. Contacto
 
-- Se contacta con el formulario profesional de Programación y el de bookings de Música; ambos llegan a **vicencviu@gmail.com**, que también se muestra en la web.
+- Se contacta con el formulario profesional de Programación y el de bookings de Música; ambos llegan a mi correo personal.
+- **Mi correo no se publica**: no aparece en la web ni en el repositorio. Solo se configura en el servidor o en el propio Google Apps Script.
 - El servidor valida y limita cada envío y lo entrega mediante un **Google Apps Script** propio, como en Land Light pero llamado desde PHP: su dirección y su frase secreta no llegan al navegador. `server/CORREO.md`.
-- **Pie** pequeño al final del scroll de Programación y de Música: correo, Instagram **@vizius_x**, Spotify, YouTube y GitHub, con el estilo de cada mundo. La portada no lo tiene.
+- **Pie** pequeño al final del scroll de Programación y de Música: Instagram **@vizius_x**, Spotify, YouTube y GitHub, con el estilo de cada mundo. La portada no lo tiene.
 - **Privacidad**, desplegable en el pie y en la casilla de cada formulario: los datos se usan solo para responder y comunicarse sobre la petición, y no se conservan más allá del correo.
 - Cada sección sigue ofreciendo, antes del pie, accesos al otro mundo y al inicio.
 

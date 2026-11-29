@@ -1,11 +1,14 @@
 import Lenis from 'lenis'
 import { nextTick, onBeforeUnmount, onMounted, onUnmounted, watch } from 'vue'
+import { useRoute } from 'vue-router'
 import { reducedMotion, ticker } from '../engine/stage.js'
 import { locale } from '../i18n/index.js'
+import { recallScroll } from './memory.js'
 import { forgetScroller, ScrollTrigger } from './reveal.js'
 
 /** Scroll suave dentro de `wrapper`, sincronizado con las animaciones. */
 export function useSmoothScroll(wrapper, content) {
+  const page = useRoute().name
   let lenis = null
   let stop = null
   let observer = null
@@ -20,6 +23,7 @@ export function useSmoothScroll(wrapper, content) {
 
   onMounted(() => {
     area = wrapper.value
+    wrapper.value.scrollTop = recallScroll(page) // al volver de la pantalla completa
     if (!reducedMotion) {
       lenis = new Lenis({ wrapper: wrapper.value, content: content.value, lerp: 0.11 })
       lenis.on('scroll', ScrollTrigger.update)

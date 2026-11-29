@@ -18,7 +18,8 @@ Three.js en JavaScript, con un poco de PHP para los formularios y las descargas.
 
 ## Normas
 
-- El repositorio es **público**: nada de contraseñas, claves, direcciones ni usuarios del servidor.
+- El repositorio es **público**: nada de contraseñas, claves, direcciones ni usuarios del servidor,
+  ni el correo personal (tampoco en la web).
 - Commit y push solo cuando se pidan.
 - Pide permiso antes de descargar o instalar cualquier cosa.
 - Las contraseñas y la frase del correo las escribe la persona en su archivo: no las pidas por

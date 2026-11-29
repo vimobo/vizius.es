@@ -60,6 +60,7 @@ onBeforeUnmount(() => {
       ✕ <span>{{ t('player.exitFullscreen') }}</span>
     </button>
     <div v-if="current" :key="current.slug" class="title">
+      <p class="rotate">⟳ {{ t('player.rotate') }}</p>
       <h2>{{ current.title }}</h2>
       <p>VIZIUS_X · {{ formatDate(current.date) }}</p>
     </div>
@@ -123,6 +124,19 @@ p {
   color: var(--music-soft);
 }
 
+/* Solo en un móvil que sigue en vertical: no todos dejan que la web lo gire. */
+.rotate {
+  display: none;
+  margin-bottom: 10px;
+  color: var(--text);
+}
+
+@media (orientation: portrait) and (pointer: coarse) and (max-width: 599px) {
+  .rotate {
+    display: block;
+  }
+}
+
 .leave,
 .title {
   transition:
@@ -145,7 +159,7 @@ p {
 }
 
 @media (max-height: 520px) {
-  .title p {
+  .title p:not(.rotate) {
     display: none;
   }
 

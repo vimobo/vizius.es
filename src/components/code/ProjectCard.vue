@@ -15,7 +15,7 @@ const emit = defineEmits(['image', 'try'])
 // de CodeView en el resto. En píxeles porque aquí `rem` no sigue la letra de las pantallas
 // grandes (main.css).
 const SIZES = [
-  '(max-width: 900px) and (orientation: portrait) calc(100vw - 70px)',
+  '(max-width: 900px) and (orientation: portrait) calc(100vw - 50px)',
   '(min-width: 2400px) 840px',
   '(min-width: 1800px) 720px',
   'min(640px, 52vw)',
