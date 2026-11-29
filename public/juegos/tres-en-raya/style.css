@@ -1,0 +1,53 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  width: min(360px, 100%, 56vh);
+  padding: 6px;
+  background: var(--line);
+}
+
+.board button {
+  aspect-ratio: 1;
+  padding: 18%;
+  background: var(--panel);
+  border: 0;
+}
+
+.board button:disabled {
+  opacity: 1;
+}
+
+.board button[data-mark='O'] {
+  color: var(--pale);
+}
+
+.board button[data-mark='X'] {
+  color: var(--bright);
+}
+
+.board button.win {
+  color: #fff;
+  background: var(--blue);
+}
+
+.board .icon {
+  animation: build 0.25s steps(5);
+}
+
+@keyframes build {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+}
+
+@media (max-height: 520px) {
+  .board {
+    width: 44vh;
+    min-width: 150px;
+  }
+
+  .help {
+    display: none;
+  }
+}

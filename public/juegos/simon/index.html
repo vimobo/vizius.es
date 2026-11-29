@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simón dice · VIZIUS_X</title>
+    <link rel="stylesheet" href="../comun/arcade.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="../comun/arcade.js"></script>
+    <script defer src="rules.js"></script>
+    <script defer src="game.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1 data-text="title">Simón dice</h1>
+      <dl class="hud">
+        <div><dt data-text="level">Nivel</dt><dd id="level">0</dd></div>
+        <div><dt data-text="best">Mejor</dt><dd id="best">0</dd></div>
+      </dl>
+    </header>
+    <main>
+      <p class="status" role="status"></p>
+      <div class="pads" id="pads"></div>
+      <div class="actions"><button type="button" id="start" class="primary" data-text="start">Empezar</button></div>
+      <p class="help" data-text="help"></p>
+    </main>
+  </body>
+</html>

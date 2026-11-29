@@ -1,0 +1,290 @@
+{
+  "lang": {
+    "label": "Idioma"
+  },
+  "home": {
+    "heading": "VIZIUS_X: programación y música",
+    "sections": "Secciones",
+    "code": "Programación",
+    "music": "Música"
+  },
+  "bar": {
+    "label": "Barra divisoria entre programación y música",
+    "value": "Programación {code} %, música {music} %",
+    "drag": "Arrastra",
+    "release": "Suelta para entrar"
+  },
+  "intro": {
+    "skip": "Saltar intro"
+  },
+  "mark": {
+    "home": "VIZIUS_X, volver al inicio"
+  },
+  "section": {
+    "back": "Volver al inicio"
+  },
+  "code": {
+    "heading": "Programación: proyectos web de VIZIUS_X",
+    "nav": {
+      "label": "Apartados",
+      "about": "Sobre mí",
+      "github": "GitHub",
+      "projects": "Proyectos",
+      "contact": "Contacto"
+    },
+    "about": {
+      "title": "Quién soy",
+      "location": "Ubicación",
+      "scroll": "Baja para seguir"
+    },
+    "github": {
+      "title": "GitHub",
+      "since": "En GitHub desde {date}",
+      "profile": "Ver perfil",
+      "repos": "Repositorios",
+      "commits": "Commits en un año",
+      "days": "Días con actividad",
+      "followers": "Seguidores",
+      "languages": "Lenguajes",
+      "languagesNote": "Según el peso del código en mis repositorios públicos.",
+      "other": "Otros",
+      "activity": "Actividad",
+      "activityNote": "Commits en mis repositorios públicos, del {from} al {to}.",
+      "chart": "{total} commits en las últimas 53 semanas",
+      "less": "Menos",
+      "more": "Más",
+      "updated": "Datos actualizados el {date}."
+    },
+    "projects": {
+      "title": "Proyectos",
+      "tech": "Tecnología",
+      "type": "Tipo",
+      "all": "Todo",
+      "types": {
+        "client": "Para clientes",
+        "fullstack": "Fullstack",
+        "web": "Web",
+        "game": "Juegos",
+        "practice": "Prácticas"
+      },
+      "repo": "Código",
+      "try": "Probar",
+      "soon": "Demo próximamente",
+      "shot": "Vista previa de {title}",
+      "count": "Proyectos mostrados: {n}",
+      "empty": "No hay proyectos con estos filtros.",
+      "clear": "Quitar filtros",
+      "onGithub": "repositorio en GitHub"
+    },
+    "end": {
+      "title": "Y ahora, el otro lado",
+      "music": "Ir a Música"
+    },
+    "demo": {
+      "title": "Demo de {title}",
+      "reload": "Recargar",
+      "desktop": "Vista escritorio",
+      "mobile": "Vista móvil",
+      "fullscreen": "Pantalla completa",
+      "exitFullscreen": "Salir de pantalla completa",
+      "openTab": "Abrir en pestaña nueva",
+      "close": "Cerrar",
+      "checking": "Comprobando…",
+      "loading": "Cargando…",
+      "slow": "Tarda más de lo normal",
+      "ready": "Activa",
+      "down": "No disponible",
+      "downHelp": "La demo no responde ahora mismo. Puedes reintentarlo o ver el proyecto en imágenes.",
+      "retry": "Reintentar",
+      "testUser": "Cuenta de prueba",
+      "user": "Usuario",
+      "password": "Contraseña",
+      "copyHint": "Pulsa para copiar",
+      "copied": "Copiado",
+      "request": "Petición",
+      "response": "Respuesta",
+      "send": "Enviar",
+      "noResponse": "Sin respuesta: el servidor está apagado o no permite peticiones desde esta web (CORS)."
+    },
+    "contact": {
+      "title": "Contacto",
+      "intro": "Disponible para oportunidades profesionales, proyectos web y colaboraciones. Envíe su propuesta y recibirá respuesta lo antes posible.",
+      "github": "Perfil de GitHub",
+      "direct": "Enviar un correo",
+      "optional": "opcional",
+      "send": "Enviar mensaje",
+      "sending": "Enviando…",
+      "privacy": "Acepto que mis datos se usen únicamente para responder a esta petición. Solo se conservan en el correo de VIZIUS_X; no se guardan en ninguna base de datos.",
+      "fields": {
+        "name": "Nombre y apellidos",
+        "email": "Correo electrónico",
+        "company": "Empresa u organización",
+        "reason": "Motivo",
+        "message": "Mensaje"
+      },
+      "reasons": {
+        "job": "Oferta de empleo o prácticas",
+        "project": "Proyecto web",
+        "collaboration": "Colaboración",
+        "other": "Otra consulta"
+      },
+      "errors": {
+        "length": "Revise la longitud de este campo.",
+        "email": "Introduzca un correo válido.",
+        "choice": "Seleccione una opción.",
+        "privacy": "Debe aceptar el uso de los datos."
+      },
+      "result": {
+        "sent": "Mensaje enviado. Recibirá respuesta lo antes posible.",
+        "invalid": "Revise los campos marcados.",
+        "rate": "Se han enviado varios mensajes. Inténtelo más tarde.",
+        "unavailable": "No se ha podido enviar. Inténtelo más tarde."
+      }
+    }
+  },
+  "player": {
+    "label": "Reproductor",
+    "play": "Reproducir",
+    "pause": "Pausar",
+    "prev": "Canción anterior",
+    "next": "Canción siguiente",
+    "seek": "Posición",
+    "volume": "Volumen",
+    "close": "Cerrar el reproductor",
+    "failed": "No se pudo cargar el audio",
+    "download": "Descargar {title}",
+    "immersive": "Pantalla completa",
+    "exitFullscreen": "Salir de pantalla completa",
+    "downloadResult": {
+      "limit": "Se ha alcanzado el límite de descargas. Inténtalo más tarde.",
+      "busy": "Hay descargas en curso. Prueba de nuevo en unos segundos.",
+      "failed": "No se ha podido descargar. Inténtalo más tarde."
+    }
+  },
+  "music": {
+    "heading": "Música de VIZIUS_X",
+    "toCode": "Ir a Programación",
+    "nav": {
+      "label": "Apartados",
+      "discography": "Discografía",
+      "sessions": "Sesiones",
+      "clips": "Videoclips",
+      "bookings": "Booking",
+      "intro": "Quién soy",
+      "events": "Eventos"
+    },
+    "discography": {
+      "title": "Discografía",
+      "year": "Año",
+      "type": "Tipo",
+      "all": "Todo",
+      "types": {
+        "single": "Single",
+        "album": "Álbum",
+        "video": "Vídeo"
+      },
+      "typesPlural": {
+        "single": "Singles",
+        "album": "Álbumes",
+        "video": "Vídeos"
+      },
+      "tracks": "{n} canciones",
+      "play": "Reproducir {title}",
+      "pause": "Pausar {title}",
+      "pending": "Audio pendiente",
+      "showTracks": "Ver canciones",
+      "hideTracks": "Ocultar canciones",
+      "cover": "Portada de {title}",
+      "count": "Lanzamientos mostrados: {n}",
+      "empty": "No hay lanzamientos con estos filtros.",
+      "clear": "Quitar filtros",
+      "download": "Descargar",
+      "downloadTitle": "Descargar {title}"
+    },
+    "sessions": {
+      "title": "Sesiones",
+      "note": "Sesiones de DJ. La música que suena en ellas pertenece a sus artistas."
+    },
+    "clips": {
+      "title": "Videoclips",
+      "note": "Videoclips y visualizers de mis temas."
+    },
+    "video": {
+      "play": "Reproducir {title}",
+      "channel": "Canal: {name}"
+    },
+    "booking": {
+      "title": "Booking DJ",
+      "styles": "Estilos",
+      "optional": "opcional",
+      "send": "Enviar petición",
+      "sending": "Enviando…",
+      "direct": "O escríbeme directamente",
+      "privacy": "Acepto que mis datos se usen únicamente para comunicarnos sobre esta petición. Solo se conservan en el correo de VIZIUS_X; no se guardan en ninguna base de datos.",
+      "fields": {
+        "name": "Nombre",
+        "email": "Email",
+        "date": "Fecha del evento",
+        "city": "Ciudad",
+        "venue": "Sala o espacio",
+        "budget": "Presupuesto orientativo",
+        "type": "Tipo de evento",
+        "message": "Mensaje"
+      },
+      "types": {
+        "club": "Club",
+        "festival": "Festival",
+        "rave": "Rave",
+        "private": "Fiesta privada",
+        "other": "Otro"
+      },
+      "errors": {
+        "length": "Revisa la longitud de este campo.",
+        "email": "Escribe un email válido.",
+        "date": "Elige una fecha futura.",
+        "choice": "Elige una opción.",
+        "privacy": "Debes aceptar el uso de los datos."
+      },
+      "result": {
+        "sent": "Petición enviada. Te responderé pronto.",
+        "invalid": "Revisa los campos marcados.",
+        "rate": "Has enviado varias peticiones. Prueba más tarde.",
+        "unavailable": "No se pudo enviar. Inténtalo más tarde."
+      },
+      "intro": "Cuéntame cómo es tu evento y te respondo."
+    },
+    "intro": {
+      "title": "Quién soy como músico",
+      "releases": "lanzamientos",
+      "albums": "álbumes",
+      "sets": "sesiones",
+      "listen": "Escuchar mi música"
+    },
+    "events": {
+      "title": "Próximos eventos",
+      "empty": "Ningún evento programado.",
+      "host": "Organiza",
+      "post": "Ver publicación",
+      "postOf": "Ver publicación de {name}",
+      "contact": "Contactar",
+      "contactHost": "Contactar con {name}",
+      "tickets": "Entradas",
+      "ticketsFor": "Entradas para {title}",
+      "poster": "Cartel de {title}",
+      "example": "Ejemplo",
+      "exampleNote": "Datos de ejemplo para ver el diseño. No aparecen en la web publicada."
+    }
+  },
+  "footer": {
+    "label": "Contacto y redes",
+    "email": "Correo",
+    "privacy": {
+      "title": "Privacidad",
+      "who": "Responsable: Vicenç Moratinos (VIZIUS_X), {email}.",
+      "use": "Lo que escribes en los formularios se envía por correo y se usa solo para responder a tu petición y comunicarnos sobre ella, con tu consentimiento. No se guarda en ninguna base de datos ni se comparte con nadie, aparte del proveedor de correo que lo transporta.",
+      "keep": "Tus datos se conservan únicamente en ese correo. Puedes pedir verlos, corregirlos o borrarlos escribiendo a la misma dirección, y reclamar ante la Agencia Española de Protección de Datos (aepd.es).",
+      "server": "Para evitar abusos, el servidor guarda durante unos días una huella de tu dirección IP, además de sus registros técnicos de acceso.",
+      "cookies": "No hay cookies de publicidad ni de analítica. Tu navegador recuerda el idioma elegido y YouTube solo se carga cuando reproduces un vídeo. Las webs enlazadas tienen sus propias condiciones."
+    }
+  }
+}

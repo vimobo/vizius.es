@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Piedra, papel, tijera, lagarto, Spock · VIZIUS_X</title>
+    <link rel="stylesheet" href="../comun/arcade.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="../comun/arcade.js"></script>
+    <script defer src="rules.js"></script>
+    <script defer src="game.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1 data-text="title">Piedra, papel, Spock</h1>
+      <dl class="hud">
+        <div><dt data-text="you">Tú</dt><dd id="you">0</dd></div>
+        <div><dt data-text="machine">Máquina</dt><dd id="machine">0</dd></div>
+        <div><dt data-text="draws">Empates</dt><dd id="draws">0</dd></div>
+      </dl>
+    </header>
+    <main>
+      <div class="duel" aria-hidden="true">
+        <figure><div id="mine" class="slot">?</div><figcaption data-text="you">Tú</figcaption></figure>
+        <b>VS</b>
+        <figure><div id="theirs" class="slot">?</div><figcaption data-text="machine">Máquina</figcaption></figure>
+      </div>
+      <p class="status" role="status"></p>
+      <div class="actions" id="choices"></div>
+      <p class="help" data-text="help"></p>
+    </main>
+  </body>
+</html>

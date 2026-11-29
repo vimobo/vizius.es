@@ -1,0 +1,214 @@
+/* Estética común de los juegos: la de la sección Programación (azul, blanco y negro, recta). */
+:root {
+  --bg: #030308;
+  --panel: #07101f;
+  --line: rgba(92, 157, 255, 0.4);
+  --blue: #1d66f2;
+  --bright: #5c9dff;
+  --pale: #cfe0ff;
+  --text: #eef2f8;
+  --good: #44e08a;
+  --bad: #ff4d5a;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+  font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, Consolas, monospace;
+  color: var(--text);
+  background:
+    linear-gradient(rgba(92, 157, 255, 0.08) 1px, transparent 1px) 0 0 / 100% 32px,
+    linear-gradient(90deg, rgba(92, 157, 255, 0.08) 1px, transparent 1px) 0 0 / 32px 100%,
+    var(--bg);
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 10px 16px;
+  background: rgba(3, 6, 14, 0.94);
+  border-bottom: 1px solid var(--line);
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+}
+
+h1::before {
+  content: '> ';
+  color: var(--bright);
+}
+
+.hud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 0 auto;
+}
+
+.hud div {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 6px 10px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+
+.hud dt {
+  font-size: 0.66rem;
+  text-transform: uppercase;
+  color: var(--pale);
+}
+
+.hud dd {
+  min-width: 2ch;
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: min(760px, 100%);
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.help {
+  max-width: 56ch;
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--pale);
+}
+
+.status {
+  min-height: 1.6em;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.status[data-tone='good'] {
+  color: var(--good);
+}
+
+.status[data-tone='bad'] {
+  color: var(--bad);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 16px;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--bright);
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #10234a;
+}
+
+button.primary {
+  color: #fff;
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+button.primary:hover:not(:disabled) {
+  background: #3b7df5;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.icon {
+  display: block;
+  width: 100%;
+  height: 100%;
+  shape-rendering: crispEdges;
+}
+
+@media (max-width: 520px) {
+  .hud {
+    width: 100%;
+    margin: 0;
+  }
+
+  main {
+    padding: 12px;
+  }
+}
+
+/* Móvil en horizontal: todo más junto para no tener que desplazarse. */
+@media (max-height: 520px) {
+  header {
+    padding: 4px 12px;
+  }
+
+  main {
+    gap: 8px;
+    padding: 8px 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

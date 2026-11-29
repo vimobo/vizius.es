@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Supervivencia · VIZIUS_X</title>
+    <link rel="stylesheet" href="../comun/arcade.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="../comun/arcade.js"></script>
+    <script defer src="rules.js"></script>
+    <script defer src="game.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1 data-text="title">Supervivencia</h1>
+      <dl class="hud">
+        <div><dt data-text="time">Tiempo</dt><dd id="time">60</dd></div>
+        <div><dt data-text="points">Puntos</dt><dd id="points">0</dd></div>
+      </dl>
+    </header>
+    <main>
+      <div class="bars">
+        <label><span data-text="life">Vida</span><meter id="life-bar" min="0" max="100" low="30" high="60" optimum="100"></meter><b id="life">100</b></label>
+        <label><span data-text="food">Comida</span><meter id="food-bar" min="0" max="100" low="20" high="45" optimum="100"></meter><b id="food">50</b></label>
+      </div>
+      <div class="scene" id="scene" aria-hidden="true"></div>
+      <p class="status" role="status"></p>
+      <div class="actions">
+        <button type="button" id="explore" class="primary"><span data-text="explore">Explorar</span> <kbd>E</kbd></button>
+        <button type="button" id="eat"><span data-text="eat">Comer</span> (<b id="meals">0</b>) <kbd>C</kbd></button>
+        <button type="button" id="heal"><span data-text="heal">Poción</span> (<b id="potions">0</b>) <kbd>P</kbd></button>
+        <button type="button" id="start" data-text="start">Empezar</button>
+      </div>
+      <p class="help" data-text="help"></p>
+    </main>
+  </body>
+</html>

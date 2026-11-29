@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reflejos · VIZIUS_X</title>
+    <link rel="stylesheet" href="../comun/arcade.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="../comun/arcade.js"></script>
+    <script defer src="rules.js"></script>
+    <script defer src="game.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1 data-text="title">Reflejos</h1>
+      <dl class="hud">
+        <div><dt data-text="hits">Aciertos</dt><dd id="hits">0</dd></div>
+        <div><dt data-text="best">Mejor</dt><dd id="best">—</dd></div>
+      </dl>
+    </header>
+    <main>
+      <button type="button" id="pad" class="pad" disabled></button>
+      <p class="status" role="status"></p>
+      <div class="actions"><button type="button" id="start" class="primary" data-text="start">Empezar</button></div>
+      <p class="help" data-text="help"></p>
+    </main>
+  </body>
+</html>

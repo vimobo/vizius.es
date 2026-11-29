@@ -1,0 +1,71 @@
+.duel {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 5vw, 44px);
+}
+
+.duel b {
+  color: var(--bright);
+}
+
+figure {
+  margin: 0;
+  text-align: center;
+  font-size: 0.72rem;
+  color: var(--pale);
+}
+
+.slot {
+  display: grid;
+  place-items: center;
+  width: clamp(96px, 28vw, 150px);
+  aspect-ratio: 1;
+  margin-bottom: 8px;
+  padding: 18px;
+  font-size: 2.4rem;
+  color: var(--bright);
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+
+.slot .icon {
+  animation: build 0.35s steps(6);
+}
+
+#choices button {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  width: 96px;
+  padding: 10px 4px 8px;
+  font-size: 0.72rem;
+}
+
+#choices .icon {
+  width: 40px;
+  height: 40px;
+  color: var(--bright);
+}
+
+@keyframes build {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+}
+
+@media (max-width: 520px) {
+  #choices button {
+    width: 30%;
+  }
+}
+
+@media (max-height: 520px) {
+  .slot {
+    width: 68px;
+    padding: 8px;
+  }
+
+  .help {
+    display: none;
+  }
+}

@@ -1,0 +1,51 @@
+.code {
+  margin: 0;
+  padding: 10px 18px;
+  font-size: clamp(1.1rem, 5vw, 2rem);
+  font-weight: 700;
+  background: var(--panel);
+  border: 1px solid var(--bright);
+}
+
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  width: min(520px, 100%, 80vh);
+}
+
+.swatches button {
+  aspect-ratio: 1;
+  border: 2px solid var(--line);
+}
+
+/* El color es la pista: no cambia al pasar por encima. */
+.swatches button:hover:not(:disabled) {
+  background: var(--swatch);
+  border-color: #fff;
+}
+
+.swatches button {
+  background: var(--swatch);
+}
+
+.swatches button:disabled {
+  opacity: 0.25;
+}
+
+.swatches button.answer {
+  border-color: var(--good);
+  box-shadow: 0 0 0 3px var(--good);
+  opacity: 1;
+}
+
+@media (max-height: 520px) and (orientation: landscape) {
+  .swatches {
+    grid-template-columns: repeat(6, 1fr);
+    width: 100%;
+  }
+
+  .help {
+    display: none;
+  }
+}

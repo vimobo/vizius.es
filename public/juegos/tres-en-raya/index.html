@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tres en raya · VIZIUS_X</title>
+    <link rel="stylesheet" href="../comun/arcade.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="../comun/arcade.js"></script>
+    <script defer src="rules.js"></script>
+    <script defer src="game.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1 data-text="title">Tres en raya</h1>
+      <dl class="hud">
+        <div><dt>O</dt><dd id="score-O">0</dd></div>
+        <div><dt>X</dt><dd id="score-X">0</dd></div>
+        <div><dt data-text="draws">Empates</dt><dd id="score-draw">0</dd></div>
+      </dl>
+    </header>
+    <main>
+      <p class="status" role="status"></p>
+      <div class="board" id="board" role="group"></div>
+      <div class="actions"><button type="button" id="restart" class="primary" data-text="restart">Jugar de nuevo</button></div>
+      <p class="help" data-text="help"></p>
+    </main>
+  </body>
+</html>

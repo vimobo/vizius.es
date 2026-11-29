@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ejemplo JavaScript</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Tablero de píxeles</h1>
+      <p>Ejemplo local. Pulsa o arrastra para pintar.</p>
+      <div class="tools">
+        <label>Color <input id="color" type="color" value="#1d66f2" /></label>
+        <button id="erase" type="button" aria-pressed="false">Borrar píxel</button>
+        <button id="clear" type="button">Vaciar</button>
+        <output id="count">0 píxeles</output>
+      </div>
+      <div id="board" aria-label="Tablero de 16 por 16"></div>
+    </main>
+    <script src="app.js" type="module"></script>
+  </body>
+</html>

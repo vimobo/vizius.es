@@ -1,0 +1,7 @@
+node_modules/
+dist/
+media-src/
+public/api/booking.config.php
+public/api/download.config.php
+descargas/
+*.log

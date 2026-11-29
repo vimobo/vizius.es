@@ -1,0 +1,55 @@
+{
+  "site": "https://vizius.es",
+  "name": "VIZIUS_X",
+  "person": {
+    "name": "Vicenç Moratinos",
+    "alternateNames": [
+      "VIZIUS_X",
+      "VIZIUS-X"
+    ]
+  },
+  "profiles": {
+    "github": "https://github.com/vimobo",
+    "spotify": "https://open.spotify.com/artist/3t2zrG9Q6YOx8P0U4WLdV8",
+    "youtube": "https://www.youtube.com/channel/UCUrW2yh4ehRgt-GDrkMwzFA",
+    "instagram": "https://www.instagram.com/vizius_x/"
+  },
+  "pages": {
+    "home": {
+      "path": "/",
+      "image": "/og/home.jpg",
+      "title": {
+        "es": "VIZIUS_X · Desarrollador web, productor y DJ",
+        "en": "VIZIUS_X · Web developer, producer and DJ"
+      },
+      "description": {
+        "es": "Portafolio de Vicenç Moratinos (VIZIUS_X): proyectos web en PHP y JavaScript, producciones de música electrónica, sesiones como DJ y contacto.",
+        "en": "Portfolio of Vicenç Moratinos (VIZIUS_X): web projects in PHP and JavaScript, electronic music productions, DJ sets and contact."
+      }
+    },
+    "code": {
+      "path": "/code",
+      "image": "/og/code.jpg",
+      "title": {
+        "es": "Proyectos web de Vicenç Moratinos · VIZIUS_X",
+        "en": "Web projects by Vicenç Moratinos · VIZIUS_X"
+      },
+      "description": {
+        "es": "Desarrollo web en PHP y JavaScript: webs para clientes, aplicaciones y juegos que puedes probar aquí mismo, actividad en GitHub y contacto.",
+        "en": "Web development in PHP and JavaScript: client websites, applications and games you can try right here, GitHub activity and contact."
+      }
+    },
+    "music": {
+      "path": "/music",
+      "image": "/og/music.jpg",
+      "title": {
+        "es": "Música de VIZIUS_X: hard tekno, DJ y bookings",
+        "en": "VIZIUS_X music: hard tekno, DJ sets and bookings"
+      },
+      "description": {
+        "es": "Escucha y descarga la música de VIZIUS_X: hard tekno, acidcore y más. Discografía, sesiones, videoclips y contratación como DJ.",
+        "en": "Listen to and download VIZIUS_X's music: hard tekno, acidcore and more. Releases, DJ sets, music videos and DJ bookings."
+      }
+    }
+  }
+}

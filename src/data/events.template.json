@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "nombre-del-evento",
+    "date": "2027-12-31",
+    "endDate": "2027-12-31",
+    "time": "23:30",
+    "title": "Nombre del evento",
+    "venue": "Sala o espacio",
+    "city": "Ciudad",
+    "host": { "name": "Organizador", "contact": "@usuario_instagram" },
+    "post": "https://www.instagram.com/p/XXXXXXXX/",
+    "tickets": "https://example.com/entradas",
+    "poster": "nombre-del-evento.jpg",
+    "note": { "es": "Detalle opcional.", "en": "Optional detail." }
+  }
+]

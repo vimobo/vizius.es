@@ -1,0 +1,334 @@
+[
+  {
+    "slug": "odamar",
+    "type": "video",
+    "video": "5ObHRzoKmfw",
+    "title": "ODAMAR",
+    "date": "2026-10-02",
+    "cover": "ab67616d0000b273ec442a7241da55e2d353f903",
+    "spotify": "3AacoB2cw2UYMbBcKjtoFl",
+    "tracks": [
+      {
+        "slug": "odamar",
+        "title": "ODAMAR",
+        "duration": 299,
+        "youtube": "5ObHRzoKmfw",
+        "source": "CANCION DEL MAR.wav",
+        "spotify": "1UySLR7m1paUfATAsLLBv4"
+      }
+    ]
+  },
+  {
+    "slug": "devocion",
+    "type": "video",
+    "video": "llw46qN5fnU",
+    "title": "DEVOCIÓN",
+    "date": "2026-09-22",
+    "cover": "ab67616d0000b27350c8faad355195b9e640cfd6",
+    "spotify": "3zRbSHtyTsP4G5VKYVkCl9",
+    "tracks": [
+      {
+        "slug": "devocion",
+        "title": "DEVOCIÓN",
+        "duration": 338,
+        "youtube": "llw46qN5fnU",
+        "source": "fLAMNECOORRO.wav",
+        "spotify": "7bPUE0E5Zw3C4FgTDQhw1e"
+      }
+    ]
+  },
+  {
+    "slug": "ball-de-los",
+    "type": "single",
+    "title": "BALL DE L'OS",
+    "date": "2026-02-27",
+    "cover": "ab67616d0000b273216f8916e3fb32a5c8a3754b",
+    "spotify": "34gvtMjPuXgzKjCgFWKgPK",
+    "tracks": [
+      {
+        "slug": "ball-de-los",
+        "title": "BALL DE L'OS",
+        "duration": 274,
+        "youtube": "UPhQP52lhK0",
+        "source": "BALL DE L'OS master.wav",
+        "spotify": "3fZPNS3NaKJ4v1xCz1IOX5"
+      }
+    ]
+  },
+  {
+    "slug": "le-wawa",
+    "type": "single",
+    "title": "LE WAWA",
+    "date": "2026-02-13",
+    "cover": "ab67616d0000b273dad52cdd59bfb76bad517d4f",
+    "spotify": "37nelCaYPvcZcEjJ61aCJT",
+    "tracks": [
+      {
+        "slug": "le-wawa",
+        "title": "LE WAWA",
+        "duration": 349,
+        "youtube": "wmnsvp25L2I",
+        "source": "LE WAAWA master.wav",
+        "spotify": "6NqWaGP4y8rkkjUO4qEDxo"
+      }
+    ]
+  },
+  {
+    "slug": "circo-plus",
+    "type": "single",
+    "title": "CIRCO PLUS",
+    "date": "2026-01-30",
+    "cover": "ab67616d0000b273e082e8ae29e963fd8aac4491",
+    "spotify": "0EvSC2XCl0SPBIaRyW85jn",
+    "tracks": [
+      {
+        "slug": "circo-plus",
+        "title": "CIRCO PLUS",
+        "duration": 150,
+        "youtube": "mzJn_6b5zBg",
+        "source": "CIRCO PLUS ii.wav",
+        "spotify": "6Lzk8jcYRvjoAslAMIo8Zu"
+      }
+    ]
+  },
+  {
+    "slug": "dimoni-gat-remix",
+    "type": "single",
+    "title": "Dimoni Gat Remix · Tornada des Carrer des Frare",
+    "date": "2025-08-13",
+    "cover": "ab67616d0000b273f37d6926776e35dd652abb71",
+    "spotify": "0ZwjY28jxWJtk9LgWDcSAh",
+    "tracks": [
+      {
+        "slug": "dimoni-gat-remix",
+        "title": "Dimoni Gat Remix · Tornada des Carrer des Frare",
+        "duration": 208,
+        "youtube": "cvBkc0CfkiM",
+        "source": "Remix tornada des frare.wav",
+        "trimStart": 11,
+        "spotify": "1xqW3gcD0YOmredOy016q1"
+      }
+    ]
+  },
+  {
+    "slug": "save-you",
+    "type": "single",
+    "title": "Save You (for a second)",
+    "date": "2025-07-31",
+    "cover": "ab67616d0000b273de4e658a836e7578b075315b",
+    "spotify": "1EQWLwGH5jfBEAp0M9yWFv",
+    "tracks": [
+      {
+        "slug": "save-you",
+        "title": "Save You (for a second)",
+        "duration": 327,
+        "youtube": "8T153793ZH4",
+        "source": "Save You ( for a second ).wav",
+        "spotify": "4X4b5h9qd7CZy73Zt4CRRC"
+      }
+    ]
+  },
+  {
+    "slug": "mr-teknoman",
+    "type": "album",
+    "title": "MR TEKNOMAN",
+    "date": "2024-01-29",
+    "cover": "ab67616d0000b273c7e181b9b61a33a8be427d9d",
+    "spotify": "6UPLx270xjWJFblnRIWvep",
+    "tracks": [
+      {
+        "slug": "mr-teknoman-tema",
+        "title": "MR TEKNOMAN",
+        "duration": 167,
+        "source": "I:/MEGACREMA/VIZIUS-X - MR TEKNOMAN.flac",
+        "spotify": "7oNMjh7JvduH0VaQ8p9NAu",
+        "youtube": "l66h5ukllWU"
+      },
+      {
+        "slug": "gaslight",
+        "title": "GASLIGHT",
+        "duration": 161,
+        "source": "GASLIGHT.wav",
+        "spotify": "3AjDBsK4GPbQAOSZJiETvi",
+        "youtube": "TN74kTbW6yk"
+      },
+      {
+        "slug": "dark-mark",
+        "title": "DARK MARK",
+        "duration": 336,
+        "source": "I:/CREMA FABRICADA/091 - VIZIUS-X - DARK MARK.flac",
+        "spotify": "12JhzJMwnTSdox4cny1MsP",
+        "youtube": "qOkjc4NR3GY"
+      },
+      {
+        "slug": "paranoia",
+        "title": "PARANOIA",
+        "duration": 278,
+        "source": "PARANOIA II.wav",
+        "spotify": "2dEOx9c2SgxEBi4QZR0foV",
+        "youtube": "xYq6ORHIGzs"
+      },
+      {
+        "slug": "pum-pum",
+        "title": "PUM PUM",
+        "duration": 284,
+        "source": "pum pum iii.wav",
+        "spotify": "0l4GuCutnaE9GYoHilWLsI",
+        "youtube": "RkTK8KsO-8E"
+      },
+      {
+        "slug": "you-wanna",
+        "title": "YOU WANNA",
+        "duration": 432,
+        "source": "I:/CREMA FABRICADA/090 - VIZIUS-X - YOU WANNA.flac",
+        "spotify": "0Y9YWbmp7dcogqgnU7s5PF",
+        "youtube": "w1V-HkM3c_U"
+      },
+      {
+        "slug": "no-need",
+        "title": "NO NEED",
+        "duration": 326,
+        "source": "XUNGASO ii.wav",
+        "spotify": "4drKHQzMea39XuLFIyJfPX",
+        "youtube": "5EtBat2yL9U"
+      },
+      {
+        "slug": "based",
+        "title": "BASED",
+        "duration": 411,
+        "source": "BASED iii.wav",
+        "spotify": "6c6k8SzrnYTuazpeKG4Ws1",
+        "youtube": "MNiT8VukHdU"
+      }
+    ],
+    "youtubeList": "OLAK5uy_k5sZALojVOdi9zbG6mhiM2hOskN2q7sm4"
+  },
+  {
+    "slug": "ensalada-industrial",
+    "type": "single",
+    "title": "ENSALADA INDUSTRIAL",
+    "date": "2023-04-01",
+    "cover": "ab67616d0000b2739916c6ea4a25f3f61dc21db4",
+    "spotify": "1p9Ns6bedaGARBhI1msJIN",
+    "tracks": [
+      {
+        "slug": "ensalada-industrial",
+        "title": "ENSALADA INDUSTRIAL",
+        "duration": 326,
+        "source": "I:/CREMA FABRICADA/90 - VIZIUS-X - ENSALADA INDUSTRIAL.flac",
+        "spotify": "25FS3AFX68JCiUUc6qiwQs",
+        "youtube": "KzZQYg-tATo"
+      }
+    ]
+  },
+  {
+    "slug": "reaching-thao",
+    "type": "album",
+    "title": "REACHING THAO",
+    "date": "2023-02-09",
+    "cover": "ab67616d0000b2732ad465c95668ab474c4f4e6e",
+    "spotify": "4aJSNeEgeraRBpHMRqDuUW",
+    "tracks": [
+      {
+        "slug": "solar",
+        "title": "SOLAR",
+        "duration": 224,
+        "youtube": "6l0VBpg-yyw",
+        "source": "SOLAR.wav",
+        "spotify": "7jO9cfFWJftuYQXSab54FI"
+      },
+      {
+        "slug": "amahtarua",
+        "title": "AMAHTARUA",
+        "duration": 341,
+        "youtube": "dQDpb65XSFk",
+        "source": "HELI-O.wav",
+        "spotify": "1qCOTTU9U9QfvS6Qt10SKr",
+        "trimEnd": 341.3
+      },
+      {
+        "slug": "reaching-thao-tema",
+        "title": "REACHING THAO",
+        "duration": 745,
+        "youtube": "uk179KAa20M",
+        "source": "REACHING TAO.wav",
+        "spotify": "3jqek6vaWGXYWOYmkjx7Ls"
+      },
+      {
+        "slug": "mar-i-coca",
+        "title": "MAR I COCA",
+        "duration": 265,
+        "youtube": "QE9OUt2jG9E",
+        "source": "MAR _ COCA.wav",
+        "spotify": "5nsSqN0UXRWypCUsSLHLDx"
+      },
+      {
+        "slug": "himno-de-teknolandia",
+        "title": "HIMNO DE TEKNOLANDIA",
+        "duration": 260,
+        "youtube": "pJjKwHEoAaQ",
+        "source": "HIMNO DE TEKNOLANDIA.wav",
+        "spotify": "2qhU005wrGXizfTMkR2Auh"
+      }
+    ]
+  },
+  {
+    "slug": "vizius-x-i",
+    "type": "album",
+    "title": "VIZIUS-X I",
+    "date": "2022-01-21",
+    "cover": "ab67616d0000b273d031b7d4a6dfff8af5dd5aff",
+    "spotify": "4MPFcQs5J5SnWnobWUMNq9",
+    "tracks": [
+      {
+        "slug": "soul-jacket",
+        "title": "SOUL JACKET",
+        "duration": 466,
+        "source": "1- SOUL JACKET.wav",
+        "spotify": "32vCTDYwCIwJPhFlCs5w0b",
+        "youtube": "HQyqeuCrQO0"
+      },
+      {
+        "slug": "teknaso-ii",
+        "title": "TEKNASO II",
+        "duration": 384,
+        "source": "2- TEKNASO II.wav",
+        "spotify": "6sm9MYp6qdQTcKIglTnYIQ",
+        "youtube": "KWdnrlRH9IQ"
+      },
+      {
+        "slug": "parara",
+        "title": "PARARA",
+        "duration": 265,
+        "youtube": "3mULaPQxhCE",
+        "source": "3- PARARA.wav",
+        "spotify": "1IoYLvBZPPfZPJaVZvMqFa"
+      },
+      {
+        "slug": "brankota-mix",
+        "title": "BRANKOTA MIX",
+        "duration": 585,
+        "source": "4- BRANKOTA MIX.wav",
+        "spotify": "7etiWLOXe9t5QEsrXQY5JO",
+        "youtube": "_brKEtMcRJ8"
+      },
+      {
+        "slug": "80-techgroove",
+        "title": "80 TECHGROOVE",
+        "duration": 431,
+        "source": "5- 80 TECHGROOVE.wav",
+        "spotify": "069SvoU5tesZWHtmDRXhT1",
+        "youtube": "zjkosH2RBn8"
+      },
+      {
+        "slug": "vicenacho",
+        "title": "VICENACHO",
+        "duration": 318,
+        "source": "6- VICENACHO.wav",
+        "spotify": "6tWyF7h0LeNdv8eVp4vC7j",
+        "youtube": "Z8Vq9ZO5OdY"
+      }
+    ],
+    "youtubeList": "OLAK5uy_m6w8304W893O7tGyQJUJESOvITZZPVX1g"
+  }
+]

@@ -1,0 +1,51 @@
+# Protecciones para un servidor Apache (ver server/SEGURIDAD.md).
+
+# Nunca se listan carpetas.
+Options -Indexes
+
+ErrorDocument 404 /404.html
+
+# Texto comprimido y archivos con huella guardados un año: la web carga antes.
+<IfModule mod_deflate.c>
+    <IfModule mod_filter.c>
+        AddOutputFilterByType DEFLATE text/html text/css text/plain text/javascript application/javascript application/json application/xml text/xml image/svg+xml
+    </IfModule>
+</IfModule>
+<IfModule mod_headers.c>
+    <If "%{REQUEST_URI} =~ m#^/assets/#">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </If>
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# La configuración, los archivos internos de PHP y los .ht* no se sirven.
+<FilesMatch "(^\.ht|^_.*\.php$|\.config(\.example)?\.php$)">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Métodos que la web no usa.
+    RewriteCond %{REQUEST_METHOD} !^(GET|HEAD|POST|OPTIONS)$
+    RewriteRule ^ - [F]
+
+    # Otras webs no pueden reproducir las canciones y vídeos desde este servidor.
+    RewriteCond %{HTTP_REFERER} !^$
+    RewriteCond %{HTTP_HOST}@@%{HTTP_REFERER} !^([^@]+)@@https?://\1(/|$) [NC]
+    RewriteRule ^(audio|video)/ - [F,NC]
+
+    # Cada página tiene su HTML preparado (scripts/seo.mjs), también por idioma.
+    RewriteCond %{QUERY_STRING} (^|&)lang=(es|en)(&|$)
+    RewriteRule ^(index\.html)?$ /index.%2.html [L]
+
+    RewriteCond %{QUERY_STRING} (^|&)lang=(es|en)(&|$)
+    RewriteRule ^(code|music)/?$ /$1.%2.html [L]
+    RewriteRule ^(code|music)/?$ /$1.html [L]
+    # Cualquier otra dirección que no sea un archivo responde «404».
+</IfModule>

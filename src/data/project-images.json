@@ -1,0 +1,287 @@
+{
+  "landlight": {
+    "slug": "landlight",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/landlight-1280.webp",
+    "srcset": "/media/projects/landlight-640.webp 640w, /media/projects/landlight-1280.webp 1280w, /media/projects/landlight-1920.webp 1920w",
+    "points": "/media/projects/landlight-points.webp",
+    "blur": "/media/projects/landlight-blur.webp",
+    "palette": [
+      "#0b0907",
+      "#5f5344",
+      "#958771"
+    ],
+    "brightness": 0.162
+  },
+  "xavi-julez": {
+    "slug": "xavi-julez",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/xavi-julez-1280.webp",
+    "srcset": "/media/projects/xavi-julez-640.webp 640w, /media/projects/xavi-julez-1280.webp 1280w, /media/projects/xavi-julez-1920.webp 1920w",
+    "points": "/media/projects/xavi-julez-points.webp",
+    "blur": "/media/projects/xavi-julez-blur.webp",
+    "palette": [
+      "#111206",
+      "#71663d",
+      "#fefefe"
+    ],
+    "brightness": 0.699
+  },
+  "vizius": {
+    "slug": "vizius",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/vizius-1280.webp",
+    "srcset": "/media/projects/vizius-640.webp 640w, /media/projects/vizius-1280.webp 1280w, /media/projects/vizius-1920.webp 1920w",
+    "points": "/media/projects/vizius-points.webp",
+    "blur": "/media/projects/vizius-blur.webp",
+    "palette": [
+      "#06060f",
+      "#642425",
+      "#767789"
+    ],
+    "brightness": 0.077
+  },
+  "pizarra": {
+    "slug": "pizarra",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/pizarra-1280.webp",
+    "srcset": "/media/projects/pizarra-640.webp 640w, /media/projects/pizarra-1280.webp 1280w, /media/projects/pizarra-1920.webp 1920w",
+    "points": "/media/projects/pizarra-points.webp",
+    "blur": "/media/projects/pizarra-blur.webp",
+    "palette": [
+      "#4d4c4c",
+      "#e59f7b",
+      "#bcdad3"
+    ],
+    "brightness": 0.435
+  },
+  "pdf-cumpleanos": {
+    "slug": "pdf-cumpleanos",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/pdf-cumpleanos-1280.webp",
+    "srcset": "/media/projects/pdf-cumpleanos-640.webp 640w, /media/projects/pdf-cumpleanos-1280.webp 1280w, /media/projects/pdf-cumpleanos-1920.webp 1920w",
+    "points": "/media/projects/pdf-cumpleanos-points.webp",
+    "blur": "/media/projects/pdf-cumpleanos-blur.webp",
+    "palette": [
+      "#2e5942",
+      "#afbdb1",
+      "#fefefd"
+    ],
+    "brightness": 0.918
+  },
+  "floratrack": {
+    "slug": "floratrack",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/floratrack-1280.webp",
+    "srcset": "/media/projects/floratrack-640.webp 640w, /media/projects/floratrack-1280.webp 1280w, /media/projects/floratrack-1920.webp 1920w",
+    "points": "/media/projects/floratrack-points.webp",
+    "blur": "/media/projects/floratrack-blur.webp",
+    "palette": [
+      "#4a622f",
+      "#88965f",
+      "#fcfcfc"
+    ],
+    "brightness": 0.781
+  },
+  "lemonsqueezer": {
+    "slug": "lemonsqueezer",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/lemonsqueezer-1280.webp",
+    "srcset": "/media/projects/lemonsqueezer-640.webp 640w, /media/projects/lemonsqueezer-1280.webp 1280w, /media/projects/lemonsqueezer-1920.webp 1920w",
+    "points": "/media/projects/lemonsqueezer-points.webp",
+    "blur": "/media/projects/lemonsqueezer-blur.webp",
+    "palette": [
+      "#b0912f",
+      "#b3d2fc",
+      "#b5d5ff"
+    ],
+    "brightness": 0.758
+  },
+  "avoid-and-survive": {
+    "slug": "avoid-and-survive",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/avoid-and-survive-1280.webp",
+    "srcset": "/media/projects/avoid-and-survive-640.webp 640w, /media/projects/avoid-and-survive-1280.webp 1280w, /media/projects/avoid-and-survive-1600.webp 1600w",
+    "points": "/media/projects/avoid-and-survive-points.webp",
+    "blur": "/media/projects/avoid-and-survive-blur.webp",
+    "palette": [
+      "#03040b",
+      "#181825",
+      "#23293b"
+    ],
+    "brightness": 0.069
+  },
+  "supervivencia": {
+    "slug": "supervivencia",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/supervivencia-1280.webp",
+    "srcset": "/media/projects/supervivencia-640.webp 640w, /media/projects/supervivencia-1280.webp 1280w, /media/projects/supervivencia-1920.webp 1920w",
+    "points": "/media/projects/supervivencia-points.webp",
+    "blur": "/media/projects/supervivencia-blur.webp",
+    "palette": [
+      "#030309",
+      "#0f1724",
+      "#6f98e4"
+    ],
+    "brightness": 0.044
+  },
+  "simon": {
+    "slug": "simon",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/simon-1280.webp",
+    "srcset": "/media/projects/simon-640.webp 640w, /media/projects/simon-1280.webp 1280w, /media/projects/simon-1920.webp 1920w",
+    "points": "/media/projects/simon-points.webp",
+    "blur": "/media/projects/simon-blur.webp",
+    "palette": [
+      "#030409",
+      "#182e49",
+      "#ee535f"
+    ],
+    "brightness": 0.077
+  },
+  "parejas": {
+    "slug": "parejas",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/parejas-1280.webp",
+    "srcset": "/media/projects/parejas-640.webp 640w, /media/projects/parejas-1280.webp 1280w, /media/projects/parejas-1920.webp 1920w",
+    "points": "/media/projects/parejas-points.webp",
+    "blur": "/media/projects/parejas-blur.webp",
+    "palette": [
+      "#030207",
+      "#1b2637",
+      "#4e7da2"
+    ],
+    "brightness": 0.048
+  },
+  "ahorcado": {
+    "slug": "ahorcado",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/ahorcado-1280.webp",
+    "srcset": "/media/projects/ahorcado-640.webp 640w, /media/projects/ahorcado-1280.webp 1280w, /media/projects/ahorcado-1920.webp 1920w",
+    "points": "/media/projects/ahorcado-points.webp",
+    "blur": "/media/projects/ahorcado-blur.webp",
+    "palette": [
+      "#030308",
+      "#1a2e50",
+      "#2c6ce2"
+    ],
+    "brightness": 0.044
+  },
+  "tres-en-raya": {
+    "slug": "tres-en-raya",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/tres-en-raya-1280.webp",
+    "srcset": "/media/projects/tres-en-raya-640.webp 640w, /media/projects/tres-en-raya-1280.webp 1280w, /media/projects/tres-en-raya-1920.webp 1920w",
+    "points": "/media/projects/tres-en-raya-points.webp",
+    "blur": "/media/projects/tres-en-raya-blur.webp",
+    "palette": [
+      "#030308",
+      "#1e2c44",
+      "#4062a0"
+    ],
+    "brightness": 0.048
+  },
+  "piedra-papel-spock": {
+    "slug": "piedra-papel-spock",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/piedra-papel-spock-1280.webp",
+    "srcset": "/media/projects/piedra-papel-spock-640.webp 640w, /media/projects/piedra-papel-spock-1280.webp 1280w, /media/projects/piedra-papel-spock-1920.webp 1920w",
+    "points": "/media/projects/piedra-papel-spock-points.webp",
+    "blur": "/media/projects/piedra-papel-spock-blur.webp",
+    "palette": [
+      "#030409",
+      "#314058",
+      "#4d83d5"
+    ],
+    "brightness": 0.05
+  },
+  "adivina-color": {
+    "slug": "adivina-color",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/adivina-color-1280.webp",
+    "srcset": "/media/projects/adivina-color-640.webp 640w, /media/projects/adivina-color-1280.webp 1280w, /media/projects/adivina-color-1920.webp 1920w",
+    "points": "/media/projects/adivina-color-points.webp",
+    "blur": "/media/projects/adivina-color-blur.webp",
+    "palette": [
+      "#03040a",
+      "#913a67",
+      "#b97299"
+    ],
+    "brightness": 0.144
+  },
+  "reflejos": {
+    "slug": "reflejos",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/reflejos-1280.webp",
+    "srcset": "/media/projects/reflejos-640.webp 640w, /media/projects/reflejos-1280.webp 1280w, /media/projects/reflejos-1920.webp 1920w",
+    "points": "/media/projects/reflejos-points.webp",
+    "blur": "/media/projects/reflejos-blur.webp",
+    "palette": [
+      "#000003",
+      "#393d4b",
+      "#51e191"
+    ],
+    "brightness": 0.122
+  },
+  "pixel-paint": {
+    "slug": "pixel-paint",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/pixel-paint-1280.webp",
+    "srcset": "/media/projects/pixel-paint-640.webp 640w, /media/projects/pixel-paint-1280.webp 1280w, /media/projects/pixel-paint-1920.webp 1920w",
+    "points": "/media/projects/pixel-paint-points.webp",
+    "blur": "/media/projects/pixel-paint-blur.webp",
+    "palette": [
+      "#030409",
+      "#4b3752",
+      "#5564b6"
+    ],
+    "brightness": 0.062
+  },
+  "entorno-servidor": {
+    "slug": "entorno-servidor",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/entorno-servidor-1280.webp",
+    "srcset": "/media/projects/entorno-servidor-640.webp 640w, /media/projects/entorno-servidor-1280.webp 1280w, /media/projects/entorno-servidor-1920.webp 1920w",
+    "points": "/media/projects/entorno-servidor-points.webp",
+    "blur": "/media/projects/entorno-servidor-blur.webp",
+    "palette": [
+      "#030713",
+      "#24304c",
+      "#818eab"
+    ],
+    "brightness": 0.125
+  },
+  "entorno-cliente": {
+    "slug": "entorno-cliente",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/entorno-cliente-1280.webp",
+    "srcset": "/media/projects/entorno-cliente-640.webp 640w, /media/projects/entorno-cliente-1280.webp 1280w, /media/projects/entorno-cliente-1920.webp 1920w",
+    "points": "/media/projects/entorno-cliente-points.webp",
+    "blur": "/media/projects/entorno-cliente-blur.webp",
+    "palette": [
+      "#080a14",
+      "#383d4a",
+      "#8f94a1"
+    ],
+    "brightness": 0.152
+  }
+}

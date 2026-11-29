@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #eef2f8;
+  background: #05070f;
+}
+
+main {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 20px 16px;
+  text-align: center;
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.tools button {
+  min-height: 40px;
+  padding: 0 14px;
+  color: #fff;
+  background: #1d66f2;
+  border: 0;
+  cursor: pointer;
+}
+
+.tools button[aria-pressed='true'] {
+  background: #fff;
+  color: #000;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(16, 1fr);
+  gap: 2px;
+  width: min(100%, 70vh);
+  margin: 0 auto;
+  touch-action: none;
+}
+
+#board button {
+  aspect-ratio: 1;
+  padding: 0;
+  background: #141a30;
+  border: 0;
+  cursor: crosshair;
+}

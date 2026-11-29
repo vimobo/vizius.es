@@ -1,0 +1,33 @@
+.pad {
+  width: min(300px, 80vw, 48vh);
+  aspect-ratio: 1;
+  background: #10192e;
+  border: 8px solid var(--line);
+  touch-action: manipulation;
+}
+
+.pad:disabled {
+  opacity: 1;
+}
+
+.pad:hover:not(:disabled) {
+  background: #10192e;
+}
+
+/* Sin transición: el cambio tiene que verse en el instante en que ocurre. */
+.pad.go,
+.pad.go:hover:not(:disabled) {
+  background: var(--good);
+  border-color: #fff;
+}
+
+@media (max-height: 520px) {
+  .pad {
+    width: 38vh;
+    min-width: 110px;
+  }
+
+  .help {
+    display: none;
+  }
+}

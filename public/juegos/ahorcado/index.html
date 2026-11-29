@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ahorcado · VIZIUS_X</title>
+    <link rel="stylesheet" href="../comun/arcade.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="../comun/arcade.js"></script>
+    <script defer src="rules.js"></script>
+    <script defer src="game.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1 data-text="title">Ahorcado</h1>
+      <dl class="hud">
+        <div><dt data-text="lives">Vidas</dt><dd id="lives">10</dd></div>
+        <div><dt data-text="won">Ganadas</dt><dd id="won">0</dd></div>
+      </dl>
+    </header>
+    <main>
+      <p class="help" data-text="category"></p>
+      <div class="meter" id="meter" aria-hidden="true"></div>
+      <p class="word" id="word" aria-live="polite"></p>
+      <p class="status" role="status"></p>
+      <div class="letters" id="letters"></div>
+      <div class="actions"><button type="button" id="restart" class="primary" data-text="restart">Jugar de nuevo</button></div>
+    </main>
+  </body>
+</html>

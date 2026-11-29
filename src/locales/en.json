@@ -1,0 +1,290 @@
+{
+  "lang": {
+    "label": "Language"
+  },
+  "home": {
+    "heading": "VIZIUS_X: code and music",
+    "sections": "Sections",
+    "code": "Code",
+    "music": "Music"
+  },
+  "bar": {
+    "label": "Divider between code and music",
+    "value": "Code {code}%, music {music}%",
+    "drag": "Drag",
+    "release": "Release to enter"
+  },
+  "intro": {
+    "skip": "Skip intro"
+  },
+  "mark": {
+    "home": "VIZIUS_X, back to home"
+  },
+  "section": {
+    "back": "Back to home"
+  },
+  "code": {
+    "heading": "Code: web projects by VIZIUS_X",
+    "nav": {
+      "label": "Parts",
+      "about": "About",
+      "github": "GitHub",
+      "projects": "Projects",
+      "contact": "Contact"
+    },
+    "about": {
+      "title": "About me",
+      "location": "Location",
+      "scroll": "Scroll to continue"
+    },
+    "github": {
+      "title": "GitHub",
+      "since": "On GitHub since {date}",
+      "profile": "View profile",
+      "repos": "Repositories",
+      "commits": "Commits in a year",
+      "days": "Active days",
+      "followers": "Followers",
+      "languages": "Languages",
+      "languagesNote": "Weighted by code size across my public repositories.",
+      "other": "Other",
+      "activity": "Activity",
+      "activityNote": "Commits to my public repositories, {from} to {to}.",
+      "chart": "{total} commits in the last 53 weeks",
+      "less": "Less",
+      "more": "More",
+      "updated": "Data updated on {date}."
+    },
+    "projects": {
+      "title": "Projects",
+      "tech": "Technology",
+      "type": "Type",
+      "all": "All",
+      "types": {
+        "client": "Client work",
+        "fullstack": "Fullstack",
+        "web": "Web",
+        "game": "Games",
+        "practice": "Coursework"
+      },
+      "repo": "Code",
+      "try": "Try it",
+      "soon": "Demo coming soon",
+      "shot": "Preview of {title}",
+      "count": "Projects shown: {n}",
+      "empty": "No projects match these filters.",
+      "clear": "Clear filters",
+      "onGithub": "GitHub repository"
+    },
+    "end": {
+      "title": "Now, the other side",
+      "music": "Go to Music"
+    },
+    "demo": {
+      "title": "{title} demo",
+      "reload": "Reload",
+      "desktop": "Desktop view",
+      "mobile": "Mobile view",
+      "fullscreen": "Full screen",
+      "exitFullscreen": "Exit full screen",
+      "openTab": "Open in a new tab",
+      "close": "Close",
+      "checking": "Checking…",
+      "loading": "Loading…",
+      "slow": "Taking longer than usual",
+      "ready": "Live",
+      "down": "Unavailable",
+      "downHelp": "The demo is not responding right now. You can retry or look at the project in pictures.",
+      "retry": "Retry",
+      "testUser": "Test account",
+      "user": "User",
+      "password": "Password",
+      "copyHint": "Click to copy",
+      "copied": "Copied",
+      "request": "Request",
+      "response": "Response",
+      "send": "Send",
+      "noResponse": "No response: the server is off or does not allow requests from this site (CORS)."
+    },
+    "contact": {
+      "title": "Contact",
+      "intro": "Available for professional opportunities, web projects and collaborations. Send your proposal and you will receive a reply as soon as possible.",
+      "github": "GitHub profile",
+      "direct": "Send an email",
+      "optional": "optional",
+      "send": "Send message",
+      "sending": "Sending…",
+      "privacy": "I agree that my details are used only to answer this request. They are kept only in VIZIUS_X’s email inbox, not in any database.",
+      "fields": {
+        "name": "Full name",
+        "email": "Email address",
+        "company": "Company or organisation",
+        "reason": "Reason",
+        "message": "Message"
+      },
+      "reasons": {
+        "job": "Job or internship offer",
+        "project": "Web project",
+        "collaboration": "Collaboration",
+        "other": "Other enquiry"
+      },
+      "errors": {
+        "length": "Please check the length of this field.",
+        "email": "Enter a valid email address.",
+        "choice": "Choose an option.",
+        "privacy": "You must accept the use of your details."
+      },
+      "result": {
+        "sent": "Message sent. You will receive a reply as soon as possible.",
+        "invalid": "Please check the highlighted fields.",
+        "rate": "Several messages have been sent. Please try again later.",
+        "unavailable": "The message could not be sent. Please try again later."
+      }
+    }
+  },
+  "player": {
+    "label": "Player",
+    "play": "Play",
+    "pause": "Pause",
+    "prev": "Previous track",
+    "next": "Next track",
+    "seek": "Position",
+    "volume": "Volume",
+    "close": "Close the player",
+    "failed": "The audio could not be loaded",
+    "download": "Download {title}",
+    "immersive": "Full screen",
+    "exitFullscreen": "Exit full screen",
+    "downloadResult": {
+      "limit": "Download limit reached. Please try again later.",
+      "busy": "Downloads in progress. Try again in a few seconds.",
+      "failed": "The download failed. Please try again later."
+    }
+  },
+  "music": {
+    "heading": "Music by VIZIUS_X",
+    "toCode": "Go to Code",
+    "nav": {
+      "label": "Parts",
+      "discography": "Discography",
+      "sessions": "Sets",
+      "clips": "Videos",
+      "bookings": "Booking",
+      "intro": "About",
+      "events": "Events"
+    },
+    "discography": {
+      "title": "Discography",
+      "year": "Year",
+      "type": "Type",
+      "all": "All",
+      "types": {
+        "single": "Single",
+        "album": "Album",
+        "video": "Video"
+      },
+      "typesPlural": {
+        "single": "Singles",
+        "album": "Albums",
+        "video": "Videos"
+      },
+      "tracks": "{n} tracks",
+      "play": "Play {title}",
+      "pause": "Pause {title}",
+      "pending": "Audio coming soon",
+      "showTracks": "Show tracks",
+      "hideTracks": "Hide tracks",
+      "cover": "{title} cover art",
+      "count": "Releases shown: {n}",
+      "empty": "No releases match these filters.",
+      "clear": "Clear filters",
+      "download": "Download",
+      "downloadTitle": "Download {title}"
+    },
+    "sessions": {
+      "title": "DJ sets",
+      "note": "DJ sets. The music played in them belongs to its artists."
+    },
+    "clips": {
+      "title": "Music videos",
+      "note": "Music videos and visualizers for my tracks."
+    },
+    "video": {
+      "play": "Play {title}",
+      "channel": "Channel: {name}"
+    },
+    "booking": {
+      "title": "DJ booking",
+      "styles": "Styles",
+      "optional": "optional",
+      "send": "Send request",
+      "sending": "Sending…",
+      "direct": "Or email me directly",
+      "privacy": "I agree that my details are used only to communicate about this request. They are kept only in VIZIUS_X’s email inbox, not in any database.",
+      "fields": {
+        "name": "Name",
+        "email": "Email",
+        "date": "Event date",
+        "city": "City",
+        "venue": "Venue",
+        "budget": "Approximate budget",
+        "type": "Event type",
+        "message": "Message"
+      },
+      "types": {
+        "club": "Club",
+        "festival": "Festival",
+        "rave": "Rave",
+        "private": "Private party",
+        "other": "Other"
+      },
+      "errors": {
+        "length": "Check the length of this field.",
+        "email": "Enter a valid email.",
+        "date": "Pick a future date.",
+        "choice": "Choose an option.",
+        "privacy": "You need to accept the use of your details."
+      },
+      "result": {
+        "sent": "Request sent. I will get back to you soon.",
+        "invalid": "Check the highlighted fields.",
+        "rate": "You have sent several requests. Try again later.",
+        "unavailable": "It could not be sent. Try again later."
+      },
+      "intro": "Tell me about your event and I will get back to you."
+    },
+    "intro": {
+      "title": "Me as a musician",
+      "releases": "releases",
+      "albums": "albums",
+      "sets": "DJ sets",
+      "listen": "Listen to my music"
+    },
+    "events": {
+      "title": "Upcoming events",
+      "empty": "No events scheduled.",
+      "host": "Hosted by",
+      "post": "View post",
+      "postOf": "View post by {name}",
+      "contact": "Contact",
+      "contactHost": "Contact {name}",
+      "tickets": "Tickets",
+      "ticketsFor": "Tickets for {title}",
+      "poster": "Poster for {title}",
+      "example": "Example",
+      "exampleNote": "Example data to preview the design. It does not appear on the published site."
+    }
+  },
+  "footer": {
+    "label": "Contact and social media",
+    "email": "Email",
+    "privacy": {
+      "title": "Privacy",
+      "who": "Data controller: Vicenç Moratinos (VIZIUS_X), {email}.",
+      "use": "What you write in the forms is sent by email and used only to answer your request and communicate about it, with your consent. It is not stored in any database or shared with anyone, other than the email provider that carries it.",
+      "keep": "Your details are kept only in that inbox. You can ask to see, correct or delete them by writing to the same address, and you can complain to the Spanish Data Protection Agency (aepd.es).",
+      "server": "To prevent abuse, the server keeps a fingerprint of your IP address for a few days, in addition to its technical access logs.",
+      "cookies": "There are no advertising or analytics cookies. Your browser remembers the chosen language, and YouTube only loads when you play a video. Linked websites have their own terms."
+    }
+  }
+}

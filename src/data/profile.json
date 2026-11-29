@@ -1,0 +1,45 @@
+{
+  "name": "VIZIUS_X",
+  "github": "https://github.com/vimobo",
+  "showRealName": true,
+  "about": {
+    "es": [
+      "Estudio Desarrollo de Aplicaciones Web (DAW) y soy técnico en Sistemas Microinformáticos y Redes (SMR).",
+      "Me interesan el desarrollo web, los sistemas y las redes. Programo sobre todo en PHP y JavaScript.",
+      "Al otro lado de la barra hago música y pincho como DJ."
+    ],
+    "en": [
+      "I am studying Web Application Development (DAW) and hold a technician degree in Microcomputer Systems and Networks (SMR).",
+      "I am into web development, systems and networking. I mostly write PHP and JavaScript.",
+      "On the other side of the bar I make music and play as a DJ."
+    ]
+  },
+  "worlds": {
+    "code": {
+      "title": { "es": "Programación", "en": "Code" },
+      "tagline": { "es": "PHP · JavaScript · fullstack", "en": "PHP · JavaScript · fullstack" },
+      "summary": {
+        "es": "Proyectos web, backends y aplicaciones completas, con mi actividad en GitHub.",
+        "en": "Web projects, backends and complete applications, plus my GitHub activity."
+      },
+      "tags": {
+        "es": ["PHP", "JavaScript", "Fullstack", "GitHub: vimobo"],
+        "en": ["PHP", "JavaScript", "Fullstack", "GitHub: vimobo"]
+      },
+      "action": { "es": "Entrar en programación", "en": "Enter code" }
+    },
+    "music": {
+      "title": { "es": "Música", "en": "Music" },
+      "tagline": { "es": "Producción propia · DJ", "en": "Own productions · DJ" },
+      "summary": {
+        "es": "Mis canciones con un fondo que reacciona al sonido, vídeos y bookings como DJ.",
+        "en": "My tracks over a sound-reactive backdrop, videos and DJ bookings."
+      },
+      "tags": {
+        "es": ["Singles y álbumes", "Vídeos", "DJ booking"],
+        "en": ["Singles and albums", "Videos", "DJ booking"]
+      },
+      "action": { "es": "Entrar en música", "en": "Enter music" }
+    }
+  }
+}

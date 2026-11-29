@@ -1,0 +1,53 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  width: min(480px, 100%, 72vh);
+}
+
+.board button {
+  aspect-ratio: 1;
+  padding: 0;
+  font-size: clamp(0.56rem, 2.2vw, 0.78rem);
+  background:
+    repeating-linear-gradient(45deg, transparent 0 6px, rgba(92, 157, 255, 0.18) 6px 12px),
+    var(--panel);
+}
+
+.board button.open,
+.board button.open:hover:not(:disabled) {
+  background: var(--card);
+  border-color: #fff;
+  animation: flip 0.25s steps(5);
+}
+
+.board button.open span {
+  padding: 2px 4px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.board button.open:disabled {
+  opacity: 1;
+}
+
+.board button.done {
+  visibility: hidden;
+}
+
+@keyframes flip {
+  from {
+    transform: scaleX(0.1);
+  }
+}
+
+@media (max-height: 520px) and (orientation: landscape) {
+  .board {
+    grid-template-columns: repeat(6, 1fr);
+    width: min(100%, 130vh);
+  }
+
+  .help {
+    display: none;
+  }
+}

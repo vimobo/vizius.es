@@ -1,0 +1,70 @@
+[
+  {
+    "slug": "ejemplo-php",
+    "title": { "es": "Ejemplo PHP", "en": "PHP example" },
+    "art": "EJEMPLO PHP",
+    "type": "fullstack",
+    "stack": ["PHP"],
+    "repo": "https://github.com/vimobo",
+    "demoUrl": "http://localhost:5182/",
+    "healthUrl": "http://localhost:5182/health.php",
+    "mode": "iframe",
+    "testUser": { "user": "demo", "password": "demo" },
+    "description": {
+      "es": "Ejemplo local para probar la ventana de demos: inicio de sesión y notas en PHP. Solo aparece en desarrollo.",
+      "en": "Local example to try the demo window: login and notes in PHP. Shown in development only."
+    }
+  },
+  {
+    "slug": "ejemplo-js",
+    "title": { "es": "Ejemplo JavaScript", "en": "JavaScript example" },
+    "art": "EJEMPLO JS",
+    "type": "web",
+    "stack": ["JavaScript", "HTML", "CSS"],
+    "repo": "https://github.com/vimobo",
+    "demoUrl": "http://localhost:5181/",
+    "mode": "iframe",
+    "description": {
+      "es": "Ejemplo local: un tablero para dibujar píxeles. Solo aparece en desarrollo.",
+      "en": "Local example: a pixel drawing board. Shown in development only."
+    }
+  },
+  {
+    "slug": "ejemplo-api",
+    "title": { "es": "Ejemplo API", "en": "API example" },
+    "art": "EJEMPLO API",
+    "type": "fullstack",
+    "stack": ["JavaScript"],
+    "repo": "https://github.com/vimobo",
+    "demoUrl": "http://localhost:5183",
+    "healthUrl": "http://localhost:5183/health",
+    "mode": "api",
+    "requests": [
+      {
+        "label": { "es": "Listar canciones", "en": "List tracks" },
+        "method": "GET",
+        "path": "/api/songs"
+      },
+      {
+        "label": { "es": "Una canción", "en": "One track" },
+        "method": "GET",
+        "path": "/api/songs/2"
+      },
+      {
+        "label": { "es": "Enviar un mensaje", "en": "Send a message" },
+        "method": "POST",
+        "path": "/api/echo",
+        "body": { "message": "hola" }
+      },
+      {
+        "label": { "es": "Ruta que no existe", "en": "Missing route" },
+        "method": "GET",
+        "path": "/api/nada"
+      }
+    ],
+    "description": {
+      "es": "Ejemplo local de un backend sin interfaz, con peticiones de muestra. Solo aparece en desarrollo.",
+      "en": "Local example of a backend without a UI, with sample requests. Shown in development only."
+    }
+  }
+]

@@ -1,0 +1,46 @@
+.pads {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  width: min(360px, 100%, 52vh);
+}
+
+.pads button {
+  position: relative;
+  aspect-ratio: 1;
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.85);
+  background: var(--pad);
+  border: 3px solid transparent;
+  opacity: 0.38;
+  touch-action: manipulation;
+}
+
+.pads button:hover:not(:disabled) {
+  background: var(--pad);
+  opacity: 0.6;
+}
+
+.pads button:disabled {
+  opacity: 0.38;
+}
+
+/* Encendido: lo marca la secuencia o la pulsación. */
+.pads button.lit,
+.pads button.lit:disabled,
+.pads button.lit:hover {
+  border-color: #fff;
+  box-shadow: 0 0 24px var(--pad);
+  opacity: 1;
+}
+
+@media (max-height: 520px) {
+  .pads {
+    width: 44vh;
+    min-width: 150px;
+  }
+
+  .help {
+    display: none;
+  }
+}

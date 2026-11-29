@@ -1,0 +1,368 @@
+[
+  {
+    "slug": "landlight",
+    "title": "Landlight",
+    "type": "client",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "repo": "https://github.com/vimobo/vimobo.github.io",
+    "demoUrl": "https://landlight.es/",
+    "mode": "iframe",
+    "description": {
+      "es": "Web de Land Light, un festival de creación de instalaciones efímeras en Teruel.",
+      "en": "Website for Land Light, an ephemeral installation art festival in Teruel."
+    }
+  },
+  {
+    "slug": "xavi-julez",
+    "title": "Xavi Julez",
+    "type": "client",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "repo": "https://github.com/vimobo/xavijulez.net",
+    "demoUrl": "https://landlight.es/xavijulez.net/",
+    "mode": "iframe",
+    "description": {
+      "es": "Portafolio web de Xavi Julez: dirección de fotografía y etalonaje.",
+      "en": "Portfolio website for Xavi Julez: cinematography and colour grading."
+    }
+  },
+  {
+    "slug": "vizius",
+    "title": "vizius.es",
+    "type": "client",
+    "stack": [
+      "Vue",
+      "JavaScript",
+      "Three.js",
+      "GSAP"
+    ],
+    "demoUrl": "/",
+    "address": "vizius.es",
+    "mode": "iframe",
+    "self": true,
+    "localized": true,
+    "description": {
+      "es": "Esta misma web: el portafolio de programación y música de VIZIUS_X, con partículas en WebGL.",
+      "en": "This very website: the VIZIUS_X programming and music portfolio, with WebGL particles."
+    }
+  },
+  {
+    "slug": "pizarra",
+    "title": "Pizarra",
+    "type": "web",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Firebase"
+    ],
+    "repo": "https://github.com/vimobo/Pizarra",
+    "demoUrl": null,
+    "mode": "iframe",
+    "description": {
+      "es": "Aplicación de notas con registro e inicio de sesión: crea, edita, colorea y arrastra tus notas, guardadas en Firebase Firestore.",
+      "en": "Notes app with sign-up and login: create, edit, colour and drag your notes, stored in Firebase Firestore."
+    }
+  },
+  {
+    "slug": "pdf-cumpleanos",
+    "title": {
+      "es": "PDF de cumpleaños",
+      "en": "Birthday PDF"
+    },
+    "type": "fullstack",
+    "stack": [
+      "PHP",
+      "FPDF"
+    ],
+    "repo": "https://github.com/vimobo/EquipoLimonPdfTest",
+    "demoUrl": null,
+    "mode": "iframe",
+    "description": {
+      "es": "Generador en PHP de felicitaciones en PDF con la librería FPDF. Proyecto del Equipo Limón.",
+      "en": "A PHP generator of birthday PDFs using the FPDF library. A Team Limón project."
+    }
+  },
+  {
+    "slug": "floratrack",
+    "title": "FloraTrack",
+    "type": "fullstack",
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "Angular",
+      "TypeScript"
+    ],
+    "repo": "https://github.com/vimobo/Ctrl-Play",
+    "demoUrl": null,
+    "mode": "iframe",
+    "description": {
+      "es": "Gestión de plantas de interior con asistente botánico de IA, API REST en Spring Boot y frontend en Angular. Proyecto final de las prácticas en NTTData.",
+      "en": "Indoor plant manager with an AI botanical assistant, a Spring Boot REST API and an Angular front end. Final internship project at NTTData."
+    }
+  },
+  {
+    "slug": "lemonsqueezer",
+    "title": "LemonSqueezer",
+    "type": "game",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "repo": "https://github.com/ProfitCoder/LemonSqueezer",
+    "demoUrl": "https://profitcoder.github.io/LemonSqueezer/",
+    "mode": "iframe",
+    "description": {
+      "es": "Juego incremental de exprimir limones: suma puntos y compra mejoras. Hecho en equipo como Equipo Limón.",
+      "en": "An incremental lemon-squeezing clicker: earn points and buy upgrades. Built as a team, Lemon Team."
+    }
+  },
+  {
+    "slug": "avoid-and-survive",
+    "title": "Avoid & Survive",
+    "type": "game",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "repo": "https://github.com/vimobo/Hakcatron-ViTeam",
+    "demoUrl": "https://landlight.es/Hakcatron-ViTeam/",
+    "mode": "iframe",
+    "description": {
+      "es": "Juego de navegador de esquivar y sobrevivir, creado para una hackathon de JavaScript.",
+      "en": "A dodge-and-survive browser game, made for a JavaScript hackathon."
+    }
+  },
+  {
+    "slug": "supervivencia",
+    "title": {
+      "es": "Supervivencia",
+      "en": "Survival"
+    },
+    "type": "game",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "repo": "https://github.com/vimobo/Desarrollo_Web_Entorno_Cliente/tree/master/UD2/supervivencia",
+    "demoUrl": "/juegos/supervivencia/index.html",
+    "mode": "iframe",
+    "localized": true,
+    "description": {
+      "es": "Aguanta un minuto gestionando vida y comida: explora, esquiva enemigos y trampas y suma monedas.",
+      "en": "Last a minute managing health and food: explore, survive enemies and traps and collect coins."
+    }
+  },
+  {
+    "slug": "simon",
+    "title": {
+      "es": "Simón dice",
+      "en": "Simon says"
+    },
+    "type": "game",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "repo": "https://github.com/vimobo/Desarrollo_Web_Entorno_Cliente/tree/master/UD4/wsb1_2",
+    "demoUrl": "/juegos/simon/index.html",
+    "mode": "iframe",
+    "localized": true,
+    "description": {
+      "es": "Memoriza y repite una secuencia de colores que crece en cada nivel.",
+      "en": "Memorise and repeat a colour sequence that grows every level."
+    }
+  },
+  {
+    "slug": "parejas",
+    "title": {
+      "es": "Parejas",
+      "en": "Memory pairs"
+    },
+    "type": "game",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "repo": "https://github.com/vimobo/Desarrollo_Web_Entorno_Cliente/tree/master/UD5/e3",
+    "demoUrl": "/juegos/parejas/index.html",
+    "mode": "iframe",
+    "localized": true,
+    "description": {
+      "es": "Encuentra las seis parejas de colores, generados al azar en cada partida.",
+      "en": "Find the six pairs of colours, randomly generated every game."
+    }
+  },
+  {
+    "slug": "ahorcado",
+    "title": {
+      "es": "Ahorcado",
+      "en": "Hangman"
+    },
+    "type": "game",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "repo": "https://github.com/vimobo/Desarrollo_Web_Entorno_Cliente/tree/master/UD5/e3",
+    "demoUrl": "/juegos/ahorcado/index.html",
+    "mode": "iframe",
+    "localized": true,
+    "description": {
+      "es": "Adivina la ciudad letra a letra antes de quedarte sin vidas.",
+      "en": "Guess the city letter by letter before you run out of lives."
+    }
+  },
+  {
+    "slug": "tres-en-raya",
+    "title": {
+      "es": "Tres en raya",
+      "en": "Tic-tac-toe"
+    },
+    "type": "game",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "repo": "https://github.com/vimobo/Desarrollo_Web_Entorno_Cliente/tree/master/UD4/tresenraya",
+    "demoUrl": "/juegos/tres-en-raya/index.html",
+    "mode": "iframe",
+    "localized": true,
+    "description": {
+      "es": "El clásico para dos jugadores, con marcador y aviso de empate.",
+      "en": "The two-player classic, with a scoreboard and draw detection."
+    }
+  },
+  {
+    "slug": "piedra-papel-spock",
+    "title": {
+      "es": "Piedra, papel, Spock",
+      "en": "Rock, paper, Spock"
+    },
+    "type": "game",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "repo": "https://github.com/vimobo/Desarrollo_Web_Entorno_Cliente/tree/master/UD3/ws5%20copy",
+    "demoUrl": "/juegos/piedra-papel-spock/index.html",
+    "mode": "iframe",
+    "localized": true,
+    "description": {
+      "es": "Piedra, papel, tijera, lagarto, Spock contra la máquina, programado con clases.",
+      "en": "Rock, paper, scissors, lizard, Spock against the machine, built with classes."
+    }
+  },
+  {
+    "slug": "adivina-color",
+    "title": {
+      "es": "Adivina el color",
+      "en": "Guess the colour"
+    },
+    "type": "game",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "repo": "https://github.com/vimobo/Desarrollo_Web_Entorno_Cliente/tree/master/UD4/guessColor",
+    "demoUrl": "/juegos/adivina-color/index.html",
+    "mode": "iframe",
+    "localized": true,
+    "description": {
+      "es": "Lee un código RGB y encuentra su color entre seis.",
+      "en": "Read an RGB code and find its colour among six."
+    }
+  },
+  {
+    "slug": "reflejos",
+    "title": {
+      "es": "Reflejos",
+      "en": "Reflexes"
+    },
+    "type": "game",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "repo": "https://github.com/vimobo/Desarrollo_Web_Entorno_Cliente/tree/master/UD4/wsb1",
+    "demoUrl": "/juegos/reflejos/index.html",
+    "mode": "iframe",
+    "localized": true,
+    "description": {
+      "es": "Pulsa el cuadrado en cuanto se ponga verde y mide tu tiempo de reacción.",
+      "en": "Hit the square as soon as it turns green and time your reaction."
+    }
+  },
+  {
+    "slug": "pixel-paint",
+    "title": "Pixel Paint",
+    "type": "web",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "demoUrl": "/apps/pixel-paint/index.html",
+    "mode": "iframe",
+    "localized": true,
+    "description": {
+      "es": "Tablero para dibujar píxel a píxel, con paleta, goma y manejo con ratón, dedo o teclado.",
+      "en": "A pixel-by-pixel drawing board with a palette and eraser, for mouse, touch or keyboard."
+    }
+  },
+  {
+    "slug": "entorno-servidor",
+    "art": "PHP SERVER",
+    "title": {
+      "es": "Entorno servidor",
+      "en": "Server-side practice"
+    },
+    "type": "practice",
+    "stack": [
+      "PHP"
+    ],
+    "repo": "https://github.com/vimobo/Desarrollo_Web_Entorno_Servidor",
+    "demoUrl": null,
+    "mode": "iframe",
+    "description": {
+      "es": "Ejercicios y programas de la asignatura Desarrollo Web en Entorno Servidor.",
+      "en": "Exercises and programs from the server-side web development course."
+    }
+  },
+  {
+    "slug": "entorno-cliente",
+    "art": "JS CLIENT",
+    "title": {
+      "es": "Entorno cliente",
+      "en": "Client-side practice"
+    },
+    "type": "practice",
+    "stack": [
+      "JavaScript"
+    ],
+    "repo": "https://github.com/vimobo/Desarrollo_Web_Entorno_Cliente",
+    "demoUrl": null,
+    "mode": "iframe",
+    "description": {
+      "es": "Actividades y ejercicios de la asignatura Desarrollo Web en Entorno Cliente.",
+      "en": "Activities and exercises from the client-side web development course."
+    }
+  }
+]
