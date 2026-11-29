@@ -75,12 +75,15 @@ const pick = (value, locale) => (value && typeof value === 'object' ? value[loca
 export function structuredData(meta, { seo, projects, releases, bookings }) {
   const id = (name) => `${seo.site}/#${name}`
   const { spotify, youtube, instagram } = seo.profiles
+  // Otras formas de escribir el nombre con las que también se busca.
+  const otherNames = seo.person.alternateNames.filter((name) => name !== seo.name)
   const graph = [
     {
       '@type': 'WebSite',
       '@id': id('web'),
       url: `${seo.site}/`,
       name: seo.name,
+      alternateName: otherNames,
       inLanguage: LOCALES,
       author: { '@id': id('persona') },
     },
@@ -97,8 +100,9 @@ export function structuredData(meta, { seo, projects, releases, bookings }) {
       '@type': 'MusicGroup',
       '@id': id('artista'),
       name: seo.name,
-      alternateName: 'VIZIUS-X',
-      url: pageUrl(seo, 'music'),
+      alternateName: otherNames,
+      // La web oficial del artista es la portada, no su apartado de música.
+      url: `${seo.site}/`,
       genre: bookings.styles,
       sameAs: [spotify, youtube, instagram],
       member: { '@id': id('persona') },
@@ -151,7 +155,8 @@ export function fallbackHtml(meta, { seo, messages, profile, artist, projects, r
     ['code', t('home.code')],
     ['music', t('home.music')],
   ]
-    .map(([name, text]) => link(`${seo.pages[name].path}?lang=${locale}`, text))
+    // En español la portada se enlaza sin parámetros, para que todo apunte a una sola dirección.
+    .map(([name, text]) => link(name === 'home' && locale === 'es' ? '/' : `${seo.pages[name].path}?lang=${locale}`, text))
     .join(' · ')
 
   let body = ''
@@ -162,7 +167,7 @@ export function fallbackHtml(meta, { seo, messages, profile, artist, projects, r
         return `<h2>${link(`${seo.pages[world].path}?lang=${locale}`, data.title[locale])}</h2><p>${escape(data.summary[locale])}</p>`
       })
       .join('')
-    body += paragraphs(profile.about[locale])
+    body += paragraphs([artist.bio[locale][0], ...profile.about[locale]])
   } else if (page === 'code') {
     const items = projects.map((project) => {
       const url = projectUrl(seo, project)

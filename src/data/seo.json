@@ -6,6 +6,7 @@
     "alternateNames": [
       "VIZIUS_X",
       "VIZIUS-X",
+      "Vizius X",
       "Vizius"
     ]
   },
@@ -20,12 +21,12 @@
       "path": "/",
       "image": "/og/home.jpg",
       "title": {
-        "es": "VIZIUS_X · Desarrollador web, productor y DJ",
-        "en": "VIZIUS_X · Web developer, producer and DJ"
+        "es": "VIZIUS-X · Web oficial: música, DJ y programación",
+        "en": "VIZIUS-X · Official website: music, DJ and code"
       },
       "description": {
-        "es": "Portafolio de Vicenç Moratinos (VIZIUS_X): proyectos web en PHP y JavaScript, producciones de música electrónica, sesiones como DJ y contacto.",
-        "en": "Portfolio of Vicenç Moratinos (VIZIUS_X): web projects in PHP and JavaScript, electronic music productions, DJ sets and contact."
+        "es": "Web oficial de VIZIUS-X (Vicenç Moratinos): música electrónica y sesiones como DJ, proyectos de programación web y contacto.",
+        "en": "Official website of VIZIUS-X (Vicenç Moratinos): electronic music and DJ sets, web development projects and contact."
       }
     },
     "code": {
@@ -44,8 +45,8 @@
       "path": "/music",
       "image": "/og/music.jpg",
       "title": {
-        "es": "Música de VIZIUS_X: hard tekno, DJ y bookings",
-        "en": "VIZIUS_X music: hard tekno, DJ sets and bookings"
+        "es": "Música: hard tekno, DJ y bookings · VIZIUS_X",
+        "en": "Music: hard tekno, DJ sets and bookings · VIZIUS_X"
       },
       "description": {
         "es": "Escucha y descarga la música de VIZIUS_X: hard tekno, acidcore y más. Discografía, sesiones, videoclips y contratación como DJ.",

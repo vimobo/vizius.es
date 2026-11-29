@@ -66,6 +66,21 @@ test('el HTML de cada página lleva su cabecera, sus datos y su texto', () => {
   for (const release of data.releases) assert.ok(music.includes(release.spotify), release.slug)
 })
 
+test('al buscar el nombre, la página que lo representa es la portada', () => {
+  for (const lang of ['es', 'en']) {
+    assert.ok(seo.pages.home.title[lang].startsWith('VIZIUS-X'), lang)
+    for (const page of ['code', 'music']) assert.ok(!seo.pages[page].title[lang].startsWith('VIZIUS'), `${page} ${lang}`)
+  }
+  const music = renderPage(template, pageMeta(seo, 'music', 'es'), data)
+  const graph = JSON.parse(music.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1])['@graph']
+  for (const type of ['WebSite', 'MusicGroup']) {
+    const node = graph.find((item) => item['@type'] === type)
+    assert.equal(node.url, `${seo.site}/`, type)
+    assert.ok(node.alternateName.includes('Vizius X'), type)
+  }
+  assert.ok(music.includes('<a href="/">VIZIUS_X</a>'))
+})
+
 test('los textos no pueden romper el HTML', () => {
   const hostile = structuredClone(data)
   hostile.projects[0].description.es = '<script>alert(1)</script> "comillas" </main>'

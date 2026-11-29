@@ -7,6 +7,7 @@ import { useWorldNav } from '../composables/useWorldNav.js'
 import { STEP_PANELS } from '../engine/intro.js'
 import { intro, pointer, reducedMotion, split, ticker } from '../engine/stage.js'
 import profile from '../data/profile.json'
+import seo from '../data/seo.json'
 import { locale, t, tr } from '../i18n/index.js'
 
 const OPEN_AT = 0.64 // fracción de pantalla a partir de la que se muestra el detalle
@@ -106,6 +107,8 @@ onBeforeUnmount(() => stopHover?.())
 <template>
   <main class="home" :class="{ 'is-waiting': step < STEP_PANELS, 'is-aligned': aligned }">
     <h1 class="sr-only">{{ t('home.heading') }}</h1>
+    <!-- Presenta la web a quien no ve el diseño: lectores de pantalla y buscadores. -->
+    <p class="sr-only">{{ tr(seo.pages.home.description) }}</p>
 
     <div
       v-for="world in worlds"

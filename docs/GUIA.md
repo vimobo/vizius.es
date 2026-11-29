@@ -308,6 +308,8 @@ El sitio de nginx es `server/nginx-vizius.es.conf`; en un alojamiento con Apache
 - `npm run build` ejecuta después `scripts/seo.mjs`, que escribe en `dist/` el HTML de cada
   página e idioma, `sitemap.xml`, `robots.txt` y `404.html`. Para publicar usa siempre
   `npm run build`, no `vite build`.
+- Para que al buscar tu nombre salga la portada, solo su título empieza por «VIZIUS-X»; en
+  `/code` y `/music` el nombre va al final. Mantenlo así (una prueba lo comprueba).
 - Las imágenes que salen al compartir un enlace están en `public/og/` (1200 × 630). Son capturas
   de la web: cámbialas a mano si cambia mucho el diseño.
 - Si cambias el dominio, cambia `site` en `seo.json`, los `server_name` y la redirección de
@@ -321,8 +323,9 @@ Cuando la web esté publicada:
    con el registro DNS que te pida.
 2. En «Sitemaps», envía `https://vizius-x.es/sitemap.xml`.
 3. En «Inspección de URLs», pide la indexación de la portada, `/code` y `/music`.
-4. Pon `vizius-x.es` en tus perfiles de GitHub, Spotify, YouTube e Instagram: esos enlaces son
-   lo que más ayuda a que te encuentren.
+4. Pon `https://vizius-x.es/` (la portada, no `/music` ni `/code`) en tus perfiles de GitHub,
+   Spotify, YouTube e Instagram, donde dejen poner una web: esos enlaces son lo que más ayuda a
+   que te encuentren.
 
 ## Copias de seguridad
 

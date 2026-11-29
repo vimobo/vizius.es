@@ -1,6 +1,6 @@
 # Prompt: portafolio personal VIZIUS_X
 
-> Borrador v32. Lo que está entre `[CORCHETES]` falta por rellenar.
+> Borrador v33. Lo que está entre `[CORCHETES]` falta por rellenar.
 
 ## 1. Rol y objetivo
 
@@ -324,6 +324,7 @@ Móvil, tablet y escritorio son diseños pensados cada uno, no una versión enco
 - `sitemap.xml`, `robots.txt` y una página «404» real para las direcciones que no existen.
 - Dominio: `https://vizius-x.es`. Solo se publican datos que ya se ven en la web.
 - La web debe encontrarse también buscando «Vizius»: figura como nombre alternativo en los datos estructurados.
+- **Al buscar «vizius x» debe salir la portada**, no `/music` ni `/code`. Solo la portada empieza su título por el nombre («VIZIUS-X · Web oficial…»), se presenta como web oficial, figura como la dirección del artista en los datos estructurados y recibe los enlaces internos. `/music` y `/code` siguen indexadas. Google decide el orden: esto lo favorece, no lo garantiza.
 
 ## 14. Despliegue
 
