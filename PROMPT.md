@@ -1,6 +1,6 @@
 # Prompt: portafolio personal VIZIUS_X
 
-> Borrador v24. Lo que está entre `[CORCHETES]` falta por rellenar.
+> Borrador v25. Lo que está entre `[CORCHETES]` falta por rellenar.
 
 ## 1. Rol y objetivo
 
@@ -320,7 +320,7 @@ Móvil, tablet y escritorio son diseños pensados cada uno, no una versión enco
 
 ## 14. Despliegue
 
-La web es estática (build de Vite) y puede ir en cualquier hosting: `[HOSTING]`. Cada demo se despliega por separado donde mejor le convenga, con un registro DNS de su subdominio. Dominio: `[vizius.es]`. El desarrollo se hace en Windows 11 y todo debe poder probarse en local, con demos de ejemplo en otros puertos.
+La web es estática (build de Vite), con un poco de PHP para los formularios y las descargas. Se publica en mi **servidor de casa** (Ubuntu 24.04 con **nginx**), que ya atiende **muchas otras webs**: el despliegue solo añade una carpeta y un archivo de sitio, no cambia nada de las demás y se comprueba antes y después. Se actualiza con git (`git push` y `server/desplegar.sh`, sin `sudo`); la primera instalación, en `server/DESPLIEGUE.md`. Dominio: `vizius.es`. Cada demo se despliega por separado donde mejor le convenga, con un registro DNS de su subdominio. El desarrollo se hace en Windows 11 y todo debe poder probarse en local, con demos de ejemplo en otros puertos.
 
 ## 15. Forma de trabajar
 

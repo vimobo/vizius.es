@@ -6,6 +6,7 @@ El fondo es un espacio de partículas en WebGL que reconstruye las imágenes y r
 
 - **Para modificarlo:** [docs/GUIA.md](docs/GUIA.md)
 - **Qué se pidió y por qué (especificación):** [PROMPT.md](PROMPT.md)
+- **Publicarlo en el servidor:** [server/DESPLIEGUE.md](server/DESPLIEGUE.md)
 - **Servidor y seguridad:** [server/SEGURIDAD.md](server/SEGURIDAD.md)
 - **Envío de los formularios:** [server/CORREO.md](server/CORREO.md)
 
@@ -97,10 +98,10 @@ Restos sin uso, que se pueden borrar: `demos-ejemplo/`, `scripts/demos.mjs`,
 
 Funciona en local y las 114 pruebas pasan. Falta:
 
-- [ ] **Publicarla.** El 27 de noviembre `vizius.es` no existía en el DNS. Hace falta dominio y
-      alojamiento con PHP.
+- [ ] **Publicarla.** El 27 de noviembre `vizius.es` no existía en el DNS. Hace falta registrar
+      el dominio y seguir [server/DESPLIEGUE.md](server/DESPLIEGUE.md) en el servidor de casa.
 - [ ] **Activar el envío de correo en el servidor** ([server/CORREO.md](server/CORREO.md)); sin eso
       los formularios no envían. El destino ya está configurado.
-- [ ] **Control de versiones.** El proyecto no usa git ni tiene copia automática.
+- [ ] **Copia de `media-src/`, `descargas/` y los originales:** git no los guarda.
 - [ ] **Probarla** en móviles reales, Safari, Firefox y con lector de pantalla.
 - [ ] Añadir eventos cuando los haya (ahora la lista está vacía).

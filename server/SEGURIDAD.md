@@ -33,10 +33,13 @@ Si la carpeta tiene que estar en otro sitio, indícalo en `api/download.config.p
 ## Lo que debe hacer el servidor
 
 - **HTTPS** obligatorio.
-- **Apache:** `public/.htaccess` ya viene en `dist/`. Comprueba que `AllowOverride` lo permita.
-  En la configuración del servidor (no se puede desde `.htaccess`) pon `TraceEnable off`,
-  activa `mod_reqtimeout` y usa un `Timeout` bajo (30 s).
-- **nginx:** usa `nginx.conf.example`.
+- **nginx (el servidor de casa):** usa `nginx-vizius.es.conf` (pasos en
+  [DESPLIEGUE.md](DESPLIEGUE.md)). Es el archivo de un solo sitio y repite el límite de 2 y 8
+  descargas a la vez, porque nginx recoge la canción enseguida y PHP termina antes que el
+  visitante.
+- **Apache (otro alojamiento):** `public/.htaccess` ya viene en `dist/`. Comprueba que
+  `AllowOverride` lo permita. En la configuración del servidor (no se puede desde `.htaccess`)
+  pon `TraceEnable off`, activa `mod_reqtimeout` y usa un `Timeout` bajo (30 s).
 - Si hay un proxy o CDN delante, configura el servidor para que PHP reciba la IP real del
   visitante en `REMOTE_ADDR`. Si no, todos compartirían los mismos límites.
 

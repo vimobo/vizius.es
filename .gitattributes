@@ -1,0 +1,3 @@
+# Lo que se ejecuta en el servidor (Linux) siempre con finales de línea de Linux.
+*.sh text eol=lf
+*.conf text eol=lf

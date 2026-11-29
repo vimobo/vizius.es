@@ -278,19 +278,24 @@ fuera de Vue, para no perder rendimiento.
 
 ## Publicar en internet
 
-1. Necesitas el dominio y un alojamiento **con PHP** y HTTPS.
-2. `npm run music` (si cambió la música), `npm test` y `npm run build`.
-3. Sube el contenido de `dist/` a la carpeta pública.
-4. Sube `descargas/` **al lado** de la carpeta pública, nunca dentro.
-5. Configura el envío de correo en el servidor ([CORREO.md](../server/CORREO.md)).
-6. Prueba: entrar directamente en `/code` y `/music`, enviar los dos formularios y descargar una
-   canción.
+El servidor de casa usa nginx, tiene otras webs y se actualiza con git: subes los cambios y allí
+ejecutas un solo script, sin `sudo`. La primera instalación, que sí lo necesita, está en
+[DESPLIEGUE.md](../server/DESPLIEGUE.md).
 
-Apache usa el `.htaccess` incluido (con los módulos `rewrite`, `headers`, `deflate` y `filter`); para nginx está `server/nginx.conf.example`, que no se ha
-probado. Límites de descarga y detalles en [SEGURIDAD.md](../server/SEGURIDAD.md).
+```powershell
+npm test
+git add -A
+git commit -m "Describe el cambio"
+git push
+```
 
-> Antes de subir, revisa que `dist/api/` no contenga un `booking.config.php` o
-> `download.config.php` de pruebas: el build copia todo lo que haya en `public/`.
+```bash
+bash /var/www/vizius.es/app/server/desplegar.sh
+```
+
+El sitio de nginx es `server/nginx-vizius.es.conf`; en un alojamiento con Apache sirve el
+`.htaccess` incluido. Límites de descarga y detalles en
+[SEGURIDAD.md](../server/SEGURIDAD.md). El correo, en [CORREO.md](../server/CORREO.md).
 
 ## Buscadores (SEO)
 
@@ -302,7 +307,8 @@ probado. Límites de descarga y detalles en [SEGURIDAD.md](../server/SEGURIDAD.m
 - Las imágenes que salen al compartir un enlace están en `public/og/` (1200 × 630). Son capturas
   de la web: cámbialas a mano si cambia mucho el diseño.
 - Si cambias el dominio, basta con `site` en `seo.json`.
-- Una página nueva necesita su entrada en `seo.json` y su regla en `public/.htaccess`.
+- Una página nueva necesita su entrada en `seo.json` y su regla en `server/nginx-vizius.es.conf`
+  (y en `public/.htaccess`).
 
 Cuando la web esté publicada:
 
