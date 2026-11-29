@@ -39,7 +39,7 @@ sudo certbot certificates 2>/dev/null | grep -E 'Name|Domains'
 | `test is successful` | **Para.** Ya hay un error: no toques nada hasta arreglarlo |
 | `nginx.conf` incluye `sites-enabled` | El archivo del paso 5 va en `/etc/nginx/conf.d/vizius.es.conf`, sin enlace |
 | Nada al buscar `vizius` | Ya hay un sitio con ese nombre: revísalo antes de seguir |
-| `listen 80` sin dirección | Si las otras usan `listen 192.168.1.141:80`, pon la misma dirección en tu archivo |
+| `listen 80` sin dirección | Si las otras usan `listen 192.168.x.x:80`, pon la misma dirección en tu archivo |
 | nginx y php-fpm con el usuario `www-data` | Cambia `www-data` por ese usuario en el paso 1 |
 | `php-fpm.sock` en `/run/php/` | Falta PHP: mira abajo |
 
@@ -84,7 +84,7 @@ Las canciones se copian desde tu PC, en PowerShell, con el mismo usuario, direcc
 usas en PuTTY:
 
 ```powershell
-scp -P 22 -r E:\vizius.es\descargas vicenc@DIRECCION_DEL_SERVIDOR:/var/www/vizius.es/
+scp -P 22 -r E:\vizius.es\descargas TU_USUARIO@DIRECCION_DEL_SERVIDOR:/var/www/vizius.es/
 ```
 
 Y en el servidor:
