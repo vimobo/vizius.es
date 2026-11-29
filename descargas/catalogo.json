@@ -1,0 +1,137 @@
+{
+  "odamar": {
+    "file": "odamar.mp3",
+    "name": "VIZIUS_X - ODAMAR.mp3",
+    "stamp": "[52729952,1785688696000,[],\"320k\",{\"title\":\"ODAMAR\",\"artist\":\"VIZIUS_X\",\"album\":\"ODAMAR\",\"date\":\"2026\"}]"
+  },
+  "devocion": {
+    "file": "devocion.mp3",
+    "name": "VIZIUS_X - DEVOCIÓN.mp3",
+    "stamp": "[58800080,1766157364000,[],\"320k\",{\"title\":\"DEVOCIÓN\",\"artist\":\"VIZIUS_X\",\"album\":\"DEVOCIÓN\",\"date\":\"2026\"}]"
+  },
+  "ball-de-los": {
+    "file": "ball-de-los.mp3",
+    "name": "VIZIUS_X - BALL DE L'OS.mp3",
+    "stamp": "[48301084,1772139472000,[],\"320k\",{\"title\":\"BALL DE L'OS\",\"artist\":\"VIZIUS_X\",\"album\":\"BALL DE L'OS\",\"date\":\"2026\"}]"
+  },
+  "le-wawa": {
+    "file": "le-wawa.mp3",
+    "name": "VIZIUS_X - LE WAWA.mp3",
+    "stamp": "[61515624,1770645992000,[],\"320k\",{\"title\":\"LE WAWA\",\"artist\":\"VIZIUS_X\",\"album\":\"LE WAWA\",\"date\":\"2026\"}]"
+  },
+  "circo-plus": {
+    "file": "circo-plus.mp3",
+    "name": "VIZIUS_X - CIRCO PLUS.mp3",
+    "stamp": "[26460044,1758267686000,[],\"320k\",{\"title\":\"CIRCO PLUS\",\"artist\":\"VIZIUS_X\",\"album\":\"CIRCO PLUS\",\"date\":\"2026\"}]"
+  },
+  "dimoni-gat-remix": {
+    "file": "dimoni-gat-remix.mp3",
+    "name": "VIZIUS_X - Dimoni Gat Remix · Tornada des Carrer des Frare.mp3",
+    "stamp": "[38572884,1753441116000,[\"-ss\",\"11\"],\"320k\",{\"title\":\"Dimoni Gat Remix · Tornada des Carrer des Frare\",\"artist\":\"VIZIUS_X\",\"album\":\"Dimoni Gat Remix · Tornada des Carrer des Frare\",\"date\":\"2025\"}]"
+  },
+  "save-you": {
+    "file": "save-you.mp3",
+    "name": "VIZIUS_X - Save You (for a second).mp3",
+    "stamp": "[57682844,1758267688000,[],\"320k\",{\"title\":\"Save You (for a second)\",\"artist\":\"VIZIUS_X\",\"album\":\"Save You (for a second)\",\"date\":\"2025\"}]"
+  },
+  "mr-teknoman-tema": {
+    "file": "mr-teknoman-tema.mp3",
+    "name": "VIZIUS_X - MR TEKNOMAN.mp3",
+    "stamp": "[19189365,1740219606000,[],\"320k\",{\"title\":\"MR TEKNOMAN\",\"artist\":\"VIZIUS_X\",\"album\":\"MR TEKNOMAN\",\"date\":\"2024\"}]"
+  },
+  "gaslight": {
+    "file": "gaslight.mp3",
+    "name": "VIZIUS_X - GASLIGHT.mp3",
+    "stamp": "[28489938,1759134882000,[],\"320k\",{\"title\":\"GASLIGHT\",\"artist\":\"VIZIUS_X\",\"album\":\"MR TEKNOMAN\",\"date\":\"2024\"}]"
+  },
+  "dark-mark": {
+    "file": "dark-mark.mp3",
+    "name": "VIZIUS_X - DARK MARK.mp3",
+    "stamp": "[42323543,1722049008000,[],\"320k\",{\"title\":\"DARK MARK\",\"artist\":\"VIZIUS_X\",\"album\":\"MR TEKNOMAN\",\"date\":\"2024\"}]"
+  },
+  "paranoia": {
+    "file": "paranoia.mp3",
+    "name": "VIZIUS_X - PARANOIA.mp3",
+    "stamp": "[49429660,1759134882000,[],\"320k\",{\"title\":\"PARANOIA\",\"artist\":\"VIZIUS_X\",\"album\":\"MR TEKNOMAN\",\"date\":\"2024\"}]"
+  },
+  "pum-pum": {
+    "file": "pum-pum.mp3",
+    "name": "VIZIUS_X - PUM PUM.mp3",
+    "stamp": "[50097342,1759134882000,[],\"320k\",{\"title\":\"PUM PUM\",\"artist\":\"VIZIUS_X\",\"album\":\"MR TEKNOMAN\",\"date\":\"2024\"}]"
+  },
+  "you-wanna": {
+    "file": "you-wanna.mp3",
+    "name": "VIZIUS_X - YOU WANNA.mp3",
+    "stamp": "[54344723,1713657018000,[],\"320k\",{\"title\":\"YOU WANNA\",\"artist\":\"VIZIUS_X\",\"album\":\"MR TEKNOMAN\",\"date\":\"2024\"}]"
+  },
+  "no-need": {
+    "file": "no-need.mp3",
+    "name": "VIZIUS_X - NO NEED.mp3",
+    "stamp": "[58316952,1759134882000,[],\"320k\",{\"title\":\"NO NEED\",\"artist\":\"VIZIUS_X\",\"album\":\"MR TEKNOMAN\",\"date\":\"2024\"}]"
+  },
+  "based": {
+    "file": "based.mp3",
+    "name": "VIZIUS_X - BASED.mp3",
+    "stamp": "[72489444,1759134882000,[],\"320k\",{\"title\":\"BASED\",\"artist\":\"VIZIUS_X\",\"album\":\"MR TEKNOMAN\",\"date\":\"2024\"}]"
+  },
+  "ensalada-industrial": {
+    "file": "ensalada-industrial.mp3",
+    "name": "VIZIUS_X - ENSALADA INDUSTRIAL.mp3",
+    "stamp": "[37849111,1769321716000,[],\"320k\",{\"title\":\"ENSALADA INDUSTRIAL\",\"artist\":\"VIZIUS_X\",\"album\":\"ENSALADA INDUSTRIAL\",\"date\":\"2023\"}]"
+  },
+  "solar": {
+    "file": "solar.mp3",
+    "name": "VIZIUS_X - SOLAR.mp3",
+    "stamp": "[39477256,1758267526000,[],\"320k\",{\"title\":\"SOLAR\",\"artist\":\"VIZIUS_X\",\"album\":\"REACHING THAO\",\"date\":\"2023\"}]"
+  },
+  "amahtarua": {
+    "file": "amahtarua.mp3",
+    "name": "VIZIUS_X - AMAHTARUA.mp3",
+    "stamp": "[117364940,1758267526000,[\"-to\",\"341.3\"],\"320k\",{\"title\":\"AMAHTARUA\",\"artist\":\"VIZIUS_X\",\"album\":\"REACHING THAO\",\"date\":\"2023\"}]"
+  },
+  "reaching-thao-tema": {
+    "file": "reaching-thao-tema.mp3",
+    "name": "VIZIUS_X - REACHING THAO.mp3",
+    "stamp": "[131506964,1758267526000,[],\"320k\",{\"title\":\"REACHING THAO\",\"artist\":\"VIZIUS_X\",\"album\":\"REACHING THAO\",\"date\":\"2023\"}]"
+  },
+  "mar-i-coca": {
+    "file": "mar-i-coca.mp3",
+    "name": "VIZIUS_X - MAR I COCA.mp3",
+    "stamp": "[46853088,1758267526000,[],\"320k\",{\"title\":\"MAR I COCA\",\"artist\":\"VIZIUS_X\",\"album\":\"REACHING THAO\",\"date\":\"2023\"}]"
+  },
+  "himno-de-teknolandia": {
+    "file": "himno-de-teknolandia.mp3",
+    "name": "VIZIUS_X - HIMNO DE TEKNOLANDIA.mp3",
+    "stamp": "[45876088,1758267526000,[],\"320k\",{\"title\":\"HIMNO DE TEKNOLANDIA\",\"artist\":\"VIZIUS_X\",\"album\":\"REACHING THAO\",\"date\":\"2023\"}]"
+  },
+  "soul-jacket": {
+    "file": "soul-jacket.mp3",
+    "name": "VIZIUS_X - SOUL JACKET.mp3",
+    "stamp": "[123422540,1758267690000,[],\"320k\",{\"title\":\"SOUL JACKET\",\"artist\":\"VIZIUS_X\",\"album\":\"VIZIUS-X I\",\"date\":\"2022\"}]"
+  },
+  "teknaso-ii": {
+    "file": "teknaso-ii.mp3",
+    "name": "VIZIUS_X - TEKNASO II.mp3",
+    "stamp": "[101684964,1758267690000,[],\"320k\",{\"title\":\"TEKNASO II\",\"artist\":\"VIZIUS_X\",\"album\":\"VIZIUS-X I\",\"date\":\"2022\"}]"
+  },
+  "parara": {
+    "file": "parara.mp3",
+    "name": "VIZIUS_X - PARARA.mp3",
+    "stamp": "[70101682,1758267690000,[],\"320k\",{\"title\":\"PARARA\",\"artist\":\"VIZIUS_X\",\"album\":\"VIZIUS-X I\",\"date\":\"2022\"}]"
+  },
+  "brankota-mix": {
+    "file": "brankota-mix.mp3",
+    "name": "VIZIUS_X - BRANKOTA MIX.mp3",
+    "stamp": "[154778372,1758267688000,[],\"320k\",{\"title\":\"BRANKOTA MIX\",\"artist\":\"VIZIUS_X\",\"album\":\"VIZIUS-X I\",\"date\":\"2022\"}]"
+  },
+  "80-techgroove": {
+    "file": "80-techgroove.mp3",
+    "name": "VIZIUS_X - 80 TECHGROOVE.mp3",
+    "stamp": "[113989516,1758267690000,[],\"320k\",{\"title\":\"80 TECHGROOVE\",\"artist\":\"VIZIUS_X\",\"album\":\"VIZIUS-X I\",\"date\":\"2022\"}]"
+  },
+  "vicenacho": {
+    "file": "vicenacho.mp3",
+    "name": "VIZIUS_X - VICENACHO.mp3",
+    "stamp": "[84103880,1758267690000,[],\"320k\",{\"title\":\"VICENACHO\",\"artist\":\"VIZIUS_X\",\"album\":\"VIZIUS-X I\",\"date\":\"2022\"}]"
+  }
+}
