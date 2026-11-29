@@ -98,8 +98,9 @@ Restos sin uso, que se pueden borrar: `demos-ejemplo/`, `scripts/demos.mjs`,
 
 Funciona en local y las 114 pruebas pasan. Falta:
 
-- [ ] **Publicarla.** El 27 de noviembre `vizius.es` no existía en el DNS. Hace falta registrar
-      el dominio y seguir [server/DESPLIEGUE.md](server/DESPLIEGUE.md) en el servidor de casa.
+- [ ] **Publicarla.** `vizius-x.es` está registrado en DonDominio, pero el 29 de noviembre aún no
+      resolvía. Hace falta seguir [server/DESPLIEGUE.md](server/DESPLIEGUE.md) en el servidor
+      de casa.
 - [ ] **Activar el envío de correo en el servidor** ([server/CORREO.md](server/CORREO.md)); sin eso
       los formularios no envían. El destino ya está configurado.
 - [ ] **Copia de `media-src/`, `descargas/` y los originales:** git no los guarda.

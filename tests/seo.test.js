@@ -36,13 +36,13 @@ test('cada página tiene textos propios, de un largo que los buscadores muestran
 })
 
 test('la dirección canónica respeta el idioma que lleva la dirección', () => {
-  assert.equal(pageMeta(seo, 'home', 'en').canonical, 'https://vizius.es/')
-  assert.equal(pageMeta(seo, 'code', 'en', 'en').canonical, 'https://vizius.es/code?lang=en')
-  assert.equal(pageMeta(seo, 'music', 'es', 'xx').canonical, 'https://vizius.es/music')
+  assert.equal(pageMeta(seo, 'home', 'en').canonical, 'https://vizius-x.es/')
+  assert.equal(pageMeta(seo, 'code', 'en', 'en').canonical, 'https://vizius-x.es/code?lang=en')
+  assert.equal(pageMeta(seo, 'music', 'es', 'xx').canonical, 'https://vizius-x.es/music')
   assert.equal(pageMeta(seo, undefined, 'es').page, 'home')
   const { alternates } = pageMeta(seo, 'music', 'es')
   assert.deepEqual(alternates.map((a) => a.lang), ['es', 'en', 'x-default'])
-  assert.equal(alternates.at(-1).href, 'https://vizius.es/music')
+  assert.equal(alternates.at(-1).href, 'https://vizius-x.es/music')
 })
 
 test('el HTML de cada página lleva su cabecera, sus datos y su texto', () => {
@@ -78,14 +78,14 @@ test('los textos no pueden romper el HTML', () => {
 test('las etiquetas para compartir apuntan a direcciones completas', () => {
   const tags = headTags(pageMeta(seo, 'music', 'en'))
   const value = (name) => tags.find(([, a]) => a.property === name)[1].content
-  assert.equal(value('og:image'), 'https://vizius.es/og/music.jpg')
+  assert.equal(value('og:image'), 'https://vizius-x.es/og/music.jpg')
   assert.equal(value('og:locale'), 'en_US')
 })
 
 test('el mapa del sitio recoge cada página e idioma, y robots lo anuncia', () => {
   const xml = sitemap(seo)
   assert.equal(xml.match(/<loc>/g).length, Object.keys(seo.pages).length * 3)
-  assert.ok(xml.includes('<loc>https://vizius.es/code?lang=en</loc>'))
-  assert.match(robots(seo), /Sitemap: https:\/\/vizius\.es\/sitemap\.xml/)
+  assert.ok(xml.includes('<loc>https://vizius-x.es/code?lang=en</loc>'))
+  assert.match(robots(seo), /Sitemap: https:\/\/vizius-x\.es\/sitemap\.xml/)
   assert.match(robots(seo), /Disallow: \/api\//)
 })

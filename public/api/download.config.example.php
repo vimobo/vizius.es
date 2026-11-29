@@ -13,5 +13,5 @@ return [
     'per_visitor_at_once' => 2,
     'at_once' => 8,
     'max_seconds' => 900,
-    // 'allowed_hosts' => ['www.vizius.es'],
+    // 'allowed_hosts' => ['www.vizius-x.es'],
 ];

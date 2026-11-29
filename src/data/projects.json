@@ -35,7 +35,7 @@
   },
   {
     "slug": "vizius",
-    "title": "vizius.es",
+    "title": "vizius-x.es",
     "type": "client",
     "stack": [
       "Vue",
@@ -44,7 +44,7 @@
       "GSAP"
     ],
     "demoUrl": "/",
-    "address": "vizius.es",
+    "address": "vizius-x.es",
     "mode": "iframe",
     "self": true,
     "localized": true,

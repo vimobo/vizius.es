@@ -1,6 +1,6 @@
 # Prompt: portafolio personal VIZIUS_X
 
-> Borrador v25. Lo que está entre `[CORCHETES]` falta por rellenar.
+> Borrador v26. Lo que está entre `[CORCHETES]` falta por rellenar.
 
 ## 1. Rol y objetivo
 
@@ -81,7 +81,7 @@ Narrativa guiada por scroll; los elementos se construyen a medida que se baja.
 - La portada de cada proyecto es una captura de cómo se ve en marcha (`media-src/projects/` y `npm run projects`); las únicas dibujadas son **Entorno servidor** y **Entorno cliente**, que muestran «PHP SERVER» y «JS CLIENT» en letras de píxeles (campo `art`). El título enlaza a su repositorio de GitHub.
 - Las portadas deben verse **nítidas** en cualquier pantalla: capturas de al menos 1920 px de ancho, generadas en varios tamaños (640, 1280 y 1920) para que cada dispositivo descargue solo el que necesita.
 
-- **vizius.es** figura entre las webs para clientes y se abre dentro de su propia ventana de demos.
+- **vizius-x.es** figura entre las webs para clientes y se abre dentro de su propia ventana de demos.
 
 ### Juegos
 
@@ -105,9 +105,9 @@ Narrativa guiada por scroll; los elementos se construyen a medida que se baja.
   "title": "Mi proyecto",
   "stack": ["PHP", "MySQL", "JavaScript"],
   "repo": "https://github.com/vimobo/mi-proyecto",
-  "demoUrl": "https://mi-proyecto.vizius.es",
+  "demoUrl": "https://mi-proyecto.vizius-x.es",
   "mode": "iframe",
-  "healthUrl": "https://mi-proyecto.vizius.es/health",
+  "healthUrl": "https://mi-proyecto.vizius-x.es/health",
   "testUser": { "user": "demo", "password": "demo" },
   "screenshots": ["/projects/mi-proyecto/1.webp"]
 }
@@ -115,12 +115,12 @@ Narrativa guiada por scroll; los elementos se construyen a medida que se baja.
 
 - Valores de `mode`:
   - `iframe`: se abre en la ventana simulada.
-  - `api`: backend sin interfaz, con una consola para lanzar peticiones de ejemplo y ver las respuestas. La API debe permitir CORS desde `vizius.es`.
+  - `api`: backend sin interfaz, con una consola para lanzar peticiones de ejemplo y ver las respuestas. La API debe permitir CORS desde `vizius-x.es`.
   - `external`: se abre en pestaña nueva si el sitio no permite incrustarse.
 - Requisitos de una demo incrustada:
   - HTTPS.
-  - Permitir que `vizius.es` la incruste (`frame-ancestors`, sin un `X-Frame-Options` que lo bloquee).
-  - Usar un subdominio de `vizius.es`, aunque esté alojada en otro servidor, para que las sesiones y cookies funcionen dentro del `iframe`.
+  - Permitir que `vizius-x.es` la incruste (`frame-ancestors`, sin un `X-Frame-Options` que lo bloquee).
+  - Usar un subdominio de `vizius-x.es`, aunque esté alojada en otro servidor, para que las sesiones y cookies funcionen dentro del `iframe`.
 - El `iframe` lleva `sandbox` con los permisos mínimos, solo se carga al pulsar y se destruye al cerrar. Mientras está abierto, la animación de fondo se pausa.
 - La ventana muestra el estado (cargando, activa o caída, consultando `healthUrl` si existe, que debe permitir CORS) y el usuario de prueba. Si la demo falla, enseña capturas.
 
@@ -316,11 +316,12 @@ Móvil, tablet y escritorio son diseños pensados cada uno, no una versión enco
 - Cada página tiene título, descripción y dirección canónica propios en los dos idiomas (`?lang=es`, `?lang=en` y sin parámetro, que se adapta al visitante), con sus enlaces `hreflang`.
 - Al compilar se genera un HTML por página e idioma con el texto, la imagen para compartir (1200 × 630) y datos estructurados de la persona, el artista, los proyectos y la discografía. La aplicación lo sustituye al arrancar y no cambia el aspecto.
 - `sitemap.xml`, `robots.txt` y una página «404» real para las direcciones que no existen.
-- Dominio: `https://vizius.es`. Solo se publican datos que ya se ven en la web.
+- Dominio: `https://vizius-x.es`. Solo se publican datos que ya se ven en la web.
+- La web debe encontrarse también buscando «Vizius»: figura como nombre alternativo en los datos estructurados.
 
 ## 14. Despliegue
 
-La web es estática (build de Vite), con un poco de PHP para los formularios y las descargas. Se publica en mi **servidor de casa** (Ubuntu 24.04 con **nginx**), que ya atiende **muchas otras webs**: el despliegue solo añade una carpeta y un archivo de sitio, no cambia nada de las demás y se comprueba antes y después. Se actualiza con git (`git push` y `server/desplegar.sh`, sin `sudo`); la primera instalación, en `server/DESPLIEGUE.md`. Dominio: `vizius.es`. Cada demo se despliega por separado donde mejor le convenga, con un registro DNS de su subdominio. El desarrollo se hace en Windows 11 y todo debe poder probarse en local, con demos de ejemplo en otros puertos.
+La web es estática (build de Vite), con un poco de PHP para los formularios y las descargas. Se publica en mi **servidor de casa** (Ubuntu 24.04 con **nginx**), que ya atiende **muchas otras webs**: el despliegue solo añade una carpeta y un archivo de sitio, no cambia nada de las demás y se comprueba antes y después. Se actualiza con git (`git push` y `server/desplegar.sh`, sin `sudo`); la primera instalación, en `server/DESPLIEGUE.md`. Dominio: `vizius-x.es`, registrado en DonDominio; las carpetas del servidor, el archivo de nginx y el repositorio se siguen llamando `vizius.es`. Cada demo se despliega por separado donde mejor le convenga, con un registro DNS de su subdominio. El desarrollo se hace en Windows 11 y todo debe poder probarse en local, con demos de ejemplo en otros puertos.
 
 ## 15. Forma de trabajar
 

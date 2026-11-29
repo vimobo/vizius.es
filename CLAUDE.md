@@ -2,7 +2,8 @@
 
 Portafolio del artista VIZIUS_X, con un mundo de programación y otro de música. Vue 3 + Vite +
 Three.js en JavaScript, con un poco de PHP para los formularios y las descargas. Dominio previsto:
-`vizius.es`. **Responde siempre en español**, claro y sin dar nada por sabido.
+`vizius-x.es` (las carpetas, el archivo de nginx y el repositorio se siguen llamando
+`vizius.es`). **Responde siempre en español**, claro y sin dar nada por sabido.
 
 ## Dónde está cada cosa
 
@@ -51,8 +52,9 @@ administradora. El encargo es publicar esta web **sin cambiar nada de lo demás*
   simulada (páginas, bloqueos, audio, descargas y formularios).
 - **Sin probar en el servidor:** nada se ha ejecutado allí todavía. Faltan por comprobar
   php-fpm, `npm test` en Linux, certbot y el envío real por Google Apps Script.
-- Pendiente: pasos 0 a 6 de la guía; crear el Google Apps Script; registrar `vizius.es` (el 27 de
-  noviembre no existía en el DNS) y apuntarlo a casa, cuya IP cambia; certificado; y darlo de
-  alta en Search Console (ver la guía).
+- `vizius-x.es` está registrado en DonDominio y con el DNS configurado; el 29 de noviembre
+  todavía no resolvía.
+- Pendiente: pasos 0 a 6 de la guía; crear el Google Apps Script; comprobar que el dominio
+  apunta a casa; certificado; y darlo de alta en Search Console (ver la guía).
 - No están en git: `media-src/` (solo en el PC), `descargas/` (se copia al servidor) y
   `booking.config.php` (se crea allí).

@@ -6,7 +6,7 @@ import { demoSource, probe, resolveMode, sandboxFor } from '../src/lib/demo.js'
 const read = (path) => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.url), 'utf8'))
 
 test('cada proyecto se abre como corresponde', () => {
-  const demo = { demoUrl: 'https://a.vizius.es', mode: 'iframe' }
+  const demo = { demoUrl: 'https://a.vizius-x.es', mode: 'iframe' }
   assert.equal(resolveMode(demo), 'iframe')
   assert.equal(resolveMode({ ...demo, mode: 'api' }), 'api')
   assert.equal(resolveMode({ ...demo, mode: 'external' }), 'external')
@@ -21,15 +21,15 @@ test('una demo sin HTTPS no se incrusta en una página segura', () => {
 })
 
 test('solo una demo de otro origen conserva su propio origen', () => {
-  const site = 'https://vizius.es'
-  assert.match(sandboxFor('https://a.vizius.es/', site), /allow-same-origin/)
-  assert.doesNotMatch(sandboxFor('https://vizius.es/demo/', site), /allow-same-origin/)
+  const site = 'https://vizius-x.es'
+  assert.match(sandboxFor('https://a.vizius-x.es/', site), /allow-same-origin/)
+  assert.doesNotMatch(sandboxFor('https://vizius-x.es/demo/', site), /allow-same-origin/)
   assert.doesNotMatch(sandboxFor('/demo/', site), /allow-same-origin/)
-  assert.doesNotMatch(sandboxFor('https://a.vizius.es/', site), /allow-top-navigation/)
+  assert.doesNotMatch(sandboxFor('https://a.vizius-x.es/', site), /allow-top-navigation/)
 })
 
 test('solo la propia web conserva su origen, y solo si se declara como tal', () => {
-  const site = 'https://vizius.es'
+  const site = 'https://vizius-x.es'
   assert.match(sandboxFor('/', site, { self: true }), /allow-same-origin/)
   assert.doesNotMatch(sandboxFor('/', site), /allow-same-origin/)
   const projects = read('src/data/projects.json')
@@ -68,7 +68,7 @@ test('una demo propia se incrusta aislada y recibe el idioma', () => {
   const game = { demoUrl: '/juegos/parejas/index.html', mode: 'iframe', localized: true }
   assert.equal(resolveMode(game, 'https:'), 'iframe')
   assert.equal(demoSource(game, 'en'), '/juegos/parejas/index.html?lang=en')
-  assert.equal(demoSource({ demoUrl: 'https://a.vizius.es/' }, 'en'), 'https://a.vizius.es/')
+  assert.equal(demoSource({ demoUrl: 'https://a.vizius-x.es/' }, 'en'), 'https://a.vizius-x.es/')
   for (const url of ['//otro.sitio/x', '/\\otro.sitio', 'juegos/x', 'javascript:alert(1)']) {
     assert.equal(resolveMode({ demoUrl: url, mode: 'iframe' }), null, url)
   }

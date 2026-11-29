@@ -74,7 +74,7 @@ Añade un bloque en `src/data/projects.json`. **El orden del archivo es el orden
   "type": "web",
   "stack": ["PHP", "JavaScript"],
   "repo": "https://github.com/vimobo/mi-proyecto",
-  "demoUrl": "https://ejemplo.vizius.es/",
+  "demoUrl": "https://ejemplo.vizius-x.es/",
   "mode": "iframe",
   "description": { "es": "Qué hace.", "en": "What it does." }
 }
@@ -104,7 +104,7 @@ Para ampliar el filtro o los tipos: `src/lib/projects.js` y el nombre en
 `code.projects.types` de los dos idiomas.
 
 **Una demo que se vea dentro de la web** necesita HTTPS y que su servidor permita incrustarla
-(cabecera `Content-Security-Policy: frame-ancestors https://vizius.es`). Si no, usa `external`.
+(cabecera `Content-Security-Policy: frame-ancestors https://vizius-x.es`). Si no, usa `external`.
 
 **Juegos propios:** cada uno está en `public/juegos/<slug>/` (`index.html`, `style.css`,
 `rules.js` con las reglas y `game.js` con la pantalla). Lo común está en `public/juegos/comun/`.
@@ -306,7 +306,8 @@ El sitio de nginx es `server/nginx-vizius.es.conf`; en un alojamiento con Apache
   `npm run build`, no `vite build`.
 - Las imágenes que salen al compartir un enlace están en `public/og/` (1200 × 630). Son capturas
   de la web: cámbialas a mano si cambia mucho el diseño.
-- Si cambias el dominio, basta con `site` en `seo.json`.
+- Si cambias el dominio, cambia `site` en `seo.json`, los `server_name` y la redirección de
+  `server/nginx-vizius.es.conf` y las direcciones escritas en `tests/seo.test.js`.
 - Una página nueva necesita su entrada en `seo.json` y su regla en `server/nginx-vizius.es.conf`
   (y en `public/.htaccess`).
 
@@ -314,9 +315,9 @@ Cuando la web esté publicada:
 
 1. En [Search Console](https://search.google.com/search-console), añade el dominio y verifícalo
    con el registro DNS que te pida.
-2. En «Sitemaps», envía `https://vizius.es/sitemap.xml`.
+2. En «Sitemaps», envía `https://vizius-x.es/sitemap.xml`.
 3. En «Inspección de URLs», pide la indexación de la portada, `/code` y `/music`.
-4. Pon `vizius.es` en tus perfiles de GitHub, Spotify, YouTube e Instagram: esos enlaces son
+4. Pon `vizius-x.es` en tus perfiles de GitHub, Spotify, YouTube e Instagram: esos enlaces son
    lo que más ayuda a que te encuentren.
 
 ## Copias de seguridad

@@ -133,19 +133,25 @@ bash /var/www/vizius.es/app/server/comprobar-sitios.sh > ~/despues.txt
 diff ~/antes.txt ~/despues.txt
 ```
 
-Las únicas diferencias deben ser dos líneas nuevas: `vizius.es http=200` y
-`www.vizius.es http=301`. Su columna `https` no cuenta hasta el paso 6.
+Las únicas diferencias deben ser dos líneas nuevas: `vizius-x.es http=200` y
+`www.vizius-x.es http=301`. Su columna `https` no cuenta hasta el paso 6.
 
 ## 6. Dominio y HTTPS
 
-1. Registra `vizius.es` y apúntalo (también `www`) a la IP pública de casa. Como la IP cambia,
-   usa **el mismo sistema que las otras webs** (DynDNS o el que sea). El router, si ya atiende
-   esas webs, no hace falta tocarlo.
-2. Cuando `getent hosts vizius.es` muestre esa IP, pide el certificado como las demás. Con
-   certbot:
+1. `vizius-x.es` está registrado en DonDominio. Como la IP de casa cambia, en su **Zona DNS** se
+   apunta al nombre de DNS dinámico que ya usan las otras webs:
+
+   | Nombre | Tipo | Destino |
+   |---|---|---|
+   | `vizius-x.es` | `ANAME` | el nombre de DNS dinámico |
+   | `www.vizius-x.es` | `CNAME` | `vizius-x.es` |
+
+   El router, si ya atiende esas webs, no hace falta tocarlo.
+2. Cuando `getent hosts vizius-x.es` y `getent hosts www.vizius-x.es` muestren la IP de casa,
+   pide el certificado como las demás. Con certbot:
 
 ```bash
-sudo certbot --nginx -d vizius.es -d www.vizius.es
+sudo certbot --nginx -d vizius-x.es -d www.vizius-x.es
 ```
 
 Certbot escribe las líneas de HTTPS en `/etc/nginx/sites-available/vizius.es`. Desde ese momento

@@ -13,11 +13,11 @@ Se arrancan con `npm run demos`. PHP se busca en la variable `PHP_BIN`, en el
 
 ## Qué necesita una demo real
 
-1. HTTPS y, a ser posible, un subdominio de `vizius.es`.
+1. HTTPS y, a ser posible, un subdominio de `vizius-x.es`.
 2. Permitir que la web la incruste:
-   `Content-Security-Policy: frame-ancestors https://vizius.es`
+   `Content-Security-Policy: frame-ancestors https://vizius-x.es`
 3. No enviar un `X-Frame-Options` que lo impida.
-4. Opcional: una ruta de estado (`healthUrl`) con CORS para `https://vizius.es`.
+4. Opcional: una ruta de estado (`healthUrl`) con CORS para `https://vizius-x.es`.
 5. Las APIs sin interfaz (`"mode": "api"`) deben permitir CORS y declarar sus
    peticiones de muestra en `projects.json`.
 
