@@ -59,6 +59,14 @@
       "more": "Más",
       "updated": "Datos actualizados el {date}."
     },
+    "skills": {
+      "tools": "Frameworks y herramientas",
+      "databases": "Bases de datos",
+      "systems": "Sistemas y herramientas",
+      "name": "Base de datos",
+      "model": "Modelo",
+      "rows": "{n} filas en el resultado"
+    },
     "projects": {
       "title": "Proyectos",
       "tech": "Tecnología",

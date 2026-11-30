@@ -7,6 +7,7 @@ const read = (path) => JSON.parse(readFileSync(new URL(`../src/${path}`, import.
 const data = {
   seo: read('data/seo.json'),
   profile: read('data/profile.json'),
+  skills: read('data/skills.json'),
   artist: read('data/artist.json'),
   projects: read('data/projects.json'),
   releases: read('data/releases.json'),
@@ -62,6 +63,7 @@ test('el HTML de cada página lleva su cabecera, sus datos y su texto', () => {
   }
   const code = renderPage(template, pageMeta(seo, 'code', 'es'), data)
   for (const project of data.projects) assert.ok(code.includes(project.description.es.slice(0, 20).replaceAll('"', '&quot;')), project.slug)
+  for (const { name } of Object.values(data.skills).flat()) assert.ok(code.includes(name), name)
   const music = renderPage(template, pageMeta(seo, 'music', 'es'), data)
   for (const release of data.releases) assert.ok(music.includes(release.spotify), release.slug)
 })

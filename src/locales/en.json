@@ -59,6 +59,14 @@
       "more": "More",
       "updated": "Data updated on {date}."
     },
+    "skills": {
+      "tools": "Frameworks & tools",
+      "databases": "Databases",
+      "systems": "Systems & tools",
+      "name": "Database",
+      "model": "Model",
+      "rows": "{n} rows in set"
+    },
     "projects": {
       "title": "Projects",
       "tech": "Technology",

@@ -1,6 +1,6 @@
 # Prompt: portafolio personal VIZIUS_X
 
-> Borrador v33. Lo que está entre `[CORCHETES]` falta por rellenar.
+> Borrador v34. Lo que está entre `[CORCHETES]` falta por rellenar.
 
 ## 1. Rol y objetivo
 
@@ -77,6 +77,14 @@ Narrativa guiada por scroll; los elementos se construyen a medida que se baja.
 1. **Quién soy:** presentación en bloques que se ensamblan, estilo terminal o editor. El texto es un **resumen corto del README de mi perfil de GitHub**.
 2. **GitHub:** avatar, repositorios destacados, lenguajes y actividad de mi usuario `vimobo`. Los datos se obtienen con un script en el momento del build (programable a diario) y se guardan como JSON. Ningún token llega al navegador.
 3. **Proyectos:** mayoritariamente PHP y JavaScript, incluidos backends y fullstack de todo tipo. Filtrables por tecnología y tipo. Cada tarjeta tiene vista previa, tecnologías, enlace al código y botón **Probar**.
+
+**Currículum técnico:** en GitHub, justo debajo de **Lenguajes**, tres apartados con lo que sé usar, cada uno con su estética y animado al bajar:
+
+- **Frameworks y herramientas** (Git, GitHub, VS Code, IntelliJ IDEA, NetBeans, Spring Boot, Vue, React, Node.js y Angular): piezas como las de una tabla periódica que llegan desordenadas y encajan.
+- **Bases de datos** (MySQL, Oracle DB, MongoDB y Firebase): una consola que escribe la consulta y devuelve las filas.
+- **Sistemas y herramientas** (Linux y Windows): dos pantallas con sus dibujos pintados píxel a píxel.
+
+Los dibujos son propios: no se cargan insignias ni imágenes de otras webs.
 
 - **Para clientes** y **Juegos** son dos de los tipos del filtro. Las webs hechas para clientes van arriba del todo de la lista y su portada es una captura de lo que se ve en la portada del cliente.
 

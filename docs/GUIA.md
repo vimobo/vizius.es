@@ -25,6 +25,7 @@ Antes de un cambio grande, haz una copia de la carpeta (o usa git).
 | Textos de botones, títulos y avisos | `src/locales/es.json` y `en.json` | — |
 | Textos de la portada y «Sobre mí» | `src/data/profile.json` | — |
 | Biografía de músico | `src/data/artist.json` | — |
+| Tecnologías, bases de datos y sistemas | `src/data/skills.json` | — |
 | Proyectos | `src/data/projects.json` | `npm run projects` |
 | Canciones y discos | `src/data/releases.json` | `npm run music` |
 | Sesiones y videoclips | `src/data/videos.json` | `npm run music` |
@@ -64,6 +65,19 @@ Antes de un cambio grande, haz una copia de la carpeta (o usa git).
   `vizius-bookings.log`, dentro de la carpeta temporal de Windows (`%TEMP%`).
 - Cada visitante puede hacer 5 envíos por hora y formulario (`MAX_PER_HOUR` en
   `public/api/_formulario.php`).
+
+## Currículum técnico
+
+Sale en Programación, bajo «Lenguajes». Todo está en `src/data/skills.json`:
+
+- `tools`: una pieza por tecnología, con su nombre, una abreviatura de dos letras y su color.
+  Van de cinco en cinco (de dos en dos en un móvil estrecho).
+- `databases`: una fila por base de datos, con su modelo (`SQL`, `NoSQL`…) y su color.
+- `systems`: cada sistema con la orden que se escribe y su dibujo en píxeles; cada letra de
+  `pixels` es un color de `colors` y el punto, un hueco. Todas las filas miden lo mismo.
+
+Los títulos de los tres apartados están en los idiomas (`code.skills`). El diseño y la animación,
+en `src/components/code/SkillsCards.vue`. Los colores se escriben con seis cifras (`#4fc08d`).
 
 ## Proyectos
 

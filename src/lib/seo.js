@@ -145,7 +145,7 @@ export function structuredData(meta, { seo, projects, releases, bookings }) {
  * El texto de la página en HTML sencillo. Lo leen los buscadores y las redes que no ejecutan
  * JavaScript; la aplicación lo sustituye en cuanto arranca.
  */
-export function fallbackHtml(meta, { seo, messages, profile, artist, projects, releases, bookings }) {
+export function fallbackHtml(meta, { seo, messages, profile, skills, artist, projects, releases, bookings }) {
   const { locale, page } = meta
   const t = (key) => key.split('.').reduce((node, part) => node[part], messages[locale])
   const link = (href, text) => `<a href="${escape(href)}">${escape(text)}</a>`
@@ -174,7 +174,10 @@ export function fallbackHtml(meta, { seo, messages, profile, artist, projects, r
       const title = pick(project.title, locale)
       return `<li><h3>${url ? link(url, title) : escape(title)}</h3><p>${escape(project.description[locale])} (${escape(project.stack.join(', '))})</p></li>`
     })
-    body = `${paragraphs(profile.about[locale])}<h2>${escape(t('code.nav.projects'))}</h2><ul>${items.join('')}</ul>`
+    const known = Object.entries(skills)
+      .map(([group, list]) => `<h2>${escape(t(`code.skills.${group}`))}</h2><p>${escape(list.map((x) => x.name).join(', '))}</p>`)
+      .join('')
+    body = `${paragraphs(profile.about[locale])}${known}<h2>${escape(t('code.nav.projects'))}</h2><ul>${items.join('')}</ul>`
   } else {
     const items = releases.map((release) => {
       const tracks = release.tracks.length > 1 ? ` — ${escape(release.tracks.map((x) => x.title).join(', '))}` : ''

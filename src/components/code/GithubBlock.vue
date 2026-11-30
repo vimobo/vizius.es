@@ -7,6 +7,7 @@ import { formatDate, formatNumber, t } from '../../i18n/index.js'
 import { activityLevel, toWeeks } from '../../lib/activity.js'
 import { gsap, ScrollTrigger, scrollerOf, scrubbed, vReveal } from '../../scroll/reveal.js'
 import { useCenterWatch } from '../../scroll/useCenterWatch.js'
+import SkillsCards from './SkillsCards.vue'
 
 const emit = defineEmits(['image'])
 const root = ref(null)
@@ -101,6 +102,8 @@ onBeforeUnmount(() => context?.revert())
       </ul>
       <p class="note">{{ t('code.github.languagesNote') }}</p>
     </article>
+
+    <SkillsCards />
 
     <article v-reveal="'rise'" class="card">
       <h3>{{ t('code.github.activity') }}</h3>

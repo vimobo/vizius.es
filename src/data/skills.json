@@ -1,0 +1,65 @@
+{
+  "tools": [
+    { "name": "Git", "symbol": "Gt", "color": "#f05032" },
+    { "name": "GitHub", "symbol": "Gh", "color": "#eef4ff" },
+    { "name": "VS Code", "symbol": "Vs", "color": "#23a8f2" },
+    { "name": "IntelliJ IDEA", "symbol": "Ij", "color": "#ff4d77" },
+    { "name": "NetBeans", "symbol": "Nb", "color": "#4f9be8" },
+    { "name": "Spring Boot", "symbol": "Sb", "color": "#6db33f" },
+    { "name": "Vue", "symbol": "Vu", "color": "#4fc08d" },
+    { "name": "React", "symbol": "Re", "color": "#61dafb" },
+    { "name": "Node.js", "symbol": "No", "color": "#5fc04e" },
+    { "name": "Angular", "symbol": "Ng", "color": "#ff2d55" }
+  ],
+  "databases": [
+    { "name": "MySQL", "model": "SQL", "color": "#6ea6d0" },
+    { "name": "Oracle DB", "model": "SQL", "color": "#ff3b30" },
+    { "name": "MongoDB", "model": "NoSQL", "color": "#5cc45e" },
+    { "name": "Firebase", "model": "NoSQL", "color": "#ffca28" }
+  ],
+  "systems": [
+    {
+      "name": "Linux",
+      "prompt": "$",
+      "command": "uname -s",
+      "colors": { "k": "#3b5688", "w": "#eef4ff", "y": "#fcc624" },
+      "pixels": [
+        "....kkkk....",
+        "...kkkkkk...",
+        "...kwkkwk...",
+        "...kkyykk...",
+        "...kyyyyk...",
+        "..kkwyywkk..",
+        "..kwwwwwwk..",
+        ".kkwwwwwwkk.",
+        ".kwwwwwwwwk.",
+        "kkwwwwwwwwkk",
+        "kk.wwwwww.kk",
+        "..kwwwwwwk..",
+        ".yyykkkkyyy.",
+        "yyyy....yyyy"
+      ]
+    },
+    {
+      "name": "Windows",
+      "prompt": "C:\\>",
+      "command": "ver",
+      "colors": { "a": "#0078d4", "b": "#3a9df0" },
+      "pixels": [
+        "aaaaaa.bbbbbb",
+        "aaaaaa.bbbbbb",
+        "aaaaaa.bbbbbb",
+        "aaaaaa.bbbbbb",
+        "aaaaaa.bbbbbb",
+        "aaaaaa.bbbbbb",
+        ".............",
+        "bbbbbb.aaaaaa",
+        "bbbbbb.aaaaaa",
+        "bbbbbb.aaaaaa",
+        "bbbbbb.aaaaaa",
+        "bbbbbb.aaaaaa",
+        "bbbbbb.aaaaaa"
+      ]
+    }
+  ]
+}

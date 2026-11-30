@@ -12,6 +12,7 @@ const read = (path) => JSON.parse(readFileSync(join(root, 'src', path), 'utf8'))
 const data = {
   seo: read('data/seo.json'),
   profile: read('data/profile.json'),
+  skills: read('data/skills.json'),
   artist: read('data/artist.json'),
   projects: read('data/projects.json'),
   releases: [...read('data/releases.json')].sort((a, b) => b.date.localeCompare(a.date)),
