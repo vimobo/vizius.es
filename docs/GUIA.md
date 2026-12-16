@@ -35,6 +35,7 @@ Antes de un cambio grande, haz una copia de la carpeta (o usa git).
 | Correo que recibe los formularios | `public/api/booking.config.php` (en el servidor) | — |
 | Foto y cifras de GitHub | Tu cuenta de GitHub | `npm run github` |
 | Colores y tipografías | `src/styles/main.css` (arriba del todo) | — |
+| Cómo suena cada cosa | `src/sound/recipes.js` (ver «Sonido») | `npm test` |
 | Cómo sale en Google y al compartir | `src/data/seo.json` | `npm run build` |
 
 ## Textos e idiomas
@@ -278,98 +279,33 @@ un color principal, busca también su valor `rgba(…)`.
 - Comprueba los cambios también con el movimiento reducido activado en Windows y en pantalla de
   móvil.
 
-## Mapa del código
+## Sonido
 
-```
-src/
-├─ main.js, App.vue, router.js     arranque y rutas (/, /code, /music)
-├─ views/                          las tres páginas
-├─ components/
-│  ├─ code/  music/  demo/         piezas de cada mundo y ventana de demos
-│  └─ SplitBar, WordMark, …        barra, logotipo, idioma, lienzo
-├─ engine/                         WebGL: Engine.js une las capas de layers/
-├─ music/                          reproductor, pantalla completa, descargas
-├─ scroll/                         scroll suave y apariciones
-├─ composables/                    puentes entre la interfaz y el motor
-├─ lib/                            lógica sin interfaz, con pruebas
-├─ i18n/, locales/                 idiomas
-└─ data/                           contenido
-```
+Todos los sonidos se fabrican al momento (no hay archivos de audio). Para probarlos, abre
+`http://localhost:5173/?sonidos`: un panel con todos, y «medir todo» para comprobar que ninguno
+da clics ni suena demasiado fuerte.
 
-El estado que cambia en cada fotograma (barra, puntero, sonido) vive en `engine/stage.js`,
-fuera de Vue, para no perder rendimiento.
+| Qué | Archivo | Valor |
+|---|---|---|
+| Cómo es cada sonido (tono, duración, brillo) | `src/sound/recipes.js` | una función por receta |
+| Escala musical y nota base | `src/sound/scale.js` | `ROOT`, `PENTATONIC` |
+| Volumen general y tope de voces | `src/sound/engine.js` | `VOLUME`, `MAX_VOICES` |
+| Tiempo mínimo entre sonidos del mismo tipo | `src/sound/recipes.js` | `GAPS` |
+| Paso de cada nota al hacer scroll | `src/sound/ui.js` | `pitch` (84 px con ratón, 130 en móvil) |
+| Qué hace sonar cada elemento | `src/sound/classify.js` | — |
+| Música de la entrada | `src/sound/introScore.js`, `intro.js` | — |
 
-## Publicar en internet
-
-El servidor de casa usa nginx, tiene otras webs y se actualiza con git: subes los cambios y allí
-ejecutas un solo script, sin `sudo`. La primera instalación, que sí lo necesita, está en
-[DESPLIEGUE.md](../server/DESPLIEGUE.md).
-
-```powershell
-npm test
-git add -A
-git commit -m "Describe el cambio"
-git push
-```
-
-```bash
-bash /var/www/vizius.es/app/server/desplegar.sh
-```
-
-El sitio de nginx es `server/nginx-vizius.es.conf`; en un alojamiento con Apache sirve el
-`.htaccess` incluido. Límites de descarga y detalles en
-[SEGURIDAD.md](../server/SEGURIDAD.md). El correo, en [CORREO.md](../server/CORREO.md).
-
-## Buscadores (SEO)
-
-- `src/data/seo.json` tiene el dominio, tus perfiles y, de cada página, el título (20 a 65
-  caracteres) y la descripción (70 a 165) en los dos idiomas. Las pruebas comprueban el largo.
-- `npm run build` ejecuta después `scripts/seo.mjs`, que escribe en `dist/` el HTML de cada
-  página e idioma, `sitemap.xml`, `robots.txt` y `404.html`. Para publicar usa siempre
-  `npm run build`, no `vite build`.
-- Para que al buscar tu nombre salga la portada, solo su título empieza por «VIZIUS-X»; en
-  `/code` y `/music` el nombre va al final. Mantenlo así (una prueba lo comprueba).
-- Las imágenes que salen al compartir un enlace están en `public/og/` (1200 × 630). Son capturas
-  de la web: cámbialas a mano si cambia mucho el diseño.
-- Si cambias el dominio, cambia `site` en `seo.json`, los `server_name` y la redirección de
-  `server/nginx-vizius.es.conf` y las direcciones escritas en `tests/seo.test.js`.
-- Una página nueva necesita su entrada en `seo.json` y su regla en `server/nginx-vizius.es.conf`
-  (y en `public/.htaccess`).
-
-Cuando la web esté publicada:
-
-1. En [Search Console](https://search.google.com/search-console), añade el dominio y verifícalo
-   con el registro DNS que te pida.
-2. En «Sitemaps», envía `https://vizius-x.es/sitemap.xml`.
-3. En «Inspección de URLs», pide la indexación de la portada, `/code` y `/music`.
-4. Pon `https://vizius-x.es/` (la portada, no `/music` ni `/code`) en tus perfiles de GitHub,
-   Spotify, YouTube e Instagram, donde dejen poner una web: esos enlaces son lo que más ayuda a
-   que te encuentren.
-
-## Copias de seguridad
-
-| Guarda siempre | Por qué |
-|---|---|
-| `src/`, `public/`, `scripts/`, `tests/`, `server/` y los archivos de la raíz | Es la web |
-| `media-src/` | Originales de las imágenes; no se pueden regenerar |
-| Tus audios y vídeos originales | Están fuera del proyecto |
-
-`node_modules/`, `dist/` y `descargas/` se pueden volver a generar. Si usas git, el
-`.gitignore` ya deja fuera `media-src/`, así que cópiala aparte.
-
-## Si algo falla
-
-| Síntoma | Solución |
-|---|---|
-| `npm run dev` abre en el puerto 5174 u otro | Hay otra copia en marcha: ciérralas y arranca de nuevo |
-| Los formularios o las descargas fallan en local | Falta PHP: instala XAMPP o define `PHP_BIN` |
-| Un script de imágenes o música falla | Comprueba que `ffmpeg -version` responde |
-| «sin captura» o «sin sonido» en las pruebas | Ejecuta `npm run projects` o `npm run music` |
-| Las descargas dan «límite alcanzado» en local | Borra la carpeta `%TEMP%\vizius-descargas-dev` |
-| No se ve el icono o la imagen nueva | Recarga con Ctrl+F5 |
-| Fondo estático, sin partículas | El navegador no tiene WebGL activo |
-
-## Pedir cambios a un asistente
-
-Indica el archivo o la sección, qué quieres ver y cómo sabrás que está bien. Si el cambio es una
-decisión nueva, pide que se anote en [PROMPT.md](../PROMPT.md) para que no se pierda.
+- **Silenciar un elemento:** `data-sound="none"`. **Darle otro sonido:** `data-sound="open"`
+  (o `close`, `play`, `pause`, `next`, `prev`, `select`, `release`…). **Hover suave de tarjeta:**
+  `data-hover="card"`. Los elementos nuevos suenan solos, sin tocar nada más.
+- **Hacer sonar algo desde el código:** `import { sfx } from '../sound/index.js'` y `sfx('open')`.
+- El visitante puede silenciar todo con el botón de altavoz de arriba (se recuerda). Con música
+  sonando, los efectos callan del todo (`src/sound/ducking.js`; para dejarlos bajos en vez de
+  mudos, cambia `0` por, p. ej., `0.3`).
+- **Partículas de las fotos:** `src/sound/particles.js` (`PITCH_FINE` es los píxeles entre
+  chispas; `MIN_SPEED`, la velocidad mínima) y la receta `sparkle` en `recipes.js`.
+- **La entrada** es solo ruido blanco, en `introScore.js`: el aire (`AIR_FROM`, `AIR_TO`: hasta
+  dónde se abre el filtro) y los granos de polvo (`dust.rate`: granos por segundo). Cada grano es
+  la receta `dust`. Los golpes son `stinger1` a `stinger3` y `resolve`.
+- **Volumen del scroll y de las chispas:** `SCROLL_LEVEL` y `SPARKLE_LEVEL` arriba de
+  `recipes.js` (1 = como el resto de efectos).

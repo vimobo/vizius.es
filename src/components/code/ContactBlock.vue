@@ -1,10 +1,11 @@
 <script setup>
 // Contacto profesional. El correo lo envía un script PHP: la dirección no llega al navegador.
-import { reactive, ref } from 'vue'
+import { reactive, ref, watch } from 'vue'
 import contact from '../../data/contact.json'
 import github from '../../data/github.json'
 import { t } from '../../i18n/index.js'
 import { vReveal } from '../../scroll/reveal.js'
+import { sfx } from '../../sound/index.js'
 import { useCenterWatch } from '../../scroll/useCenterWatch.js'
 
 const REASONS = ['job', 'project', 'collaboration', 'other']
@@ -26,6 +27,12 @@ const empty = () => ({
 const form = reactive(empty())
 const status = ref('idle') // idle, sending, sent, invalid, rate, unavailable
 const errors = ref({})
+
+// El resultado del envío se oye: un acorde al enviarse y un tono grave si algo falla.
+watch(status, (value) => {
+  if (value === 'sent') sfx('success')
+  else if (['invalid', 'rate', 'unavailable'].includes(value)) sfx('error')
+})
 
 async function send() {
   status.value = 'sending'

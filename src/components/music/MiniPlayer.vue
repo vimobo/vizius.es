@@ -64,10 +64,11 @@ function onKey(event) {
       </div>
 
       <div class="controls">
-        <button type="button" class="prev" :disabled="index <= 0" :aria-label="t('player.prev')" @click="step(-1)">⏮</button>
+        <button type="button" class="prev" data-sound="prev" :disabled="index <= 0" :aria-label="t('player.prev')" @click="step(-1)">⏮</button>
         <button
           type="button"
           class="main"
+          :data-sound="player.playing ? 'pause' : 'play'"
           :aria-label="t(player.playing ? 'player.pause' : 'player.play')"
           @click="toggle"
         >
@@ -76,6 +77,7 @@ function onKey(event) {
         <button
           type="button"
           class="next"
+          data-sound="next"
           :disabled="index >= tracks.length - 1"
           :aria-label="t('player.next')"
           @click="step(1)"
@@ -119,6 +121,7 @@ function onKey(event) {
       <a
         v-if="current.download"
         class="tool download"
+        data-sound="release"
         :href="current.download"
         :download="downloadName(current.title)"
         @click.prevent="download(current)"
@@ -128,12 +131,13 @@ function onKey(event) {
       <button
         type="button"
         class="tool full"
+        :data-sound="immersive.active ? 'close' : 'open'"
         :aria-label="t(immersive.active ? 'player.exitFullscreen' : 'player.immersive')"
         :title="t(immersive.active ? 'player.exitFullscreen' : 'player.immersive')"
         :aria-pressed="immersive.active"
         @click="immersive.active ? exit() : enter()"
       >⛶</button>
-      <button type="button" class="close" :aria-label="t('player.close')" @click="shut">✕</button>
+      <button type="button" class="close" data-sound="close" :aria-label="t('player.close')" @click="shut">✕</button>
     </aside>
   </Transition>
 </template>

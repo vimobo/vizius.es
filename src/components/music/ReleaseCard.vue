@@ -48,6 +48,7 @@ function toggle(track) {
     <article
       v-reveal="'rise'"
       class="release"
+      data-hover="card"
       :class="{ 'is-playing': release.tracks.some(isPlaying) }"
       @pointerenter="show"
       @focusin="show"
@@ -75,6 +76,7 @@ function toggle(track) {
               v-if="!isAlbum && hasPreview(release.tracks[0])"
               type="button"
               class="play"
+              :data-sound="isPlaying(release.tracks[0]) ? 'pause' : 'play'"
               :aria-pressed="isPlaying(release.tracks[0])"
               :aria-label="
                 t(isPlaying(release.tracks[0]) ? 'music.discography.pause' : 'music.discography.play', {
@@ -102,6 +104,7 @@ function toggle(track) {
               v-if="!isAlbum && fileOf(release.tracks[0])"
               :href="fileOf(release.tracks[0])"
               :download="downloadName(release.tracks[0].title)"
+              data-sound="release"
               @click.prevent="save(release.tracks[0])"
               :aria-label="t('music.discography.downloadTitle', { title: release.title })"
             >{{ t('music.discography.download') }} ↓</a>
@@ -115,6 +118,7 @@ function toggle(track) {
             v-if="hasPreview(track)"
             type="button"
             class="round"
+            :data-sound="isPlaying(track) ? 'pause' : 'play'"
             :aria-pressed="isPlaying(track)"
             :aria-label="
               t(isPlaying(track) ? 'music.discography.pause' : 'music.discography.play', {

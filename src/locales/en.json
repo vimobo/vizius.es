@@ -17,8 +17,15 @@
   "intro": {
     "skip": "Skip intro"
   },
+  "sound": {
+    "label": "Sound",
+    "on": "Sound on: press to mute",
+    "off": "Sound muted: press to turn on",
+    "chip": "Turn sound on"
+  },
   "playHint": {
     "title": "Interact with the particles",
+    "sound": "Sound turns on for a more immersive experience",
     "ok": "OK"
   },
   "mark": {

@@ -31,7 +31,7 @@ useCenterWatch(root, show)
 
 <template>
   <li ref="root" class="item">
-    <article v-reveal="'block'" class="project" @pointerenter="show" @focusin="show">
+    <article v-reveal="'block'" class="project" data-hover="card" @pointerenter="show" @focusin="show">
       <figure v-if="image">
         <img
           :src="image.thumb"
@@ -60,7 +60,7 @@ useCenterWatch(root, show)
         <div class="actions">
           <a
             v-if="project.repo"
-            class="button button--main"
+            class="button"
             :href="project.repo"
             target="_blank"
             rel="noopener"
@@ -69,14 +69,20 @@ useCenterWatch(root, show)
           </a>
           <a
             v-if="mode === 'external'"
-            class="button"
+            class="button button--main"
             :href="project.demoUrl"
             target="_blank"
             rel="noopener"
           >
             {{ t('code.projects.try') }} ↗
           </a>
-          <button v-else-if="mode" type="button" class="button" @click="emit('try', project.slug)">
+          <button
+            v-else-if="mode"
+            type="button"
+            class="button button--main"
+            data-sound="none"
+            @click="emit('try', project.slug)"
+          >
             ▶ {{ t('code.projects.try') }}
           </button>
           <button v-else type="button" class="button" disabled>

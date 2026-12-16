@@ -16,6 +16,7 @@ import images from '../data/project-images.json'
 import { t } from '../i18n/index.js'
 import { resolveMode } from '../lib/demo.js'
 import { vReveal } from '../scroll/reveal.js'
+import { sfx } from '../sound/index.js'
 import { useSmoothScroll } from '../scroll/useSmoothScroll.js'
 
 const SETTLE = 180 // ms quieto antes de cambiar de imagen
@@ -48,6 +49,7 @@ const demo = computed(() =>
 )
 
 function openDemo(slug) {
+  sfx('open')
   openedHere = true
   router.push({ query: { ...route.query, demo: slug } })
 }
@@ -64,6 +66,7 @@ function dropDemo() {
 }
 
 function closeDemo() {
+  sfx('close')
   if (openedHere) {
     openedHere = false
     router.back()

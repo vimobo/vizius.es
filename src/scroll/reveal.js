@@ -3,6 +3,7 @@
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { reducedMotion } from '../engine/stage.js'
+import { settle } from '../sound/index.js'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -74,7 +75,7 @@ export const vReveal = {
         // En la primera pantalla no hay recorrido que seguir: se quedaría invisible.
         onFirstScreen(element)
           ? { ...to, duration: 0.6, delay: 0.15 }
-          : { ...to, scrollTrigger: scrubbed(element) },
+          : { ...to, scrollTrigger: scrubbed(element), onComplete: settle },
       ),
     )
   },

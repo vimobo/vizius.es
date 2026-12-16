@@ -10,6 +10,7 @@ import { STEP_DONE } from '../engine/intro.js'
 import { reducedMotion } from '../engine/stage.js'
 import { t } from '../i18n/index.js'
 import { immersive } from '../music/immersive.js'
+import { enableSound } from '../sound/index.js'
 
 const KEY = 'vx-play-hint'
 const DELAY = 900 // ms después de la entrada
@@ -48,7 +49,7 @@ function onMove(event) {
     travelled += Math.hypot(event.clientX - last.x, event.clientY - last.y)
   }
   mark(event)
-  if (travelled > PLAYED) dismiss()
+  if (travelled > PLAYED) dismiss(true)
 }
 
 function stopListening() {
@@ -57,7 +58,10 @@ function stopListening() {
   window.removeEventListener('pointermove', onMove)
 }
 
-function dismiss() {
+// `engaged`: el visitante tocó el botón o jugó con las partículas. El aviso promete sonido y ese
+// gesto lo activa (aunque lo hubiera silenciado antes). Si solo se cambia de página, no.
+function dismiss(engaged = false) {
+  if (engaged) enableSound()
   pending = false
   visible.value = false
   stopListening()
@@ -105,8 +109,17 @@ onBeforeUnmount(stopListening)
         <i v-for="n in DOTS" :key="n" :style="{ '--i': n - 1 }"></i>
         <b></b>
       </div>
-      <h2 id="play-hint-title">{{ t('playHint.title') }}</h2>
-      <button type="button" @click="dismiss">{{ t('playHint.ok') }}</button>
+      <div class="text">
+        <h2 id="play-hint-title">{{ t('playHint.title') }}</h2>
+        <p class="sound">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false">
+            <path d="M4 9.5h3.2L12 5.5v13l-4.8-4H4z" fill="currentColor" />
+            <path d="M15.2 9.2a4 4 0 0 1 0 5.6M17.6 6.8a7.4 7.4 0 0 1 0 10.4" />
+          </svg>
+          {{ t('playHint.sound') }}
+        </p>
+      </div>
+      <button type="button" data-sound="none" @click="dismiss(true)">{{ t('playHint.ok') }}</button>
     </aside>
   </Transition>
 </template>
@@ -139,6 +152,23 @@ onBeforeUnmount(stopListening)
 h2 {
   margin: 0;
   font-size: 1.02rem;
+}
+
+.sound {
+  margin: 6px 0 0;
+  font-size: 0.8rem;
+  line-height: 1.35;
+  color: rgba(238, 242, 248, 0.7);
+}
+
+/* El altavoz va dentro de la frase, como una palabra más. */
+.sound svg {
+  margin-right: 5px;
+  vertical-align: -3px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
 }
 
 button {

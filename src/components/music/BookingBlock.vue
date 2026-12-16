@@ -1,9 +1,10 @@
 <script setup>
 // Contratación como DJ. El correo lo envía un script PHP: la dirección no llega al navegador.
-import { reactive, ref } from 'vue'
+import { reactive, ref, watch } from 'vue'
 import bookings from '../../data/bookings.json'
 import { t, tr } from '../../i18n/index.js'
 import { vReveal } from '../../scroll/reveal.js'
+import { sfx } from '../../sound/index.js'
 
 const EVENT_TYPES = ['club', 'festival', 'rave', 'private', 'other']
 
@@ -23,6 +24,13 @@ const empty = () => ({
 const form = reactive(empty())
 const status = ref('idle') // idle, sending, sent, invalid, rate, unavailable
 const errors = ref({})
+
+// El resultado del envío se oye: un acorde al enviarse y un tono grave si algo falla.
+watch(status, (value) => {
+  if (value === 'sent') sfx('success')
+  else if (['invalid', 'rate', 'unavailable'].includes(value)) sfx('error')
+})
+
 const now = new Date()
 const today = new Date(now.getTime() - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10)
 

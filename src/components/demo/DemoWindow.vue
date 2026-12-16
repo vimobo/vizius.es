@@ -135,7 +135,7 @@ onBeforeUnmount(() => {
             @click="toggleFullscreen"
           >⛶</button>
           <a :href="source" target="_blank" rel="noopener" :title="t('code.demo.openTab')" :aria-label="t('code.demo.openTab')">↗</a>
-          <button type="button" class="close" autofocus :title="t('code.demo.close')" :aria-label="t('code.demo.close')" @click="emit('close')">✕</button>
+          <button type="button" class="close" data-sound="none" autofocus :title="t('code.demo.close')" :aria-label="t('code.demo.close')" @click="emit('close')">✕</button>
         </div>
       </header>
 

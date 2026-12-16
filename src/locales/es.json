@@ -17,8 +17,15 @@
   "intro": {
     "skip": "Saltar intro"
   },
+  "sound": {
+    "label": "Sonido",
+    "on": "Sonido activado: pulsa para silenciar",
+    "off": "Sonido silenciado: pulsa para activar",
+    "chip": "Activar sonido"
+  },
   "playHint": {
     "title": "Interactúa con las partículas",
+    "sound": "Se activa el sonido para una experiencia más inmersiva",
     "ok": "Entendido"
   },
   "mark": {

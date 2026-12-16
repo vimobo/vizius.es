@@ -64,7 +64,7 @@
       "Firebase"
     ],
     "repo": "https://github.com/vimobo/Pizarra",
-    "demoUrl": null,
+    "demoUrl": "https://landlight.es/Pizarra/",
     "mode": "iframe",
     "description": {
       "es": "Aplicación de notas con registro e inicio de sesión: crea, edita, colorea y arrastra tus notas, guardadas en Firebase Firestore.",

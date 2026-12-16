@@ -1,11 +1,14 @@
 <script setup>
-import { computed, ref } from 'vue'
+import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import { useSplitFrame } from '../composables/useSplitFrame.js'
 import { useWorldNav } from '../composables/useWorldNav.js'
 import { barX, STOPS } from '../engine/split.js'
 import { split } from '../engine/stage.js'
 import { t } from '../i18n/index.js'
 import { current } from '../music/player.js'
+import { createBarTracker, degreeAt } from '../sound/bar.js'
+import { sfx } from '../sound/index.js'
+import { noiseLoop } from '../sound/loops.js'
 
 // Oculta hasta que la entrada la dibuja.
 defineProps({ ready: Boolean })
@@ -21,6 +24,16 @@ let grabOffset = 0
 let startX = 0
 let moved = false
 
+// Sonido: cada muesca que cruza al arrastrarla es una nota (más aguda hacia programación) y su
+// velocidad da un siseo continuo.
+const notches = createBarTracker()
+let swish = null
+const stopSwish = () => {
+  swish?.stop(0.25)
+  swish = null
+}
+onBeforeUnmount(stopSwish)
+
 const valueText = computed(() =>
   t('bar.value', { code: percent.value, music: 100 - percent.value }),
 )
@@ -29,6 +42,18 @@ useSplitFrame((value, width, edge) => {
   bar.value.style.transform = `translate3d(${barX(value, width, edge)}px, 0, 0)`
   percent.value = Math.round(value * 100)
   armed.value = split.state.dragging && route.name === 'home' && (value >= 0.85 || value <= 0.15)
+
+  if (split.state.dragging && moved) {
+    const info = notches.update(value, performance.now() / 1000)
+    if (info.crossed) sfx('detent', { degree: info.degree, velocity: 0.35 + 0.65 * info.speed })
+    swish ??= noiseLoop({ type: 'bandpass', q: 0.9 })
+    swish?.set({ gain: info.speed * 0.07, freq: 500 + info.speed * 2600 + value * 700 })
+  }
+})
+
+// Al llegar a los extremos, la barra «se arma»: suena un aviso.
+watch(armed, (on) => {
+  if (on) sfx('armed')
 })
 
 const worldAt = (stop) => (stop === 1 ? 'code' : stop === 0 ? 'music' : 'home')
@@ -41,6 +66,8 @@ function onPointerDown(event) {
   moved = false
   dragging.value = true
   split.dragStart()
+  notches.reset(split.state.value)
+  sfx('grab')
 }
 
 function onPointerMove(event) {
@@ -55,10 +82,15 @@ function onPointerEnd() {
   if (!dragging.value) return
   dragging.value = false
   armed.value = false
+  stopSwish()
   const result = split.dragEnd()
   // Un toque sin arrastrar sobre la barra anclada vuelve al inicio.
   if (!moved && route.name !== 'home') go('home')
-  else go(result.world, result.rest)
+  else {
+    // Si cambia de mundo suena el cambio (lo pone App.vue); si vuelve a su sitio, un golpe seco.
+    if (result.world === route.name) sfx('snap')
+    go(result.world, result.rest)
+  }
 }
 
 function onKeydown(event) {
@@ -81,6 +113,8 @@ function onKeydown(event) {
 
   event.preventDefault()
   touched.value = true
+  // Con el teclado no hay arrastre: una nota por cada parada.
+  if (worldAt(stop) === route.name) sfx('detent', { degree: degreeAt(stop), velocity: 0.8 })
   go(worldAt(stop), stop)
 }
 </script>
@@ -97,6 +131,7 @@ function onKeydown(event) {
       'has-player': current,
     }"
     role="slider"
+    data-sound="none"
     tabindex="0"
     :aria-label="t('bar.label')"
     aria-orientation="horizontal"

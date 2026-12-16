@@ -34,7 +34,7 @@ const links = computed(() => {
 
 <template>
   <li ref="root" class="item">
-    <article v-reveal="'rise'" class="event" @pointerenter="show" @focusin="show">
+    <article v-reveal="'rise'" class="event" data-hover="card" @pointerenter="show" @focusin="show">
       <div class="day" aria-hidden="true">
         <b>{{ formatDate(event.date, { day: 'numeric' }) }}</b>
         <span>{{ formatDate(event.date, { month: 'short' }) }}</span>

@@ -1,6 +1,6 @@
 # Prompt: portafolio personal VIZIUS_X
 
-> Borrador v35. Lo que está entre `[CORCHETES]` falta por rellenar.
+> Borrador v37. Lo que está entre `[CORCHETES]` falta por rellenar.
 
 ## 1. Rol y objetivo
 
@@ -91,7 +91,7 @@ Los dibujos son propios: no se cargan insignias ni imágenes de otras webs.
 - La portada de cada proyecto es una captura de cómo se ve en marcha (`media-src/projects/` y `npm run projects`); las únicas dibujadas son las prácticas de clase **Entorno servidor**, **Entorno cliente**, **Bases de datos** y **Lenguaje de marcas** (van las últimas de la lista), que muestran «PHP SERVER», «JS CLIENT», «DATABASES» y «HTML CSS» en letras de píxeles (campo `art`). El título enlaza a su repositorio de GitHub.
 - Las portadas deben verse **nítidas** en cualquier pantalla: capturas de al menos 1920 px de ancho, generadas en varios tamaños (640, 1280 y 1920) para que cada dispositivo descargue solo el que necesita.
 
-- **The Great Fish Meme Archive** (web con Firebase y inicio de sesión de Google) figura entre los proyectos web y se prueba en su ventana de demos. **Pizarra** también debe poder probarse: queda pendiente de publicarla (su configuración de Firebase no está en el repositorio).
+- **The Great Fish Meme Archive** (web con Firebase y inicio de sesión de Google) figura entre los proyectos web y se prueba en su ventana de demos. **Pizarra** también se prueba en esa ventana: está publicada en `https://landlight.es/Pizarra/` (su configuración de Firebase no está en el repositorio, se inyecta al publicarla).
 - **vizius-x.es** figura entre las webs para clientes y se abre dentro de su propia ventana de demos.
 
 ### Juegos
@@ -108,6 +108,7 @@ Los dibujos son propios: no se cargan insignias ni imágenes de otras webs.
 ### Demos de proyectos
 
 - **Probar** abre el proyecto dentro de la web, en una ventana simulada con barra de título, recarga, pantalla completa, cambio entre vista escritorio y móvil, y cierre.
+- En las tarjetas de proyecto, **Probar** es el botón principal (relleno de color) y **Código** el secundario (solo borde), porque lo principal es probarlo. Es la clase `button--main` de `ProjectCard.vue`.
 - Cada demo es un **servicio independiente con su propia URL**, desplegado y ejecutado aparte de la web. La web solo necesita esa URL: añadir un proyecto es añadir una entrada en `projects.json`, sin tocar el código.
 
 ```json
@@ -255,7 +256,7 @@ Ninguna imagen se usa como fondo tal cual. Se reconstruye a partir de la origina
 - **Aparición:** las partículas llegan desde el espacio y se ensamblan hasta formar la imagen.
 - **Cambio de imagen:** se dispersan y se recomponen formando la siguiente.
 - **Interacción:** el ratón o el dedo las apartan y vuelven a su sitio.
-- En el móvil, un **aviso emergente** («Interactúa con las partículas», botón «Entendido»; en inglés «OK») lo da a conocer para que no pase desapercibido. Sale una sola vez, tras la entrada, y se quita con su botón o al probarlo. Arrastrar el dedo donde no hay nada que desplazar no lo corta el navegador.
+- En el móvil, un **aviso emergente** («Interactúa con las partículas», botón «Entendido»; en inglés «OK») lo da a conocer para que no pase desapercibido. Sale una sola vez, tras la entrada, y se quita con su botón o al probarlo. El aviso dice también que **se activa el sonido** para una experiencia más inmersiva: tocar «Entendido» o jugar con las partículas lo activa, aunque el visitante lo hubiera silenciado antes. Arrastrar el dedo donde no hay nada que desplazar no lo corta el navegador.
 - **Estilo por mundo:** en música, portadas con partículas redondas, flujo líquido y reacción al audio; en programación, capturas de proyectos con píxeles cuadrados que encajan en rejilla.
 - Las miniaturas y tarjetas muestran la imagen original sin alterar.
 - **Eficiencia:** el color se lee de la textura en el shader, sin recorrer píxeles en JavaScript. Se reutilizan las mismas partículas del fondo, sin sumar un sistema nuevo. La paleta, la versión desenfocada y las texturas reducidas se generan en el build. Solo se mantienen en memoria la imagen actual y la siguiente.
@@ -313,7 +314,55 @@ Móvil, tablet y escritorio son diseños pensados cada uno, no una versión enco
 - Carga diferida por ruta, imágenes en WebP o AVIF y audio solo al pedirlo. JavaScript inicial por debajo de 300 KB comprimidos y LCP inferior a 2,5 s.
 - Respetar `prefers-reduced-motion`. Sin WebGL, mostrar una versión estática cuidada con todo el contenido.
 
-## 13. Idiomas: español e inglés
+### Diseño sonoro
+
+Toda la interfaz tiene sonido, **sintetizado al momento** con Web Audio nativo (sin archivos de
+audio ni librerías). Cada sonido sale de una receta con partes al azar (semilla), así que dos
+pulsaciones nunca suenan igual pero se reconocen. Código en `src/sound/`.
+
+- **Qué suena:** pasar por encima (hover) de botones, enlaces y tarjetas; pulsar y soltar; abrir y
+  cerrar; interruptores y selectores; teclear en los campos; deslizadores; foco con teclado;
+  scroll; arrastrar la barra divisoria; cambiar de mundo; abrir y cerrar demos; reproductor
+  (play, pausa, anterior, siguiente); resultado de los formularios (enviado o error); las
+  **partículas de las fotos** de programación y música (ver más abajo); y la entrada.
+- **La entrada, solo con ruido blanco:** sin sintetizadores que suban de tono. Una cama de aire
+  (ruido blanco con un paso bajo suave y sin resonancia, para que no silbe) que se abre como un
+  soplo durante el viaje, y granos de polvo sueltos (ráfagas brevísimas de ruido) que pasan de un
+  lado a otro: pocos al principio, una lluvia en lo más rápido del viaje y silencio al final. Se
+  apaga cuando aparece la barra. Encima, un golpe corto en cada aparición (nombre, barra, textos) y
+  un acorde final.
+- **Partículas de las fotos:** al mover el puntero (o el dedo) por la foto de fondo de una sección
+  suena una chispa muy corta y baja de volumen cada ~45 px de recorrido, más aguda cuanto más arriba, con estéreo
+  según la posición y más fuerte cuanto más deprisa. Programación: pulso digital con grano.
+  Música: gota de cristal con reverberación. Parado, sobre un botón o justo después de hacer
+  scroll no suena. Con movimiento reducido (sin partículas) tampoco.
+- **Que sea satisfactorio:** sonidos muy cortos (20 a 90 ms, salvo los de cambio de mundo y de
+  intro), ataque de 2 a 5 ms y caída exponencial (sin clics). Todas las notas salen de una escala
+  **pentatónica menor** (la raíz es La, 220 Hz), así que nada desentona. El hover **sube por la
+  escala** si se pasa rápido de un elemento a otro y se reinicia tras ~650 ms quieto. El scroll
+  es un arpegio por **distancia recorrida** (no por tiempo): más rápido, más brillante y fuerte.
+  Estéreo según la posición del puntero.
+- **Dos paletas:** programación (cuadrada y triangular, saltos de tono y un grano digital) y
+  música (senos, cálidos). La mezcla depende de dónde ocurre el gesto: a la izquierda de la barra,
+  programación; a la derecha, música.
+- **Eficiencia:** un único `AudioContext` que se crea al primer gesto, limitador de salida,
+  reverberación compartida, tope de voces (18, con prioridades), intervalo mínimo por tipo de
+  sonido, contexto suspendido tras 20 s sin sonido y con la pestaña oculta, y sin reservar memoria
+  en los eventos de scroll y hover. Un solo conjunto de escuchadores globales, sin código por
+  componente. Cuesta unos 0,03 ms por sonido.
+- **Navegadores:** no dejan sonar sin un gesto. Hasta entonces, la intro muestra el botón
+  «Activar sonido» (no salta la animación). Si el navegador ya lo permite, suena desde el inicio.
+- **Control:** interruptor de sonido fijo junto al selector de idioma, con `aria-pressed`, zona
+  táctil de 46 px y la preferencia guardada (`vx-sound`). **Mientras suena la música del
+  reproductor, todos los efectos callan del todo** (y ni se generan); al pausar, vuelven. No suena
+  dentro de las demos.
+- **Personalizar sin tocar código:** `data-sound="none"` silencia un elemento,
+  `data-sound="<receta>"` le da otra (`open`, `close`, `play`, `pause`…) y `data-hover="card"` le
+  da el hover suave de las tarjetas.
+- **Laboratorio:** `/?sonidos` abre un panel con todas las recetas (clic para oír una, clic
+  derecho para 12 variantes), controles de semilla, escala y mezcla, y «medir todo», que comprueba
+  sin conexión picos, duración, clics y desplazamiento de continua de cada receta.
+- Pruebas: `tests/sound.test.js` (receta × mezcla × 25 semillas: ataque, nivel y duración).
 
 - Toda la web está disponible en **español e inglés**.
 - Selector **ES | EN** fijo en la esquina superior derecha, visible en la portada y en todas las secciones, con el idioma activo resaltado. Es **neutro** (blanco y gris), sin los colores de ningún mundo, para no competir con el contenido. Funciona con teclado, tiene zonas táctiles de al menos 44 px y respeta los márgenes de pantallas con muesca. No tapa otros controles y aparece junto al resto de la interfaz al terminar la entrada.
