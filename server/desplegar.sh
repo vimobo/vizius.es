@@ -3,6 +3,8 @@
 #
 #   bash server/desplegar.sh                 baja los cambios, prueba, compila y publica
 #   SIN_PRUEBAS=1 bash server/desplegar.sh   lo mismo, sin las pruebas
+#   SOLO_SI_HAY_CAMBIOS=1 bash server/desplegar.sh   no hace nada si no hay commits nuevos
+#                                            (es lo que usa la tarea diaria de DESPLIEGUE.md)
 #
 # Si algo falla se detiene y la web publicada se queda como estaba.
 # No usa sudo ni toca nada fuera de la carpeta del sitio.
@@ -15,11 +17,26 @@ publicar() {
   site="$(dirname "$app")"                              # p. ej. /var/www/vizius.es
   web="$site/public"                                    # lo único que sirve nginx
 
+  # Una tarea programada (cron) no carga el entorno del usuario: se busca el Node de nvm.
+  if ! command -v node > /dev/null && [ -s "$HOME/.nvm/nvm.sh" ]; then
+    set +u
+    . "$HOME/.nvm/nvm.sh"
+    set -u
+  fi
+
   for programa in git node npm rsync; do
     command -v "$programa" > /dev/null || { echo "Falta instalar: $programa" >&2; return 1; }
   done
 
   cd "$app"
+  # Para la tarea diaria: si no hay nada nuevo en GitHub, no se compila ni se publica.
+  if [ -n "${SOLO_SI_HAY_CAMBIOS:-}" ]; then
+    git fetch --quiet
+    if [ "$(git rev-parse HEAD)" = "$(git rev-parse '@{u}')" ]; then
+      echo "$(date '+%F %T') Sin cambios."
+      return 0
+    fi
+  fi
   git pull --ff-only
   npm ci --no-audit --no-fund
   if [ -z "${SIN_PRUEBAS:-}" ]; then

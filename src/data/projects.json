@@ -72,6 +72,24 @@
     }
   },
   {
+    "slug": "great-fish-meme-archive",
+    "title": "The Great Fish Meme Archive",
+    "type": "web",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Firebase"
+    ],
+    "repo": "https://github.com/vimobo/TheGreatFishMemeArchive",
+    "demoUrl": "https://landlight.es/TheGreatFishMemeArchive/",
+    "mode": "iframe",
+    "description": {
+      "es": "Archivo de memes de peces con inicio de sesión de Google: cualquiera los ve, y quien entra puede subir los suyos, guardar favoritos y editar o borrar los propios. Los datos viven en Firebase Firestore.",
+      "en": "An archive of fish memes with Google sign-in: anyone can browse, and signed-in users can upload their own, save favourites and edit or delete their memes. Data lives in Firebase Firestore."
+    }
+  },
+  {
     "slug": "pdf-cumpleanos",
     "title": {
       "es": "PDF de cumpleaños",
@@ -363,6 +381,47 @@
     "description": {
       "es": "Actividades y ejercicios de la asignatura Desarrollo Web en Entorno Cliente.",
       "en": "Activities and exercises from the client-side web development course."
+    }
+  },
+  {
+    "slug": "bases-de-datos",
+    "art": "DATABASES",
+    "title": {
+      "es": "Bases de datos",
+      "en": "Databases"
+    },
+    "type": "practice",
+    "stack": [
+      "SQL",
+      "MySQL",
+      "Oracle"
+    ],
+    "repo": "https://github.com/vimobo/Bases_de_datos_primero_DAW",
+    "demoUrl": null,
+    "mode": "iframe",
+    "description": {
+      "es": "Ejercicios y prácticas de bases de datos de 1.º de DAW, con MySQL y Oracle: consultas SQL y creación y gestión de bases de datos.",
+      "en": "Database exercises and assignments from the first year of DAW, with MySQL and Oracle: SQL queries and database creation and management."
+    }
+  },
+  {
+    "slug": "lenguaje-de-marcas",
+    "art": "HTML CSS",
+    "title": {
+      "es": "Lenguaje de marcas",
+      "en": "Markup languages"
+    },
+    "type": "practice",
+    "stack": [
+      "HTML",
+      "CSS"
+    ],
+    "repo": "https://github.com/vimobo/lenguaje_de_marcas_primero_DAW",
+    "demoUrl": null,
+    "mode": "iframe",
+    "description": {
+      "es": "Prácticas y ejercicios de Lenguajes de Marcas de 1.º de DAW: estructura y maquetación de páginas con HTML y CSS.",
+      "en": "Exercises and assignments from the first-year DAW markup languages module: page structure and layout with HTML and CSS."
     }
   }
 ]

@@ -1,6 +1,6 @@
 # Prompt: portafolio personal VIZIUS_X
 
-> Borrador v34. Lo que está entre `[CORCHETES]` falta por rellenar.
+> Borrador v35. Lo que está entre `[CORCHETES]` falta por rellenar.
 
 ## 1. Rol y objetivo
 
@@ -75,7 +75,7 @@ Se reproduce cada vez que se carga la portada y se puede saltar; navegar dentro 
 Narrativa guiada por scroll; los elementos se construyen a medida que se baja.
 
 1. **Quién soy:** presentación en bloques que se ensamblan, estilo terminal o editor. El texto es un **resumen corto del README de mi perfil de GitHub**.
-2. **GitHub:** avatar, repositorios destacados, lenguajes y actividad de mi usuario `vimobo`. Los datos se obtienen con un script en el momento del build (programable a diario) y se guardan como JSON. Ningún token llega al navegador.
+2. **GitHub:** avatar, repositorios destacados, lenguajes y actividad de mi usuario `vimobo`. Los datos se obtienen con un script y se guardan como JSON. **Se actualizan solos cada día**: un flujo de GitHub Actions (`.github/workflows/github-data.yml`) vuelve a descargar commits, lenguajes y foto y los sube al repositorio si hay novedades, y una tarea programada del servidor (`SOLO_SI_HAY_CAMBIOS=1 server/desplegar.sh`) compila y publica solo cuando hay commits nuevos. Ningún token llega al navegador.
 3. **Proyectos:** mayoritariamente PHP y JavaScript, incluidos backends y fullstack de todo tipo. Filtrables por tecnología y tipo. Cada tarjeta tiene vista previa, tecnologías, enlace al código y botón **Probar**.
 
 **Currículum técnico:** en GitHub, justo debajo de **Lenguajes**, tres apartados con lo que sé usar, cada uno con su estética y animado al bajar:
@@ -88,9 +88,10 @@ Los dibujos son propios: no se cargan insignias ni imágenes de otras webs.
 
 - **Para clientes** y **Juegos** son dos de los tipos del filtro. Las webs hechas para clientes van arriba del todo de la lista y su portada es una captura de lo que se ve en la portada del cliente.
 
-- La portada de cada proyecto es una captura de cómo se ve en marcha (`media-src/projects/` y `npm run projects`); las únicas dibujadas son **Entorno servidor** y **Entorno cliente**, que muestran «PHP SERVER» y «JS CLIENT» en letras de píxeles (campo `art`). El título enlaza a su repositorio de GitHub.
+- La portada de cada proyecto es una captura de cómo se ve en marcha (`media-src/projects/` y `npm run projects`); las únicas dibujadas son las prácticas de clase **Entorno servidor**, **Entorno cliente**, **Bases de datos** y **Lenguaje de marcas** (van las últimas de la lista), que muestran «PHP SERVER», «JS CLIENT», «DATABASES» y «HTML CSS» en letras de píxeles (campo `art`). El título enlaza a su repositorio de GitHub.
 - Las portadas deben verse **nítidas** en cualquier pantalla: capturas de al menos 1920 px de ancho, generadas en varios tamaños (640, 1280 y 1920) para que cada dispositivo descargue solo el que necesita.
 
+- **The Great Fish Meme Archive** (web con Firebase y inicio de sesión de Google) figura entre los proyectos web y se prueba en su ventana de demos. **Pizarra** también debe poder probarse: queda pendiente de publicarla (su configuración de Firebase no está en el repositorio).
 - **vizius-x.es** figura entre las webs para clientes y se abre dentro de su propia ventana de demos.
 
 ### Juegos

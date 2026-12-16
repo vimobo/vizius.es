@@ -1,0 +1,45 @@
+# Renueva cada día los datos de GitHub de la web (commits, lenguajes, repositorios y foto).
+# Guarda el resultado en el repositorio; el servidor lo recoge con su tarea programada
+# (ver server/DESPLIEGUE.md). No hace falta ninguna clave: usa el token temporal de la propia
+# ejecución, que solo sirve para leer datos públicos y escribir en este repositorio.
+name: Datos de GitHub
+
+on:
+  schedule:
+    - cron: '17 4 * * *' # cada día, a las 04:17 UTC
+  workflow_dispatch: # y a mano desde la pestaña Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: github-data
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Instalar ffmpeg (para la foto)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Descargar los datos
+        run: node scripts/github.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Guardar si hay algo nuevo
+        run: |
+          # La fecha de generación cambia siempre: no cuenta como novedad.
+          if git diff --quiet -I'"generatedAt"' -- src/data/github.json public/media/github \
+            && [ -z "$(git ls-files --others --exclude-standard public/media/github)" ]; then
+            echo "Sin novedades."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/github.json public/media/github
+          git commit -m "Actualiza los datos de GitHub"
+          git push

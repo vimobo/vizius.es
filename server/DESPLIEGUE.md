@@ -182,6 +182,24 @@ bash /var/www/vizius.es/app/server/desplegar.sh
   Después, `sudo nginx -t` y `reload`.
 - **No edites archivos dentro de `app/`** en el servidor: `git pull` se negaría a actualizar.
 
+## Que los datos de GitHub se actualicen solos
+
+Hay dos piezas, y las dos son necesarias:
+
+1. **GitHub** (ya incluida en el repositorio): el flujo `.github/workflows/github-data.yml` descarga
+   cada día tus commits, lenguajes y foto, y los guarda en el repositorio si hay novedades. Para
+   comprobarlo, entra en la pestaña **Actions** del repositorio y pulsa **Run workflow**. Si falla al
+   subir los cambios: **Settings → Actions → General → Workflow permissions → Read and write**.
+2. **El servidor**: una tarea programada que, cada día, mira si hay commits nuevos y, solo
+   entonces, compila y publica. Sin `sudo`; solo toca tu carpeta. Ejecuta `crontab -e` y añade:
+
+```cron
+30 6 * * * SOLO_SI_HAY_CAMBIOS=1 bash /var/www/vizius.es/app/server/desplegar.sh >> /var/www/vizius.es/desplegar.log 2>&1
+```
+
+Prueba antes la misma orden a mano, sin la parte de la hora, y mira `desplegar.log`.
+Sin commits nuevos escribe «Sin cambios» y no cambia nada.
+
 ## Si algo falla
 
 | Síntoma | Qué hacer |

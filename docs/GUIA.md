@@ -228,6 +228,11 @@ explicados en [events.LEEME.md](../src/data/events.LEEME.md).
 npm run github
 ```
 
+**No hace falta ejecutarla a mano:** un flujo de GitHub Actions (`.github/workflows/github-data.yml`)
+la lanza cada día y sube el resultado al repositorio; el servidor lo publica con su tarea diaria
+(ver `server/DESPLIEGUE.md`). Después de un `git push` tuyo, haz `git pull` antes de seguir, por si
+el flujo ha subido datos nuevos. La orden de arriba sirve para forzar la actualización en el PC.
+
 Descarga tus cifras y tu foto **actual de GitHub**. Para cambiar la foto de la web, cámbiala
 primero en GitHub y ejecuta la orden. Sin token hay 60 peticiones por hora; si falla, espera o
 define la variable `GITHUB_TOKEN`. El token nunca llega al navegador. Tu usuario está en

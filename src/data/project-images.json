@@ -59,6 +59,21 @@
     ],
     "brightness": 0.435
   },
+  "great-fish-meme-archive": {
+    "slug": "great-fish-meme-archive",
+    "world": "code",
+    "aspect": 2.2857,
+    "thumb": "/media/projects/great-fish-meme-archive-1280.webp",
+    "srcset": "/media/projects/great-fish-meme-archive-640.webp 640w, /media/projects/great-fish-meme-archive-1280.webp 1280w, /media/projects/great-fish-meme-archive-1920.webp 1920w",
+    "points": "/media/projects/great-fish-meme-archive-points.webp",
+    "blur": "/media/projects/great-fish-meme-archive-blur.webp",
+    "palette": [
+      "#4417f2",
+      "#f88608",
+      "#bc90b6"
+    ],
+    "brightness": 0.397
+  },
   "pdf-cumpleanos": {
     "slug": "pdf-cumpleanos",
     "world": "code",
@@ -283,5 +298,35 @@
       "#8f94a1"
     ],
     "brightness": 0.152
+  },
+  "bases-de-datos": {
+    "slug": "bases-de-datos",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/bases-de-datos-1280.webp",
+    "srcset": "/media/projects/bases-de-datos-640.webp 640w, /media/projects/bases-de-datos-1280.webp 1280w, /media/projects/bases-de-datos-1920.webp 1920w",
+    "points": "/media/projects/bases-de-datos-points.webp",
+    "blur": "/media/projects/bases-de-datos-blur.webp",
+    "palette": [
+      "#010613",
+      "#44587a",
+      "#94a6c3"
+    ],
+    "brightness": 0.134
+  },
+  "lenguaje-de-marcas": {
+    "slug": "lenguaje-de-marcas",
+    "world": "code",
+    "aspect": 1.6,
+    "thumb": "/media/projects/lenguaje-de-marcas-1280.webp",
+    "srcset": "/media/projects/lenguaje-de-marcas-640.webp 640w, /media/projects/lenguaje-de-marcas-1280.webp 1280w, /media/projects/lenguaje-de-marcas-1920.webp 1920w",
+    "points": "/media/projects/lenguaje-de-marcas-points.webp",
+    "blur": "/media/projects/lenguaje-de-marcas-blur.webp",
+    "palette": [
+      "#070b16",
+      "#536179",
+      "#9fabbe"
+    ],
+    "brightness": 0.149
   }
 }
