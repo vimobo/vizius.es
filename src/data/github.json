@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:13:21.032Z",
+  "generatedAt": "2026-12-21T11:55:39.646Z",
   "user": {
     "login": "vimobo",
     "name": "Vicenç Moratinos",
@@ -54,17 +54,10 @@
     }
   ],
   "activity": {
-    "from": "2025-12-15",
-    "to": "2026-12-20",
+    "from": "2025-12-22",
+    "to": "2026-12-21",
     "total": 380,
     "counts": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
       0,
       0,
       0,
@@ -428,6 +421,7 @@
       4,
       0,
       0,
+      0,
       0
     ]
   },
@@ -436,7 +430,7 @@
       "name": "vizius.es",
       "language": "JavaScript",
       "url": "https://github.com/vimobo/vizius.es",
-      "pushedAt": "2026-12-19T10:07:12Z",
+      "pushedAt": "2026-12-20T10:13:22Z",
       "stars": 0
     },
     {
